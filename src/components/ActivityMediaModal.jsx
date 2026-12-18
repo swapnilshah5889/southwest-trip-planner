@@ -1,12 +1,13 @@
 import React, { useState } from 'react';
 import {
-  X, Play, PlayCircle, Instagram, MapPin, Clock, Wallet, Sparkles, ExternalLink, Trash2, Film,
+  X, Play, PlayCircle, Instagram, MapPin, Clock, Wallet, Sparkles, ExternalLink, Trash2, Film, CloudSun,
 } from 'lucide-react';
 import { getActivityCost, formatMoney, SPLIT_WAYS } from '../utils/budget';
 import { extractInstagramEmbedUrl, getActivityPhotoSrc } from '../utils/routeHelpers';
 
 export default function ActivityMediaModal({
   activity,
+  weatherEval = null,
   initialTab = 'overview',
   passType,
   onToggleActive,
@@ -32,6 +33,15 @@ export default function ActivityMediaModal({
     ? `https://www.youtube.com/watch?v=${activity.youtubeId}${ytStart ? `&t=${ytStart}s` : ''}`
     : `https://www.youtube.com/results?search_query=${encodeURIComponent(`${activity.name} ${activity.location}`)}`;
   const reels = Array.isArray(activity.instagramReels) ? activity.instagramReels : [];
+
+  const weatherBoxCls =
+    weatherEval?.status === 'avoid'
+      ? 'bg-rose-50 border-rose-200 text-rose-900'
+      : weatherEval?.status === 'caution'
+        ? 'bg-amber-50 border-amber-200 text-amber-950'
+        : weatherEval?.status === 'indoor_bonus'
+          ? 'bg-teal-50 border-teal-200 text-teal-900'
+          : 'bg-sky-50 border-sky-200 text-sky-950';
 
   function handleSaveReel(e) {
     e.preventDefault();
@@ -129,6 +139,25 @@ export default function ActivityMediaModal({
         <div className="p-4 sm:p-5 overflow-y-auto space-y-4">
           {tab === 'overview' && (
             <div className="space-y-4">
+              {weatherEval && weatherEval.metrics && (
+                <div className={`rounded-xl border p-3 space-y-1 ${weatherBoxCls}`}>
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="text-[10px] font-extrabold uppercase tracking-wider flex items-center gap-1">
+                      <CloudSun className="w-3.5 h-3.5" /> Hourly Weather Check · {weatherEval.badge}
+                    </div>
+                    <div className="text-xs font-extrabold">
+                      {weatherEval.metrics.icon} {weatherEval.metrics.avgTemp}°F (Feels {weatherEval.metrics.feelsLike}°F) · {weatherEval.metrics.maxPrecipProb}% rain · {weatherEval.metrics.maxWind} mph
+                    </div>
+                  </div>
+                  <p className="text-xs leading-relaxed">
+                    {weatherEval.advice}
+                    {weatherEval.betterWindow && (
+                      <span className="font-extrabold"> · Better window: {weatherEval.betterWindow}</span>
+                    )}
+                  </p>
+                </div>
+              )}
+
               <p className="text-sm text-slate-700 leading-relaxed">{activity.description || activity.note}</p>
               {Array.isArray(activity.highlights) && activity.highlights.length > 0 && (
                 <div className="flex flex-wrap gap-2">

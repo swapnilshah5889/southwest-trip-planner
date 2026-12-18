@@ -344,7 +344,8 @@
       "closedDates": [],
       "photo": "d1-cadillac.jpg",
       "photoCredit": "Thcipriani · CC BY-SA 4.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Cadillac_Ranch_sunrise.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Cadillac_Ranch_sunrise.jpg",
+      "weatherProfile": "outdoor_scenic"
     },
     {
       "id": "d1-paloduro",
@@ -390,7 +391,8 @@
       "closedDates": [],
       "photo": "d1-paloduro.jpg",
       "photoCredit": "Kimberly Vardeman from Lubbock, TX, USA · CC BY 3.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Palo_Duro_Canyon_2.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Palo_Duro_Canyon_2.jpg",
+      "weatherProfile": "hike"
     },
     {
       "id": "d1-bluehole",
@@ -436,7 +438,8 @@
       "closedDates": [],
       "photo": "d1-bluehole.jpg",
       "photoCredit": "Eric T Gunther · CC BY 3.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Blue_Hole_New_Mexico_dive.JPG"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Blue_Hole_New_Mexico_dive.JPG",
+      "weatherProfile": "outdoor_scenic"
     },
     {
       "id": "d1-farolito",
@@ -482,7 +485,8 @@
       "closedDates": [],
       "photo": "d1-farolito.jpg",
       "photoCredit": "MARELBU · CC BY 3.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Canyon_Road_-_Santa_Fe,_New_Mexico,_USA_-_panoramio_(6).jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Canyon_Road_-_Santa_Fe,_New_Mexico,_USA_-_panoramio_(6).jpg",
+      "weatherProfile": "outdoor_scenic"
     },
     {
       "id": "d1-meowwolf",
@@ -530,7 +534,8 @@
       ],
       "photo": "d1-meowwolf.jpg",
       "photoCredit": "Grendelkhan · CC BY-SA 3.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File%3AMeow_Wolf_exterior_first_anniversary.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File%3AMeow_Wolf_exterior_first_anniversary.jpg",
+      "weatherProfile": "indoor"
     },
     {
       "id": "d2-sfmorning",
@@ -576,7 +581,8 @@
       "closedDates": [],
       "photo": "d2-sfmorning.jpg",
       "photoCredit": "Wikimedia Commons user · CC BY 2.0",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Santa_Fe_Plaza.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Santa_Fe_Plaza.jpg",
+      "weatherProfile": "outdoor_scenic"
     },
     {
       "id": "d2-abqoldtown",
@@ -622,7 +628,8 @@
       "closedDates": [],
       "photo": "d2-abqoldtown.jpg",
       "photoCredit": "Don McCulley · CC0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:San_Felipe_de_Neri_Church_IMG_5545.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:San_Felipe_de_Neri_Church_IMG_5545.jpg",
+      "weatherProfile": "outdoor_scenic"
     },
     {
       "id": "d2-oakcreek",
@@ -668,7 +675,8 @@
       "closedDates": [],
       "photo": "d2-oakcreek.jpg",
       "photoCredit": "Brady Smith; Coconino National Forest · CC BY-SA 2.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Panorama_of_Oak_Creek_Canyon_as_seen_from_the_overlook_vista_(4107520102).jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Panorama_of_Oak_Creek_Canyon_as_seen_from_the_overlook_vista_(4107520102).jpg",
+      "weatherProfile": "outdoor_scenic"
     },
     {
       "id": "d2-nuclear",
@@ -716,7 +724,8 @@
       ],
       "photo": "d2-nuclear.jpg",
       "photoCredit": "AllenS · Public domain · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File%3ANational_Museum_of_Nuclear_Science_and_History_entrance.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File%3ANational_Museum_of_Nuclear_Science_and_History_entrance.jpg",
+      "weatherProfile": "indoor_outdoor"
     },
     {
       "id": "d3-papago",
@@ -762,7 +771,8 @@
       "closedDates": [],
       "photo": "d3-papago.jpg",
       "photoCredit": "Bigmacthealmanac · CC0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Hole-in-the-Rock_at_Papago_Park_hangout.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Hole-in-the-Rock_at_Papago_Park_hangout.jpg",
+      "weatherProfile": "hike"
     },
     {
       "id": "d3-oldtownscottsdale",
@@ -808,7 +818,8 @@
       "closedDates": [],
       "photo": "d3-oldtownscottsdale.jpg",
       "photoCredit": "User:Joseph Plotz · Public domain · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Scottsdale_Waterfront_Condos.JPG"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Scottsdale_Waterfront_Condos.JPG",
+      "weatherProfile": "outdoor_scenic"
     },
     {
       "id": "d3-dbg-luminarias",
@@ -856,7 +867,8 @@
       ],
       "photo": "d3-dbg-luminarias.jpg",
       "photoCredit": "Dru Bloomfield from Scottsdale, Arizona, USA · CC BY 2.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Las_Noches_de_las_Luminarias,_DBG_Phx.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Las_Noches_de_las_Luminarias,_DBG_Phx.jpg",
+      "weatherProfile": "outdoor_scenic"
     },
     {
       "id": "d3-dbg-day",
@@ -904,7 +916,8 @@
       ],
       "photo": "d3-dbg-day.jpg",
       "photoCredit": "Simeon87 · CC BY-SA 3.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Desert_Botanical_Garden_Phoenix_Arizona_53.JPG"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Desert_Botanical_Garden_Phoenix_Arizona_53.JPG",
+      "weatherProfile": "outdoor_scenic"
     },
     {
       "id": "d3-azcaf",
@@ -953,7 +966,8 @@
       ],
       "photo": "d3-azcaf.jpg",
       "photoCredit": "Marine 69-71 · CC BY-SA 4.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File%3AMesa-Arizona_Commemorative_Air_Force_Museum-3-1940.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File%3AMesa-Arizona_Commemorative_Air_Force_Museum-3-1940.jpg",
+      "weatherProfile": "indoor"
     },
     {
       "id": "d3-ussarizona",
@@ -999,7 +1013,8 @@
       "closedDates": [],
       "photo": "d3-ussarizona.jpg",
       "photoCredit": "Diego Delso · CC BY-SA 3.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:USS_Arizona_Memorial,_Oahu,_Hawaii,_USA6.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:USS_Arizona_Memorial,_Oahu,_Hawaii,_USA6.jpg",
+      "weatherProfile": "outdoor_scenic"
     },
     {
       "id": "d4-chapel",
@@ -1047,7 +1062,8 @@
       ],
       "photo": "d4-chapel.jpg",
       "photoCredit": "Matthew P. Del Buono · CC BY-SA 3.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Holy_Cross,_Sedona,_AZ.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Holy_Cross,_Sedona,_AZ.jpg",
+      "weatherProfile": "outdoor_scenic"
     },
     {
       "id": "d4-airportmesa",
@@ -1093,7 +1109,8 @@
       "closedDates": [],
       "photo": "d4-airportmesa.jpg",
       "photoCredit": "sedona.org · CC BY-SA 4.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Airport_Mesa.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Airport_Mesa.jpg",
+      "weatherProfile": "hike"
     },
     {
       "id": "d4-meteor",
@@ -1141,7 +1158,8 @@
       ],
       "photo": "d4-meteor.jpg",
       "photoCredit": "National Map Seamless Server · Public domain · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Meteor_Crater_-_Arizona.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Meteor_Crater_-_Arizona.jpg",
+      "weatherProfile": "indoor_outdoor"
     },
     {
       "id": "d4-lowell",
@@ -1192,7 +1210,8 @@
       ],
       "photo": "d4-lowell.jpg",
       "photoCredit": "en:User:Pretzelpaws · CC BY-SA 3.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File%3AClark_dome.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File%3AClark_dome.jpg",
+      "weatherProfile": "stargazing"
     },
     {
       "id": "d4-stargazing",
@@ -1238,7 +1257,8 @@
       "closedDates": [],
       "photo": "d4-stargazing.jpg",
       "photoCredit": "TwinsofSedona · CC0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File%3ASedona%2C_Arizona%2C_night_time_with_Moon.JPG"
+      "photoPage": "https://commons.wikimedia.org/wiki/File%3ASedona%2C_Arizona%2C_night_time_with_Moon.JPG",
+      "weatherProfile": "stargazing"
     },
     {
       "id": "d5-southmtn",
@@ -1284,7 +1304,8 @@
       "closedDates": [],
       "photo": "d5-southmtn.jpg",
       "photoCredit": "J Etzel · CC BY 2.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Dobbins_Lookout_(28522489664).jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Dobbins_Lookout_(28522489664).jpg",
+      "weatherProfile": "hike"
     },
     {
       "id": "d5-mim",
@@ -1332,7 +1353,8 @@
       ],
       "photo": "d5-mim.jpg",
       "photoCredit": "Marine 69-71 · CC BY-SA 4.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Phoenix-Musical_Instrument_Museum-2.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Phoenix-Musical_Instrument_Museum-2.jpg",
+      "weatherProfile": "indoor"
     },
     {
       "id": "d5-heard",
@@ -1380,7 +1402,8 @@
       ],
       "photo": "d5-heard.jpg",
       "photoCredit": "Yassie · CC BY-SA 3.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:HeardMuseum_May2013.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:HeardMuseum_May2013.jpg",
+      "weatherProfile": "indoor"
     },
     {
       "id": "d6-camelback",
@@ -1426,7 +1449,8 @@
       "closedDates": [],
       "photo": "d6-camelback.jpg",
       "photoCredit": "Dru Bloomfield from Scottsdale, Arizona, USA · CC BY 2.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Camelback_Mountain_2.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Camelback_Mountain_2.jpg",
+      "weatherProfile": "hike"
     },
     {
       "id": "d6-taliesin",
@@ -1474,7 +1498,8 @@
       ],
       "photo": "d6-taliesin.jpg",
       "photoCredit": "Jwagg0309 · CC BY-SA 3.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Taliesin_West,_Scottsdale_2011_015.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Taliesin_West,_Scottsdale_2011_015.jpg",
+      "weatherProfile": "indoor"
     },
     {
       "id": "d7-saguaro",
@@ -1519,7 +1544,8 @@
       "closedDates": [],
       "photo": "d7-saguaro.jpg",
       "photoCredit": "Saguaro Pictures · CC BY 3.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Saguaro_Sunset.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Saguaro_Sunset.jpg",
+      "weatherProfile": "outdoor_scenic"
     },
     {
       "id": "d7-mesilla",
@@ -1565,7 +1591,8 @@
       "closedDates": [],
       "photo": "d7-mesilla.jpg",
       "photoCredit": "Roger Pierson · CC BY-SA 3.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:NewMexico_090614_OldMesilla_RP_025.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:NewMexico_090614_OldMesilla_RP_025.jpg",
+      "weatherProfile": "outdoor_scenic"
     },
     {
       "id": "d7-whitesands",
@@ -1612,7 +1639,8 @@
       ],
       "photo": "d7-whitesands.jpg",
       "photoCredit": "Pablorgalindo · CC BY-SA 4.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:2026_White_Sands_National_Park_Dunes_Clouds_and_Sun.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:2026_White_Sands_National_Park_Dunes_Clouds_and_Sun.jpg",
+      "weatherProfile": "dunes"
     },
     {
       "id": "d7-desertmuseum",
@@ -1658,7 +1686,8 @@
       "closedDates": [],
       "photo": "d7-desertmuseum.jpg",
       "photoCredit": "HarmonyonPlanetEarth · CC BY 2.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Black_Bear_-_Desert_Museum_-_Tucson_-AZ_-_2015-10-12at10-26-341_(22254513945).jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Black_Bear_-_Desert_Museum_-_Tucson_-AZ_-_2015-10-12at10-26-341_(22254513945).jpg",
+      "weatherProfile": "indoor_outdoor"
     },
     {
       "id": "d7-pimaair",
@@ -1704,7 +1733,8 @@
       "closedDates": [],
       "photo": "d7-pimaair.jpg",
       "photoCredit": "The original uploader was MCB at English Wikipedia. · CC BY-SA 2.5 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Pima-air-and-space-MCB.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Pima-air-and-space-MCB.jpg",
+      "weatherProfile": "indoor_outdoor"
     },
     {
       "id": "d7-titanmissile",
@@ -1753,7 +1783,8 @@
       ],
       "photo": "d7-titanmissile.jpg",
       "photoCredit": "DiscoA340 · CC BY-SA 4.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Titan_II_Missile_at_the_Titan_Missile_Museum.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Titan_II_Missile_at_the_Titan_Missile_Museum.jpg",
+      "weatherProfile": "indoor"
     },
     {
       "id": "d7-wsmr",
@@ -1799,7 +1830,8 @@
       "closedDates": [],
       "photo": "d7-wsmr.jpg",
       "photoCredit": "Pi3.124 · CC BY-SA 4.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:White_Sands_Missile_Range_Museum_Roland_display.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:White_Sands_Missile_Range_Museum_Roland_display.jpg",
+      "weatherProfile": "indoor_outdoor"
     },
     {
       "id": "d8-carlsbad",
@@ -1848,7 +1880,8 @@
       "lastEntryMin": 855,
       "photo": "d8-carlsbad.jpg",
       "photoCredit": "CarlsbadCavernsNPS · Public domain · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Big_Room,_Carlsbad_Cavern_(51234085016).jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Big_Room,_Carlsbad_Cavern_(51234085016).jpg",
+      "weatherProfile": "indoor"
     },
     {
       "id": "d8-guadalupe",
@@ -1896,7 +1929,8 @@
       ],
       "photo": "d8-guadalupe.jpg",
       "photoCredit": "Leaflet · CC BY-SA 3.0 · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:Guadalupe_Mtns_El_Capitan_2006.JPG"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Guadalupe_Mtns_El_Capitan_2006.JPG",
+      "weatherProfile": "hike"
     },
     {
       "id": "d8-spacemuseum",
@@ -1946,7 +1980,8 @@
       ],
       "photo": "d8-spacemuseum.jpg",
       "photoCredit": "AllenS · Public domain · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:New_Mexico_Museum_of_Space_History.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:New_Mexico_Museum_of_Space_History.jpg",
+      "weatherProfile": "indoor"
     },
     {
       "id": "d9-return",
@@ -1992,7 +2027,8 @@
       "closedDates": [],
       "photo": "d9-return.jpg",
       "photoCredit": "Public domain · Wikimedia Commons",
-      "photoPage": "https://commons.wikimedia.org/wiki/File:I-20_eastbound,_7_miles_west_of_Pecos.jpg"
+      "photoPage": "https://commons.wikimedia.org/wiki/File:I-20_eastbound,_7_miles_west_of_Pecos.jpg",
+      "weatherProfile": "outdoor_scenic"
     }
   ],
   "scenicDrives": [

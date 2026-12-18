@@ -1,7 +1,13 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import initialTripData from './data/tripData.json';
 import { computeTripBudget, formatMoney, getActivityCost } from './utils/budget';
 import { simulateDaySchedule, findOptimalOrder, parseTimeToMinutes, formatMinutes } from './utils/routeHelpers';
+import {
+  getInitialWeatherMap,
+  fetchTripWeather,
+  applyWeatherScenario,
+  evaluateActivityWeather,
+} from './utils/weather';
 import HeaderBar from './components/HeaderBar';
 import DaySelector from './components/DaySelector';
 import DayRoutePlanner from './components/DayRoutePlanner';
@@ -28,6 +34,46 @@ export default function App() {
   const [mediaModal, setMediaModal] = useState({ id: null, tab: 'overview' });
   const [toast, setToast] = useState('');
 
+  // Live Open-Meteo hourly & daily weather (initialized immediately with Late-Dec baseline)
+  const [weatherByDay, setWeatherByDay] = useState(() => getInitialWeatherMap(initialTripData.days));
+  const [weatherLoading, setWeatherLoading] = useState(false);
+  const [weatherScenario, setWeatherScenario] = useState('live');
+
+  useEffect(() => {
+    let cancelled = false;
+    setWeatherLoading(true);
+    fetchTripWeather(tripData.days, false)
+      .then((map) => {
+        if (!cancelled && map) setWeatherByDay(map);
+      })
+      .finally(() => {
+        if (!cancelled) setWeatherLoading(false);
+      });
+    return () => { cancelled = true; };
+  }, []);
+
+  function handleRefreshWeather() {
+    setWeatherLoading(true);
+    fetchTripWeather(tripData.days, true)
+      .then((map) => {
+        if (map) {
+          setWeatherByDay(map);
+          setWeatherScenario('live');
+          const liveCount = Object.values(map).filter((w) => w.source === 'live').length;
+          notify(liveCount > 0 ? `Updated live weather for ${liveCount} trip days!` : 'Loaded Late-Dec climate forecast.');
+        }
+      })
+      .finally(() => setWeatherLoading(false));
+  }
+
+  const effectiveWeatherByDay = useMemo(() => {
+    const out = {};
+    for (const d of tripData.days) {
+      out[d.day] = applyWeatherScenario(weatherByDay[d.day], weatherScenario);
+    }
+    return out;
+  }, [tripData.days, weatherByDay, weatherScenario]);
+
   const budget = useMemo(
     () => computeTripBudget(tripData.days, tripData.activities, settings),
     [tripData.days, tripData.activities, settings]
@@ -35,9 +81,28 @@ export default function App() {
 
   const currentDay = tripData.days.find((d) => d.day === selectedDay) || tripData.days[0];
   const currentDayActivities = tripData.activities.filter((a) => a.day === currentDay.day);
+  const currentDayWeather = effectiveWeatherByDay[currentDay.day];
   const activeMediaActivity = mediaModal.id
     ? tripData.activities.find((a) => a.id === mediaModal.id)
     : null;
+
+  const activeMediaWeatherEval = useMemo(() => {
+    if (!activeMediaActivity) return null;
+    const actDay = tripData.days.find((d) => d.day === activeMediaActivity.day) || currentDay;
+    const w = effectiveWeatherByDay[actDay.day];
+    if (!w) return null;
+    const activeForDay = tripData.activities
+      .filter((a) => a.day === actDay.day && a.active)
+      .sort((a, b) => (a.order || 0) - (b.order || 0));
+    const sim = simulateDaySchedule(actDay, activeForDay, departureTimes[actDay.day] || actDay.defaultDeparture);
+    const scheduled = sim.stops.find((s) => s.act.id === activeMediaActivity.id);
+    return evaluateActivityWeather(
+      activeMediaActivity,
+      w,
+      scheduled ? scheduled.arriveMin : activeMediaActivity.bestStart,
+      scheduled ? scheduled.departMin : undefined
+    );
+  }, [activeMediaActivity, tripData.days, tripData.activities, effectiveWeatherByDay, departureTimes, currentDay]);
 
   function notify(msg) {
     setToast(msg);
@@ -194,6 +259,7 @@ export default function App() {
           selectedDay={selectedDay}
           passType={settings.passType}
           departureTimes={departureTimes}
+          weatherByDay={effectiveWeatherByDay}
           onSelectDay={setSelectedDay}
         />
 
@@ -204,6 +270,11 @@ export default function App() {
               dayObj={currentDay}
               dayActivities={currentDayActivities}
               scenicDrives={(tripData.scenicDrives || []).filter((s) => s.day === currentDay.day)}
+              dayWeather={currentDayWeather}
+              weatherLoading={weatherLoading}
+              weatherScenario={weatherScenario}
+              onChangeWeatherScenario={setWeatherScenario}
+              onRefreshWeather={handleRefreshWeather}
               passType={settings.passType}
               departureTime={departureTimes[currentDay.day]}
               onChangeDeparture={(dayNum, time) => setDepartureTimes((prev) => ({ ...prev, [dayNum]: time }))}
@@ -229,6 +300,7 @@ export default function App() {
       {activeMediaActivity && (
         <ActivityMediaModal
           activity={activeMediaActivity}
+          weatherEval={activeMediaWeatherEval}
           initialTab={mediaModal.tab}
           passType={settings.passType}
           onToggleActive={handleToggleActivity}

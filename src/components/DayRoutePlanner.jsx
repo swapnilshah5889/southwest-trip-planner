@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
 import {
   Navigation, ExternalLink, ArrowUp, ArrowDown, Plus, CheckCircle2, Circle, Trash2,
-  Sparkles, AlertOctagon, AlertTriangle, ShieldCheck, Wand2, PlayCircle, Play, Instagram, Car,
+  Sparkles, AlertOctagon, AlertTriangle, ShieldCheck, Wand2, PlayCircle, Play, Instagram, Car, CloudRain,
 } from 'lucide-react';
 import ScenicDriveCard from './ScenicDriveCard';
+import DayWeatherStrip from './DayWeatherStrip';
 import { getActivityCost, formatMoney, SPLIT_WAYS } from '../utils/budget';
 import {
   simulateDaySchedule,
@@ -14,11 +15,31 @@ import {
   parseTimeToMinutes,
   getActivityPhotoSrc,
 } from '../utils/routeHelpers';
+import { evaluateActivityWeather } from '../utils/weather';
+
+function weatherBadgeClasses(status) {
+  if (status === 'avoid') return 'bg-rose-100 text-rose-800 border-rose-200';
+  if (status === 'caution') return 'bg-amber-100 text-amber-900 border-amber-200';
+  if (status === 'indoor_bonus') return 'bg-teal-100 text-teal-900 border-teal-200';
+  return 'bg-sky-50 text-sky-900 border-sky-200';
+}
+
+function weatherPillSolidClasses(status) {
+  if (status === 'avoid') return 'bg-rose-600 text-white';
+  if (status === 'caution') return 'bg-amber-400 text-slate-950';
+  if (status === 'indoor_bonus') return 'bg-teal-600 text-white';
+  return 'bg-sky-600/90 text-white';
+}
 
 export default function DayRoutePlanner({
   dayObj,
   dayActivities,
   scenicDrives = [],
+  dayWeather,
+  weatherLoading = false,
+  weatherScenario = 'live',
+  onChangeWeatherScenario,
+  onRefreshWeather,
   passType,
   departureTime,
   onChangeDeparture,
@@ -42,6 +63,7 @@ export default function DayRoutePlanner({
     closeTime: '17:00',
     bestStart: '10:00',
     bestEnd: '15:00',
+    weatherProfile: 'outdoor_scenic',
     note: '',
   });
 
@@ -55,6 +77,24 @@ export default function DayRoutePlanner({
   const canOptimize = activeActs.length > 1 && optCheck.sim.score + 5 < sim.score;
   const mapsUrl = buildGoogleMapsRouteUrl(dayObj, activeActs);
 
+  // Evaluate hourly weather suitability for every scheduled active stop
+  const stopWeatherMap = {};
+  const weatherAvoidStops = [];
+  for (const st of sim.stops) {
+    const ev = evaluateActivityWeather(st.act, dayWeather, st.arriveMin, st.departMin);
+    if (ev) {
+      stopWeatherMap[st.act.id] = ev;
+      if (ev.status === 'avoid') {
+        weatherAvoidStops.push({ st, ev });
+      }
+    }
+  }
+
+  // Indoor alternatives available on this day (for weather swap hints)
+  const indoorBackups = dayActivities.filter(
+    (a) => !a.active && a.weatherProfile === 'indoor' && !(a.closedDates || []).includes(dayObj.dateISO)
+  );
+
   // Scenic drives show in the drive leg just before their anchor stop. If that
   // stop is switched off (or none is set), they fall to the end of the day.
   const activeIds = new Set(activeActs.map((a) => a.id));
@@ -65,6 +105,7 @@ export default function DayRoutePlanner({
     if (filter === 'free') return a.category === 'free';
     if (filter === 'paid') return a.category === 'paid';
     if (filter === 'active') return a.active;
+    if (filter === 'indoor') return a.weatherProfile === 'indoor' || a.weatherProfile === 'indoor_outdoor';
     return true;
   });
 
@@ -106,6 +147,7 @@ export default function DayRoutePlanner({
       coveredByATB: false,
       active: true,
       custom: true,
+      weatherProfile: form.weatherProfile,
       priceNote: isPaid ? `$${adultP.toFixed(2)}/adult · $${youthP.toFixed(2)} youth` : 'Free',
       note: form.note.trim() || 'Custom planned stop.',
       description: form.note.trim() || 'Custom planned stop along your Southwest road trip.',
@@ -128,7 +170,7 @@ export default function DayRoutePlanner({
     setForm({
       name: '', location: '', timeSlot: 'Afternoon', durationHours: '1.5',
       adultPrice: '0', youthPrice: '0', openTime: '09:00', closeTime: '17:00',
-      bestStart: '10:00', bestEnd: '15:00', note: '',
+      bestStart: '10:00', bestEnd: '15:00', weatherProfile: 'outdoor_scenic', note: '',
     });
     setShowAddForm(false);
   }
@@ -222,6 +264,32 @@ export default function DayRoutePlanner({
           </div>
         ) : null}
 
+        {/* Weather Advisory Alert Banner (surfaces when any active stop shouldn't be done in this hour's weather) */}
+        {weatherAvoidStops.length > 0 && (
+          <div className="rounded-xl bg-rose-50/90 border border-rose-200 p-3.5 space-y-1.5">
+            <div className="text-xs font-extrabold text-rose-900 flex items-center gap-1.5">
+              <CloudRain className="w-4 h-4 text-rose-600 shrink-0" />
+              Weather Advisory ({weatherAvoidStops.length} {weatherAvoidStops.length === 1 ? 'stop' : 'stops'} not recommended at scheduled hour)
+            </div>
+            <ul className="text-xs text-rose-800 space-y-1 list-disc pl-4">
+              {weatherAvoidStops.map(({ st, ev }) => (
+                <li key={st.act.id}>
+                  <span className="font-bold">{st.act.name}</span> ({formatMinutes(st.arriveMin)}): {ev.advice}
+                  {ev.betterWindow && (
+                    <span className="font-bold text-rose-950"> · Better hour: {ev.betterWindow}</span>
+                  )}
+                </li>
+              ))}
+            </ul>
+            {indoorBackups.length > 0 && (
+              <div className="text-[11px] font-semibold text-teal-800 bg-teal-50 border border-teal-200 rounded-lg px-2.5 py-1.5 mt-1">
+                Indoor weather-proof backup{indoorBackups.length > 1 ? 's' : ''} on Day {dayObj.day}:{' '}
+                {indoorBackups.map((b) => b.name).join(' · ')}
+              </div>
+            )}
+          </div>
+        )}
+
         {/* Day KPIs */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
           <div className="bg-stone-50 border border-stone-200 rounded-xl p-2.5">
@@ -253,6 +321,16 @@ export default function DayRoutePlanner({
           </div>
         </div>
 
+        {/* Daily + Hourly Weather Forecast Strip */}
+        <DayWeatherStrip
+          dayWeather={dayWeather}
+          scheduledStops={sim.stops}
+          loading={weatherLoading}
+          scenario={weatherScenario}
+          onChangeScenario={onChangeWeatherScenario}
+          onRefresh={onRefreshWeather}
+        />
+
         {/* Route Timeline */}
         <div className="pt-2 border-t border-stone-100">
           <div className="flex items-center justify-between mb-3">
@@ -274,11 +352,18 @@ export default function DayRoutePlanner({
             {sim.stops.map((st, idx) => {
               const act = st.act;
               const cost = getActivityCost(act, passType);
-              const dotCls = st.status === 'conflict' ? 'bg-rose-500' : st.status === 'warn' ? 'bg-amber-400' : 'bg-emerald-500';
+              const wEval = stopWeatherMap[act.id];
+              const isWeatherAvoid = wEval?.status === 'avoid';
+              const dotCls =
+                st.status === 'conflict' || isWeatherAvoid
+                  ? 'bg-rose-500'
+                  : st.status === 'warn' || wEval?.status === 'caution'
+                    ? 'bg-amber-400'
+                    : 'bg-emerald-500';
               const cardBorder =
-                st.status === 'conflict'
+                st.status === 'conflict' || isWeatherAvoid
                   ? 'border-rose-300 bg-rose-50/40'
-                  : st.status === 'warn'
+                  : st.status === 'warn' || wEval?.status === 'caution'
                     ? 'border-amber-200 bg-amber-50/20'
                     : 'border-[#f2d5c7] bg-[#fffcfa]';
 
@@ -294,9 +379,9 @@ export default function DayRoutePlanner({
                   {scenicBefore(act.id).map((s) => (
                     <ScenicDriveCard key={s.id} drive={s} />
                   ))}
-                  <div className={`relative ${cardBorder} border rounded-xl px-3 py-2.5 flex items-center justify-between gap-2`}>
-                    <span className={`absolute -left-[18px] w-3 h-3 rounded-full ${dotCls} border-2 border-white`} />
-                    <div className="min-w-0">
+                  <div className={`relative ${cardBorder} border rounded-xl px-3 py-2.5 flex items-start justify-between gap-2`}>
+                    <span className={`absolute -left-[18px] top-3.5 w-3 h-3 rounded-full ${dotCls} border-2 border-white`} />
+                    <div className="min-w-0 flex-1">
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="text-[10px] font-bold uppercase px-1.5 py-0.5 rounded bg-stone-100 text-slate-600">{act.timeSlot}</span>
                         <span className="text-[11px] font-bold text-slate-700">{formatMinutes(st.arriveMin)} – {formatMinutes(st.departMin)}</span>
@@ -322,8 +407,28 @@ export default function DayRoutePlanner({
                         {act.hoursLabel && <span>· Hours: {act.hoursLabel}</span>}
                         <span>· {cost === 0 ? 'Free' : `${formatMoney(cost, 2)} group`}</span>
                       </div>
+
+                      {/* Hourly Weather Reaction Strip for This Scheduled Stop */}
+                      {wEval && wEval.metrics && (
+                        <div className={`mt-2 rounded-lg border px-2.5 py-1.5 text-[11px] space-y-0.5 ${weatherBadgeClasses(wEval.status)}`}>
+                          <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 font-bold">
+                            <span>
+                              {wEval.metrics.icon} {wEval.metrics.avgTemp}°F · {wEval.metrics.maxPrecipProb}% rain · {wEval.metrics.maxWind} mph
+                            </span>
+                            <span className="px-1.5 py-0.2 rounded bg-white/75 text-[10px] font-extrabold">
+                              {wEval.status === 'avoid' ? '⛔' : wEval.status === 'caution' ? '⚠' : wEval.status === 'indoor_bonus' ? '🏠' : '✓'} {wEval.badge}
+                            </span>
+                          </div>
+                          <div className="leading-snug opacity-95">
+                            {wEval.advice}
+                            {wEval.betterWindow && (
+                              <span className="font-extrabold"> · Better window: {wEval.betterWindow}</span>
+                            )}
+                          </div>
+                        </div>
+                      )}
                     </div>
-                    <div className="flex items-center gap-1 shrink-0">
+                    <div className="flex items-center gap-1 shrink-0 pt-0.5">
                       <button
                         type="button"
                         onClick={() => onOpenMedia(act.id, 'overview')}
@@ -391,12 +496,12 @@ export default function DayRoutePlanner({
               Select Activities for Day {dayObj.day} ({dayObj.shortDate})
             </h3>
             <p className="text-xs text-slate-500">
-              Toggle stops on/off, preview photos/videos/Reels, and check live time guardrails.
+              Toggle stops on/off, preview photos/videos/Reels, and check live time & hourly weather suitability.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
             <div className="inline-flex rounded-lg bg-stone-100 p-0.5 text-xs font-semibold">
-              {['all', 'free', 'paid', 'active'].map((f) => (
+              {['all', 'free', 'paid', 'indoor', 'active'].map((f) => (
                 <button
                   key={f}
                   type="button"
@@ -421,7 +526,7 @@ export default function DayRoutePlanner({
 
         {showAddForm && (
           <form onSubmit={handleSubmitCustom} className="p-3.5 rounded-xl bg-stone-50 border border-stone-200 space-y-3">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
               <input
                 type="text" required placeholder="Activity name (e.g., Sunset Point)"
                 value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })}
@@ -432,6 +537,16 @@ export default function DayRoutePlanner({
                 value={form.location} onChange={(e) => setForm({ ...form, location: e.target.value })}
                 className="rounded-lg border border-stone-300 px-3 py-1.5 text-xs bg-white"
               />
+              <select
+                value={form.weatherProfile} onChange={(e) => setForm({ ...form, weatherProfile: e.target.value })}
+                className="rounded-lg border border-stone-300 px-2.5 py-1.5 text-xs bg-white"
+              >
+                <option value="outdoor_scenic">Outdoor / Scenic</option>
+                <option value="hike">Hike / Trail</option>
+                <option value="indoor">Indoor / Museum</option>
+                <option value="indoor_outdoor">Indoor + Outdoor Mix</option>
+                <option value="stargazing">Stargazing / Night Sky</option>
+              </select>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
               <select
@@ -480,13 +595,16 @@ export default function DayRoutePlanner({
             const passApplied = passType !== 'none' && act.coveredByATB && cost < noPass;
             const reelCount = Array.isArray(act.instagramReels) ? act.instagramReels.length : 0;
             const feas = checkCandidateFeasibility(dayObj, act, activeActs, dep);
+            const wEval =
+              stopWeatherMap[act.id] ||
+              evaluateActivityWeather(act, dayWeather, act.bestStart, act.bestStart != null ? act.bestStart + Math.round((act.durationHours || 1) * 60) : undefined);
 
             return (
               <div
                 key={act.id}
                 onClick={() => onToggleActivity(act.id)}
                 className={`cursor-pointer rounded-xl border overflow-hidden transition flex flex-col justify-between ${
-                  act.active ? 'border-[#c85a32] bg-[#fffcfa] shadow-xs' : 'border-stone-200 bg-stone-50/70 opacity-80 hover:opacity-100'
+                  act.active ? 'border-[#c85a32] bg-[#fffcfa] shadow-xs' : 'border-stone-200 bg-stone-50/70 opacity-85 hover:opacity-100'
                 }`}
               >
                 <div className="relative h-32 bg-slate-900 overflow-hidden group">
@@ -497,7 +615,7 @@ export default function DayRoutePlanner({
                     className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-slate-950/25" />
-                  <div className="absolute top-2 left-2 flex flex-wrap items-center gap-1">
+                  <div className="absolute top-2 left-2 right-8 flex flex-wrap items-center gap-1">
                     <span className={`text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full text-white ${act.category === 'free' ? 'bg-emerald-500/95' : 'bg-orange-500/95'}`}>
                       {act.category}
                     </span>
@@ -519,6 +637,14 @@ export default function DayRoutePlanner({
                     >
                       {feas.status === 'conflict' ? `⛔ ${feas.label}` : feas.status === 'warn' ? `⚠ ${feas.label}` : `✓ ${feas.label}`}
                     </span>
+                    {wEval && wEval.metrics && (
+                      <span
+                        title={wEval.advice}
+                        className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full ${weatherPillSolidClasses(wEval.status)}`}
+                      >
+                        {wEval.metrics.icon} {wEval.metrics.avgTemp}° · {wEval.badge}
+                      </span>
+                    )}
                   </div>
                   <div className="absolute top-2 right-2">
                     {act.active ? (
@@ -547,6 +673,12 @@ export default function DayRoutePlanner({
                       {act.hoursLabel && <span>🕒 {act.hoursLabel}</span>}
                       {act.bestWindowLabel && <span className="text-[#9a3412]">★ Best: {act.bestWindowLabel}</span>}
                     </div>
+                    {wEval && (wEval.status === 'avoid' || wEval.status === 'caution' || wEval.status === 'indoor_bonus') && (
+                      <div className={`mt-1.5 text-[11px] font-semibold border rounded-lg px-2 py-1 leading-snug ${weatherBadgeClasses(wEval.status)}`}>
+                        {wEval.metrics?.icon} {wEval.advice}
+                        {wEval.betterWindow && <span className="font-extrabold"> · Better: {wEval.betterWindow}</span>}
+                      </div>
+                    )}
                     {feas.status === 'conflict' && (
                       <div className="mt-1.5 text-[11px] font-semibold text-rose-700 bg-rose-50 border border-rose-200 rounded-lg px-2 py-1">
                         {feas.reason}

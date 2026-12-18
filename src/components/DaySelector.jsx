@@ -2,7 +2,15 @@ import React from 'react';
 import { getActivityCost, formatMoney } from '../utils/budget';
 import { simulateDaySchedule } from '../utils/routeHelpers';
 
-export default function DaySelector({ days, activities, selectedDay, passType, departureTimes = {}, onSelectDay }) {
+export default function DaySelector({
+  days,
+  activities,
+  selectedDay,
+  passType,
+  departureTimes = {},
+  weatherByDay = {},
+  onSelectDay,
+}) {
   return (
     <div className="bg-white rounded-2xl border border-stone-200 shadow-sm p-3">
       <div className="flex items-center justify-between mb-2 px-1">
@@ -21,6 +29,7 @@ export default function DaySelector({ days, activities, selectedDay, passType, d
             .sort((a, b) => (a.order || 0) - (b.order || 0));
           const dayCost = activeActs.reduce((s, a) => s + getActivityCost(a, passType), 0);
           const sim = simulateDaySchedule(d, activeActs, departureTimes[d.day] || d.defaultDeparture);
+          const w = weatherByDay[d.day];
           const dotColor =
             sim.level === 'conflict'
               ? 'bg-rose-500 ring-2 ring-rose-200'
@@ -35,7 +44,7 @@ export default function DaySelector({ days, activities, selectedDay, passType, d
               key={d.day}
               type="button"
               onClick={() => onSelectDay(d.day)}
-              className={`shrink-0 text-left rounded-xl border px-3 py-2 w-40 transition ${
+              className={`shrink-0 text-left rounded-xl border px-3 py-2 w-44 transition ${
                 isSelected
                   ? 'border-[#c85a32] bg-[#fff5f0] ring-1 ring-[#c85a32] shadow-sm'
                   : 'border-stone-200 bg-stone-50/70 hover:bg-stone-100'
@@ -48,7 +57,15 @@ export default function DaySelector({ days, activities, selectedDay, passType, d
                 <span className={`w-2 h-2 rounded-full ${dotColor}`} />
               </div>
               <div className="text-xs font-bold text-slate-900 truncate mt-0.5">{d.overnight || d.destination}</div>
-              <div className="flex items-center justify-between text-[10px] text-slate-500 mt-1">
+              {w && (
+                <div className="flex items-center justify-between text-[10px] font-semibold text-slate-600 mt-1">
+                  <span>{w.icon} {w.high}°/{w.low}°F</span>
+                  {w.precipMax >= 25 && (
+                    <span className="text-sky-700 font-bold">💧{w.precipMax}%</span>
+                  )}
+                </div>
+              )}
+              <div className="flex items-center justify-between text-[10px] text-slate-500 mt-0.5">
                 <span>{d.driveMiles} mi · {activeActs.length} stops</span>
                 <span className={`font-bold ${dayCost > 0 ? 'text-slate-800' : 'text-emerald-700'}`}>
                   {dayCost > 0 ? formatMoney(dayCost) : 'Free'}
