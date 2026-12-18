@@ -257,3 +257,9 @@ export function buildGoogleMapsRouteUrl(dayObj, activeActivities) {
   const base = `https://www.google.com/maps/dir/?api=1&origin=${origin}&destination=${dest}&travelmode=driving`;
   return waypoints ? `${base}&waypoints=${waypoints}` : base;
 }
+
+// Real photo for a stop (downloaded into /public/media/stops), falling back
+// to the older shared regional image if a stop has none.
+export function getActivityPhotoSrc(act) {
+  return act.photo ? `/media/stops/${act.photo}` : `/media/${act.photoKey || 'westtexas'}.jpg`;
+}

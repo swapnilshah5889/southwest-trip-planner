@@ -3,7 +3,7 @@ import {
   X, Play, PlayCircle, Instagram, MapPin, Clock, Wallet, Sparkles, ExternalLink, Trash2, Film,
 } from 'lucide-react';
 import { getActivityCost, formatMoney, SPLIT_WAYS } from '../utils/budget';
-import { extractInstagramEmbedUrl } from '../utils/routeHelpers';
+import { extractInstagramEmbedUrl, getActivityPhotoSrc } from '../utils/routeHelpers';
 
 export default function ActivityMediaModal({
   activity,
@@ -19,7 +19,7 @@ export default function ActivityMediaModal({
 
   if (!activity) return null;
 
-  const photoSrc = `/media/${activity.photoKey || 'westtexas'}.jpg`;
+  const photoSrc = getActivityPhotoSrc(activity);
   const cost = getActivityCost(activity, passType);
   const igTag = (activity.instagramTag || activity.name.toLowerCase().replace(/[^a-z0-9]/g, '')).replace(/^#/, '');
   const igExploreUrl = `https://www.instagram.com/explore/tags/${encodeURIComponent(igTag)}/`;
@@ -51,6 +51,18 @@ export default function ActivityMediaModal({
         <div className="relative h-44 sm:h-52 bg-slate-900 shrink-0">
           <img src={photoSrc} alt={activity.name} className="w-full h-full object-cover opacity-90" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/35 to-transparent" />
+          {activity.photoCredit && (
+            <a
+              href={activity.photoPage}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="absolute top-3 left-3 max-w-[60%] truncate text-[9px] text-white/70 hover:text-white bg-slate-900/40 px-1.5 py-0.5 rounded"
+              title={activity.photoCredit}
+            >
+              Photo: {activity.photoCredit}
+            </a>
+          )}
           <button
             type="button"
             onClick={onClose}

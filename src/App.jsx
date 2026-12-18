@@ -203,6 +203,7 @@ export default function App() {
             <DayRoutePlanner
               dayObj={currentDay}
               dayActivities={currentDayActivities}
+              scenicDrives={(tripData.scenicDrives || []).filter((s) => s.day === currentDay.day)}
               passType={settings.passType}
               departureTime={departureTimes[currentDay.day]}
               onChangeDeparture={(dayNum, time) => setDepartureTimes((prev) => ({ ...prev, [dayNum]: time }))}

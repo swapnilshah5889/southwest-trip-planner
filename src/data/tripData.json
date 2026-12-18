@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Dallas \u2194 Phoenix Southwest Loop",
+    "title": "Dallas ↔ Phoenix Southwest Loop",
     "startDate": "2026-12-24",
     "endDate": "2027-01-01",
     "totalDays": 9,
@@ -19,7 +19,7 @@
       "day": 1,
       "dateLabel": "Thu, Dec 24",
       "shortDate": "Dec 24",
-      "title": "Dallas \u2192 Santa Fe, NM",
+      "title": "Dallas → Santa Fe, NM",
       "origin": "Valley Ranch, Irving, TX",
       "destination": "Santa Fe Plaza, Santa Fe, NM",
       "defaultDeparture": "07:00",
@@ -36,8 +36,8 @@
         32.7938,
         -96.7659
       ],
-      "holidayBadge": "Christmas Eve \u00b7 Farolito Walk",
-      "routeCorridor": "US-287 N \u2192 I-40 W \u2192 US-285 N",
+      "holidayBadge": "Christmas Eve · Farolito Walk",
+      "routeCorridor": "US-287 N → I-40 W → US-285 N",
       "summary": "Depart Irving early morning, break up the drive at Cadillac Ranch and Santa Rosa, and arrive in Santa Fe for the Christmas Eve Canyon Road Farolito Walk.",
       "dateISO": "2026-12-24",
       "originCoords": [
@@ -54,7 +54,7 @@
       "day": 2,
       "dateLabel": "Fri, Dec 25",
       "shortDate": "Dec 25",
-      "title": "Santa Fe \u2192 Phoenix, AZ",
+      "title": "Santa Fe → Phoenix, AZ",
       "origin": "Santa Fe Plaza, Santa Fe, NM",
       "destination": "Phoenix, AZ",
       "defaultDeparture": "08:30",
@@ -67,8 +67,8 @@
         33.4484,
         -112.074
       ],
-      "holidayBadge": "Christmas Day \u00b7 Arrive Phoenix",
-      "routeCorridor": "I-25 S \u2192 I-40 W \u2192 AZ-89A / I-17 S",
+      "holidayBadge": "Christmas Day · Arrive Phoenix",
+      "routeCorridor": "I-25 S → I-40 W → AZ-89A / I-17 S",
       "summary": "Scenic Christmas Day drive through Old Town Albuquerque and Flagstaff's Oak Creek Vista before arriving at your friend's place in Phoenix.",
       "dateISO": "2026-12-25",
       "originCoords": [
@@ -100,7 +100,7 @@
       ],
       "holidayBadge": "No Highway Driving",
       "routeCorridor": "Local Phoenix & Scottsdale Loop",
-      "summary": "Easy recovery day with warm 60s\u00b0F desert trails at Papago Park, Old Town Scottsdale, and evening Luminarias at Desert Botanical Garden.",
+      "summary": "Easy recovery day with warm 60s°F desert trails at Papago Park, Old Town Scottsdale, and evening Luminarias at Desert Botanical Garden.",
       "dateISO": "2026-12-26",
       "originCoords": [
         33.4484,
@@ -130,8 +130,8 @@
         -111.761
       ],
       "holidayBadge": "Scenic Day Trip",
-      "routeCorridor": "I-17 N \u2192 AZ-179 Red Rock Scenic Byway",
-      "summary": "Head north for a full day in Sedona's red rock country\u2014Chapel of the Holy Cross, Cathedral Rock vistas, and Airport Mesa before returning to Phoenix.",
+      "routeCorridor": "I-17 N → AZ-179 Red Rock Scenic Byway",
+      "summary": "Head north for a full day in Sedona's red rock country—Chapel of the Holy Cross, Cathedral Rock vistas, and Airport Mesa before returning to Phoenix.",
       "dateISO": "2026-12-27",
       "originCoords": [
         33.4484,
@@ -161,7 +161,7 @@
         -112.074
       ],
       "holidayBadge": "Local Phoenix Day",
-      "routeCorridor": "South Mountain \u2192 AZ-51 N \u2192 AZ-101",
+      "routeCorridor": "South Mountain → AZ-51 N → AZ-101",
       "summary": "Pair a morning scenic drive or hike at South Mountain Dobbins Lookout with the interactive Musical Instrument Museum or Heard Museum.",
       "dateISO": "2026-12-28",
       "originCoords": [
@@ -193,7 +193,7 @@
       ],
       "holidayBadge": "Flexible Rest Day",
       "routeCorridor": "Camelback / Scottsdale Corridor",
-      "summary": "Flexible final day in Phoenix\u2014catch a morning hike, tour Taliesin West, or relax and prep for the Southern New Mexico return leg.",
+      "summary": "Flexible final day in Phoenix—catch a morning hike, tour Taliesin West, or relax and prep for the Southern New Mexico return leg.",
       "dateISO": "2026-12-29",
       "originCoords": [
         33.4484,
@@ -209,7 +209,7 @@
       "day": 7,
       "dateLabel": "Wed, Dec 30",
       "shortDate": "Dec 30",
-      "title": "Phoenix \u2192 Tucson \u2192 White Sands, NM",
+      "title": "Phoenix → Tucson → White Sands, NM",
       "origin": "Phoenix, AZ",
       "destination": "Alamogordo, NM",
       "defaultDeparture": "07:30",
@@ -223,7 +223,7 @@
         -106.17
       ],
       "holidayBadge": "Sunset Dune Sledding",
-      "routeCorridor": "I-10 E \u2192 US-70 E",
+      "routeCorridor": "I-10 E → US-70 E",
       "summary": "Drive east on the Southern Route via Saguaro National Park West and Mesilla Plaza, arriving at White Sands for sunset dune sledding.",
       "dateISO": "2026-12-30",
       "originCoords": [
@@ -240,7 +240,7 @@
       "day": 8,
       "dateLabel": "Thu, Dec 31",
       "shortDate": "Dec 31",
-      "title": "White Sands \u2192 Carlsbad, NM",
+      "title": "White Sands → Carlsbad, NM",
       "origin": "Alamogordo, NM",
       "destination": "Carlsbad, NM",
       "defaultDeparture": "08:30",
@@ -254,8 +254,8 @@
         -104.444
       ],
       "holidayBadge": "New Year's Eve",
-      "routeCorridor": "US-82 E \u2192 US-62/180 W",
-      "summary": "Explore Carlsbad Caverns' 56\u00b0F Big Room (timed entry required) and catch El Capitan views at Guadalupe Mountains National Park.",
+      "routeCorridor": "US-82 E → US-62/180 W",
+      "summary": "Explore Carlsbad Caverns' 56°F Big Room (timed entry required) and catch El Capitan views at Guadalupe Mountains National Park.",
       "dateISO": "2026-12-31",
       "originCoords": [
         32.8995,
@@ -271,7 +271,7 @@
       "day": 9,
       "dateLabel": "Fri, Jan 1",
       "shortDate": "Jan 1",
-      "title": "Carlsbad, NM \u2192 Dallas, TX",
+      "title": "Carlsbad, NM → Dallas, TX",
       "origin": "Carlsbad, NM",
       "destination": "Valley Ranch, Irving, TX",
       "defaultDeparture": "09:00",
@@ -285,7 +285,7 @@
         -96.7659
       ],
       "holidayBadge": "New Year's Day Return",
-      "routeCorridor": "US-180 E \u2192 TX-176 E \u2192 I-20 E",
+      "routeCorridor": "US-180 E → TX-176 E → I-20 E",
       "summary": "Straightforward New Year's Day return across West Texas, arriving back in Irving/Dallas by evening.",
       "dateISO": "2027-01-01",
       "originCoords": [
@@ -325,10 +325,10 @@
         "Bring spray paint",
         "20-min I-40 pit stop"
       ],
-      "bestTime": "Early afternoon\u2014wear closed-toe shoes if the field is muddy.",
+      "bestTime": "Early afternoon—wear closed-toe shoes if the field is muddy.",
       "youtubeId": "EWYAGijqOpA",
       "youtubeStart": 1544,
-      "youtubeTitle": "Route 66 Adventure to Amarillo \u2014 Cadillac Ranch",
+      "youtubeTitle": "Route 66 Adventure to Amarillo — Cadillac Ranch",
       "instagramTag": "cadillacranch",
       "instagramReels": [],
       "coords": [
@@ -340,8 +340,11 @@
       "bestStart": 600,
       "bestEnd": 990,
       "hoursLabel": "Open 24h (daylight best)",
-      "bestWindowLabel": "10:00 AM\u20134:30 PM",
-      "closedDates": []
+      "bestWindowLabel": "10:00 AM–4:30 PM",
+      "closedDates": [],
+      "photo": "d1-cadillac.jpg",
+      "photoCredit": "Thcipriani · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Cadillac_Ranch_sunrise.jpg"
     },
     {
       "id": "d1-paloduro",
@@ -359,7 +362,7 @@
       "extraFee": 0,
       "coveredByATB": false,
       "active": false,
-      "priceNote": "$8/adult \u00b7 12 & under free",
+      "priceNote": "$8/adult · 12 & under free",
       "note": "Optional scenic canyon detour; adds ~1.5 hrs.",
       "photoKey": "westtexas",
       "description": "The second-largest canyon system in the United States drops 800 feet below the flat Texas plains into vibrant red sandstone walls and hoodoos. Even a quick rim overlook and scenic floor drive deliver dramatic Southwest vistas.",
@@ -371,7 +374,7 @@
       "bestTime": "Mid-afternoon light hits the red canyon walls best; allow ~1.5 hrs total.",
       "youtubeId": "EWYAGijqOpA",
       "youtubeStart": 894,
-      "youtubeTitle": "Palo Duro Canyon State Park \u2014 Texas Panhandle",
+      "youtubeTitle": "Palo Duro Canyon State Park — Texas Panhandle",
       "instagramTag": "palodurocanyon",
       "instagramReels": [],
       "coords": [
@@ -382,9 +385,12 @@
       "closeMin": 1260,
       "bestStart": 660,
       "bestEnd": 990,
-      "hoursLabel": "7:00 AM\u20139:00 PM",
-      "bestWindowLabel": "11:00 AM\u20134:30 PM",
-      "closedDates": []
+      "hoursLabel": "7:00 AM–9:00 PM",
+      "bestWindowLabel": "11:00 AM–4:30 PM",
+      "closedDates": [],
+      "photo": "d1-paloduro.jpg",
+      "photoCredit": "Kimberly Vardeman from Lubbock, TX, USA · CC BY 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Palo_Duro_Canyon_2.jpg"
     },
     {
       "id": "d1-bluehole",
@@ -405,7 +411,7 @@
       "priceNote": "Free winter viewing",
       "note": "Crystal-clear 81-ft sapphire spring right off I-40.",
       "photoKey": "westtexas",
-      "description": "A crystal-clear, 81-foot-deep artesian sapphire spring tucked right off I-40 in Santa Rosa. Maintaining a constant 62\u00b0F year-round, it's an effortless leg-stretcher and photo stop before climbing toward Santa Fe.",
+      "description": "A crystal-clear, 81-foot-deep artesian sapphire spring tucked right off I-40 in Santa Rosa. Maintaining a constant 62°F year-round, it's an effortless leg-stretcher and photo stop before climbing toward Santa Fe.",
       "highlights": [
         "81-ft sapphire spring",
         "5 mins off I-40",
@@ -414,7 +420,7 @@
       "bestTime": "Afternoon sun makes the turquoise water glow bright blue.",
       "youtubeId": "EWYAGijqOpA",
       "youtubeStart": 170,
-      "youtubeTitle": "Santa Rosa Blue Hole \u2014 Route 66 New Mexico",
+      "youtubeTitle": "Santa Rosa Blue Hole — Route 66 New Mexico",
       "instagramTag": "santarosabluehole",
       "instagramReels": [],
       "coords": [
@@ -425,9 +431,12 @@
       "closeMin": 1200,
       "bestStart": 660,
       "bestEnd": 990,
-      "hoursLabel": "7:00 AM\u20138:00 PM",
-      "bestWindowLabel": "11:00 AM\u20134:30 PM",
-      "closedDates": []
+      "hoursLabel": "7:00 AM–8:00 PM",
+      "bestWindowLabel": "11:00 AM–4:30 PM",
+      "closedDates": [],
+      "photo": "d1-bluehole.jpg",
+      "photoCredit": "Eric T Gunther · CC BY 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Blue_Hole_New_Mexico_dive.JPG"
     },
     {
       "id": "d1-farolito",
@@ -448,13 +457,13 @@
       "priceNote": "Free Christmas Eve tradition",
       "note": "Thousands of glowing paper-bag lanterns & bonfires from sunset to ~9 PM.",
       "photoKey": "santafe",
-      "description": "Santa Fe's beloved Christmas Eve tradition transforms historic adobe-lined Canyon Road into a glowing mile-long corridor of thousands of candlelit paper-bag farolitos, crackling pi\u00f1on bonfires, and warm cider.",
+      "description": "Santa Fe's beloved Christmas Eve tradition transforms historic adobe-lined Canyon Road into a glowing mile-long corridor of thousands of candlelit paper-bag farolitos, crackling piñon bonfires, and warm cider.",
       "highlights": [
         "Thousands of farolitos",
-        "Pi\u00f1on wood bonfires",
+        "Piñon wood bonfires",
         "Historic adobe galleries"
       ],
-      "bestTime": "Arrive around 5:30 PM at dusk; bundle up for 25\u201335\u00b0F mountain air.",
+      "bestTime": "Arrive around 5:30 PM at dusk; bundle up for 25–35°F mountain air.",
       "youtubeId": "8l3K0V4LioU",
       "youtubeStart": 0,
       "youtubeTitle": "Christmas Eve in Santa Fe | Canyon Road Farolito Walk",
@@ -468,9 +477,12 @@
       "closeMin": 1260,
       "bestStart": 1050,
       "bestEnd": 1230,
-      "hoursLabel": "5:00 PM\u20139:00 PM (Dec 24)",
-      "bestWindowLabel": "5:30 PM\u20138:30 PM",
-      "closedDates": []
+      "hoursLabel": "5:00 PM–9:00 PM (Dec 24)",
+      "bestWindowLabel": "5:30 PM–8:30 PM",
+      "closedDates": [],
+      "photo": "d1-farolito.jpg",
+      "photoCredit": "MARELBU · CC BY 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Canyon_Road_-_Santa_Fe,_New_Mexico,_USA_-_panoramio_(6).jpg"
     },
     {
       "id": "d2-sfmorning",
@@ -497,7 +509,7 @@
         "Crisp mountain morning",
         "Great coffee & photos"
       ],
-      "bestTime": "8:00\u20138:45 AM for peaceful empty streets and golden morning light.",
+      "bestTime": "8:00–8:45 AM for peaceful empty streets and golden morning light.",
       "youtubeId": "AKLTHsEqyiI",
       "youtubeStart": 0,
       "youtubeTitle": "Santa Fe Christmas Charm & Adobe Streets",
@@ -512,8 +524,11 @@
       "bestStart": 450,
       "bestEnd": 600,
       "hoursLabel": "Open 24h",
-      "bestWindowLabel": "7:30 AM\u201310:00 AM",
-      "closedDates": []
+      "bestWindowLabel": "7:30 AM–10:00 AM",
+      "closedDates": [],
+      "photo": "d2-sfmorning.jpg",
+      "photoCredit": "Wikimedia Commons user · CC BY 2.0",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Santa_Fe_Plaza.jpg"
     },
     {
       "id": "d2-abqoldtown",
@@ -555,8 +570,11 @@
       "bestStart": 570,
       "bestEnd": 780,
       "hoursLabel": "Plaza open 24h",
-      "bestWindowLabel": "9:30 AM\u20131:00 PM",
-      "closedDates": []
+      "bestWindowLabel": "9:30 AM–1:00 PM",
+      "closedDates": [],
+      "photo": "d2-abqoldtown.jpg",
+      "photoCredit": "Don McCulley · CC0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:San_Felipe_de_Neri_Church_IMG_5545.jpg"
     },
     {
       "id": "d2-oakcreek",
@@ -565,7 +583,7 @@
       "timeSlot": "Afternoon",
       "durationHours": 1,
       "name": "Oak Creek Vista Scenic Drive (AZ-89A)",
-      "location": "Flagstaff \u2192 Sedona, AZ",
+      "location": "Flagstaff → Sedona, AZ",
       "mapsQuery": "Oak Creek Vista, Flagstaff, AZ",
       "category": "free",
       "pricingType": "free",
@@ -597,9 +615,12 @@
       "closeMin": 1080,
       "bestStart": 780,
       "bestEnd": 1020,
-      "hoursLabel": "Daylight (6 AM\u20136 PM)",
-      "bestWindowLabel": "1:00 PM\u20135:00 PM",
-      "closedDates": []
+      "hoursLabel": "Daylight (6 AM–6 PM)",
+      "bestWindowLabel": "1:00 PM–5:00 PM",
+      "closedDates": [],
+      "photo": "d2-oakcreek.jpg",
+      "photoCredit": "Brady Smith; Coconino National Forest · CC BY-SA 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Panorama_of_Oak_Creek_Canyon_as_seen_from_the_overlook_vista_(4107520102).jpg"
     },
     {
       "id": "d3-papago",
@@ -620,7 +641,7 @@
       "priceNote": "Free",
       "note": "Easy 0.3-mile walk up red sandstone framing the Phoenix skyline.",
       "photoKey": "phoenix",
-      "description": "A short, family-friendly 0.3-mile trail winds up eroded red sandstone to a natural cave window framing downtown Phoenix and palm-lined lagoons\u2014ideal for a relaxed 65\u00b0F winter morning.",
+      "description": "A short, family-friendly 0.3-mile trail winds up eroded red sandstone to a natural cave window framing downtown Phoenix and palm-lined lagoons—ideal for a relaxed 65°F winter morning.",
       "highlights": [
         "0.3-mi easy climb",
         "Iconic sandstone window",
@@ -640,9 +661,12 @@
       "closeMin": 1380,
       "bestStart": 510,
       "bestEnd": 690,
-      "hoursLabel": "5:00 AM\u201311:00 PM",
-      "bestWindowLabel": "8:30 AM\u201311:30 AM",
-      "closedDates": []
+      "hoursLabel": "5:00 AM–11:00 PM",
+      "bestWindowLabel": "8:30 AM–11:30 AM",
+      "closedDates": [],
+      "photo": "d3-papago.jpg",
+      "photoCredit": "Bigmacthealmanac · CC0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Hole-in-the-Rock_at_Papago_Park_hangout.jpg"
     },
     {
       "id": "d3-oldtownscottsdale",
@@ -683,9 +707,12 @@
       "closeMin": 1320,
       "bestStart": 690,
       "bestEnd": 960,
-      "hoursLabel": "9:00 AM\u201310:00 PM",
-      "bestWindowLabel": "11:30 AM\u20134:00 PM",
-      "closedDates": []
+      "hoursLabel": "9:00 AM–10:00 PM",
+      "bestWindowLabel": "11:30 AM–4:00 PM",
+      "closedDates": [],
+      "photo": "d3-oldtownscottsdale.jpg",
+      "photoCredit": "User:Joseph Plotz · Public domain · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Scottsdale_Waterfront_Condos.JPG"
     },
     {
       "id": "d3-dbg-luminarias",
@@ -703,8 +730,8 @@
       "extraFee": 0,
       "coveredByATB": false,
       "active": true,
-      "priceNote": "$39.95/adult \u00b7 $18.95 youth (evening)",
-      "note": "8,000+ glowing luminarias among giant saguaros (5 PM\u20139:30 PM).",
+      "priceNote": "$39.95/adult · $18.95 youth (evening)",
+      "note": "8,000+ glowing luminarias among giant saguaros (5 PM–9:30 PM).",
       "photoKey": "phoenix",
       "description": "Over 8,000 hand-lit luminaria bags line the Sonoran Desert trails amidst towering saguaro cacti, accompanied by live acoustic music, holiday lights, and warm cider under the desert stars.",
       "highlights": [
@@ -715,7 +742,7 @@
       "bestTime": "Enter around 5:00 PM to catch desert twilight fading into glowing night.",
       "youtubeId": "v5KMgb2cxqw",
       "youtubeStart": 0,
-      "youtubeTitle": "Desert Botanical Garden Arizona \u2014 Into The Night",
+      "youtubeTitle": "Desert Botanical Garden Arizona — Into The Night",
       "instagramTag": "desertbotanicalgarden",
       "instagramReels": [],
       "coords": [
@@ -726,11 +753,14 @@
       "closeMin": 1290,
       "bestStart": 1020,
       "bestEnd": 1230,
-      "hoursLabel": "5:00 PM\u20139:30 PM",
-      "bestWindowLabel": "5:00 PM\u20138:30 PM",
+      "hoursLabel": "5:00 PM–9:30 PM",
+      "bestWindowLabel": "5:00 PM–8:30 PM",
       "closedDates": [
         "2026-12-25"
-      ]
+      ],
+      "photo": "d3-dbg-luminarias.jpg",
+      "photoCredit": "Dru Bloomfield from Scottsdale, Arizona, USA · CC BY 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Las_Noches_de_las_Luminarias,_DBG_Phx.jpg"
     },
     {
       "id": "d3-dbg-day",
@@ -748,7 +778,7 @@
       "extraFee": 0,
       "coveredByATB": false,
       "active": false,
-      "priceNote": "$32.95/adult \u00b7 $14.95 youth (2\u201317)",
+      "priceNote": "$32.95/adult · $14.95 youth (2–17)",
       "note": "Swap with Luminarias if you prefer daytime Sonoran Desert trails.",
       "photoKey": "phoenix",
       "description": "Explore 50,000 desert plants across five paved loop trails showcasing giant saguaros, agave gardens, and desert wildflowers against the dramatic red Papago buttes.",
@@ -771,11 +801,14 @@
       "closeMin": 960,
       "bestStart": 540,
       "bestEnd": 870,
-      "hoursLabel": "8:00 AM\u20134:00 PM",
-      "bestWindowLabel": "9:00 AM\u20132:30 PM",
+      "hoursLabel": "8:00 AM–4:00 PM",
+      "bestWindowLabel": "9:00 AM–2:30 PM",
       "closedDates": [
         "2026-12-25"
-      ]
+      ],
+      "photo": "d3-dbg-day.jpg",
+      "photoCredit": "Simeon87 · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Desert_Botanical_Garden_Phoenix_Arizona_53.JPG"
     },
     {
       "id": "d4-chapel",
@@ -816,11 +849,14 @@
       "closeMin": 1020,
       "bestStart": 540,
       "bestEnd": 720,
-      "hoursLabel": "9:00 AM\u20135:00 PM",
-      "bestWindowLabel": "9:00 AM\u201312:00 PM",
+      "hoursLabel": "9:00 AM–5:00 PM",
+      "bestWindowLabel": "9:00 AM–12:00 PM",
       "closedDates": [
         "2026-12-25"
-      ]
+      ],
+      "photo": "d4-chapel.jpg",
+      "photoCredit": "Matthew P. Del Buono · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Holy_Cross,_Sedona,_AZ.jpg"
     },
     {
       "id": "d4-airportmesa",
@@ -839,18 +875,18 @@
       "coveredByATB": false,
       "active": true,
       "priceNote": "Free viewpoints",
-      "note": "Panoramic 360\u00b0 red rock views + walkable Uptown cafes.",
+      "note": "Panoramic 360° red rock views + walkable Uptown cafes.",
       "photoKey": "sedona",
-      "description": "One of Sedona's signature 360-degree viewpoints perched above town, delivering jaw-dropping views of Coffee Pot Rock, Snoopy Rock, and Thunder Mountain\u2014paired with walkable Uptown cafes.",
+      "description": "One of Sedona's signature 360-degree viewpoints perched above town, delivering jaw-dropping views of Coffee Pot Rock, Snoopy Rock, and Thunder Mountain—paired with walkable Uptown cafes.",
       "highlights": [
-        "360\u00b0 red rock panorama",
+        "360° red rock panorama",
         "Short trail to overlook",
         "Uptown Sedona dining"
       ],
       "bestTime": "Late afternoon golden hour turns the red rocks deep scarlet.",
       "youtubeId": "gzk-D-ipyMY",
       "youtubeStart": 0,
-      "youtubeTitle": "Airport Mesa Overlook Trail \u2014 Sedona",
+      "youtubeTitle": "Airport Mesa Overlook Trail — Sedona",
       "instagramTag": "sedonaarizona",
       "instagramReels": [],
       "coords": [
@@ -861,9 +897,12 @@
       "closeMin": 1200,
       "bestStart": 840,
       "bestEnd": 1050,
-      "hoursLabel": "6:00 AM\u20138:00 PM",
-      "bestWindowLabel": "2:00 PM\u20135:30 PM",
-      "closedDates": []
+      "hoursLabel": "6:00 AM–8:00 PM",
+      "bestWindowLabel": "2:00 PM–5:30 PM",
+      "closedDates": [],
+      "photo": "d4-airportmesa.jpg",
+      "photoCredit": "sedona.org · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Airport_Mesa.jpg"
     },
     {
       "id": "d4-meteor",
@@ -881,10 +920,10 @@
       "extraFee": 0,
       "coveredByATB": false,
       "active": false,
-      "priceNote": "$22/adult \u00b7 Under 6 free",
+      "priceNote": "$22/adult · Under 6 free",
       "note": "1-mile-wide impact crater; adds ~2 hrs round-trip past Flagstaff.",
       "photoKey": "sedona",
-      "description": "Stand on the rim of Earth's best-preserved meteorite impact site\u2014nearly a mile wide and 550 feet deep\u2014created 50,000 years ago, complete with an interactive Space Discovery Center.",
+      "description": "Stand on the rim of Earth's best-preserved meteorite impact site—nearly a mile wide and 550 feet deep—created 50,000 years ago, complete with an interactive Space Discovery Center.",
       "highlights": [
         "1-mile-wide impact crater",
         "Rim observation decks",
@@ -904,11 +943,14 @@
       "closeMin": 1020,
       "bestStart": 600,
       "bestEnd": 930,
-      "hoursLabel": "8:00 AM\u20135:00 PM",
-      "bestWindowLabel": "10:00 AM\u20133:30 PM",
+      "hoursLabel": "8:00 AM–5:00 PM",
+      "bestWindowLabel": "10:00 AM–3:30 PM",
       "closedDates": [
         "2026-12-25"
-      ]
+      ],
+      "photo": "d4-meteor.jpg",
+      "photoCredit": "National Map Seamless Server · Public domain · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Meteor_Crater_-_Arizona.jpg"
     },
     {
       "id": "d5-southmtn",
@@ -929,7 +971,7 @@
       "priceNote": "Free",
       "note": "Scenic summit drive or crisp morning Sonoran Desert hike.",
       "photoKey": "phoenix",
-      "description": "Drive the winding Summit Road up to 2,330-foot Dobbins Lookout\u2014the highest accessible point in South Mountain Park\u2014for sweeping views across the entire Phoenix Valley and saguaro ridges.",
+      "description": "Drive the winding Summit Road up to 2,330-foot Dobbins Lookout—the highest accessible point in South Mountain Park—for sweeping views across the entire Phoenix Valley and saguaro ridges.",
       "highlights": [
         "Highest Phoenix overlook",
         "Scenic paved summit road",
@@ -949,9 +991,12 @@
       "closeMin": 1140,
       "bestStart": 480,
       "bestEnd": 660,
-      "hoursLabel": "5:00 AM\u20137:00 PM",
-      "bestWindowLabel": "8:00 AM\u201311:00 AM",
-      "closedDates": []
+      "hoursLabel": "5:00 AM–7:00 PM",
+      "bestWindowLabel": "8:00 AM–11:00 AM",
+      "closedDates": [],
+      "photo": "d5-southmtn.jpg",
+      "photoCredit": "J Etzel · CC BY 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Dobbins_Lookout_(28522489664).jpg"
     },
     {
       "id": "d5-mim",
@@ -969,7 +1014,7 @@
       "extraFee": 0,
       "coveredByATB": false,
       "active": true,
-      "priceNote": "$24/adult \u00b7 $10 youth (4\u201312)",
+      "priceNote": "$24/adult · $10 youth (4–12)",
       "note": "Interactive Experience Gallery where everyone can play instruments.",
       "photoKey": "phoenix",
       "description": "A world-class museum featuring 7,500+ instruments from nearly every country on Earth. Wireless headphones automatically play music as you approach each exhibit, and the hands-on Experience Gallery lets everyone play instruments.",
@@ -992,11 +1037,14 @@
       "closeMin": 1020,
       "bestStart": 720,
       "bestEnd": 990,
-      "hoursLabel": "9:00 AM\u20135:00 PM",
-      "bestWindowLabel": "12:00 PM\u20134:30 PM",
+      "hoursLabel": "9:00 AM–5:00 PM",
+      "bestWindowLabel": "12:00 PM–4:30 PM",
       "closedDates": [
         "2026-12-25"
-      ]
+      ],
+      "photo": "d5-mim.jpg",
+      "photoCredit": "Marine 69-71 · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Phoenix-Musical_Instrument_Museum-2.jpg"
     },
     {
       "id": "d5-heard",
@@ -1014,14 +1062,14 @@
       "extraFee": 0,
       "coveredByATB": false,
       "active": false,
-      "priceNote": "$26/adult \u00b7 5 & under free",
-      "note": "Premier Southwest indigenous art & cultural exhibits (10 AM\u20134 PM).",
+      "priceNote": "$26/adult · 5 & under free",
+      "note": "Premier Southwest indigenous art & cultural exhibits (10 AM–4 PM).",
       "photoKey": "phoenix",
       "description": "Internationally acclaimed museum dedicated to Indigenous art and culture of the American Southwest, featuring stunning Pueblo pottery, Navajo textiles, Katsina dolls, and peaceful sculpture courtyards.",
       "highlights": [
         "Southwest Indigenous art",
         "Sculpture courtyards",
-        "10 AM\u20134 PM daily"
+        "10 AM–4 PM daily"
       ],
       "bestTime": "Early afternoon paired with lunch in central Phoenix.",
       "youtubeId": "w0vYB3cQvaA",
@@ -1037,11 +1085,14 @@
       "closeMin": 960,
       "bestStart": 630,
       "bestEnd": 900,
-      "hoursLabel": "10:00 AM\u20134:00 PM",
-      "bestWindowLabel": "10:30 AM\u20133:00 PM",
+      "hoursLabel": "10:00 AM–4:00 PM",
+      "bestWindowLabel": "10:30 AM–3:00 PM",
       "closedDates": [
         "2026-12-25"
-      ]
+      ],
+      "photo": "d5-heard.jpg",
+      "photoCredit": "Yassie · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:HeardMuseum_May2013.jpg"
     },
     {
       "id": "d6-camelback",
@@ -1062,10 +1113,10 @@
       "priceNote": "Free",
       "note": "Classic Phoenix morning summit trail (or relaxed park day with friends).",
       "photoKey": "phoenix",
-      "description": "Tackle one of Phoenix's signature desert peaks\u2014Piestewa Peak Summit Trail or Camelback's scenic lower trails\u2014for classic Sonoran Desert views, or keep Day 6 relaxed with friends.",
+      "description": "Tackle one of Phoenix's signature desert peaks—Piestewa Peak Summit Trail or Camelback's scenic lower trails—for classic Sonoran Desert views, or keep Day 6 relaxed with friends.",
       "highlights": [
         "Signature Phoenix peaks",
-        "60s\u00b0F winter hiking",
+        "60s°F winter hiking",
         "Flexible rest day option"
       ],
       "bestTime": "Start by 8:30 AM for easy trailhead parking.",
@@ -1082,9 +1133,12 @@
       "closeMin": 1140,
       "bestStart": 450,
       "bestEnd": 630,
-      "hoursLabel": "5:00 AM\u20137:00 PM",
-      "bestWindowLabel": "7:30 AM\u201310:30 AM",
-      "closedDates": []
+      "hoursLabel": "5:00 AM–7:00 PM",
+      "bestWindowLabel": "7:30 AM–10:30 AM",
+      "closedDates": [],
+      "photo": "d6-camelback.jpg",
+      "photoCredit": "Dru Bloomfield from Scottsdale, Arizona, USA · CC BY 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Camelback_Mountain_2.jpg"
     },
     {
       "id": "d6-taliesin",
@@ -1102,7 +1156,7 @@
       "extraFee": 0,
       "coveredByATB": false,
       "active": false,
-      "priceNote": "$44/adult audio tour \u00b7 5 & under free",
+      "priceNote": "$44/adult audio tour · 5 & under free",
       "note": "UNESCO architectural desert estate; book timed entry online.",
       "photoKey": "phoenix",
       "description": "Frank Lloyd Wright's winter home and desert architectural laboratory nestled in the McDowell Mountain foothills, built from desert masonry, redwood, and canvas roofs that glow in afternoon sun.",
@@ -1125,11 +1179,14 @@
       "closeMin": 1020,
       "bestStart": 780,
       "bestEnd": 990,
-      "hoursLabel": "9:00 AM\u20135:00 PM",
-      "bestWindowLabel": "1:00 PM\u20134:30 PM",
+      "hoursLabel": "9:00 AM–5:00 PM",
+      "bestWindowLabel": "1:00 PM–4:30 PM",
       "closedDates": [
         "2026-12-25"
-      ]
+      ],
+      "photo": "d6-taliesin.jpg",
+      "photoCredit": "Jwagg0309 · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Taliesin_West,_Scottsdale_2011_015.jpg"
     },
     {
       "id": "d7-saguaro",
@@ -1146,7 +1203,7 @@
       "extraFee": 0,
       "coveredByATB": true,
       "active": true,
-      "priceNote": "$25/vehicle (cashless) \u00b7 Covered by ATB Pass",
+      "priceNote": "$25/vehicle (cashless) · Covered by ATB Pass",
       "note": "Drive the Bajada Loop through giant saguaro cactus forests.",
       "photoKey": "phoenix",
       "description": "Drive the scenic 6-mile Bajada Loop through dense forests of giant multi-armed saguaro cacti in the Tucson Mountain District, with quick pullouts for Signal Hill petroglyphs.",
@@ -1158,7 +1215,7 @@
       "bestTime": "Late morning on your drive east toward New Mexico.",
       "youtubeId": "Nv9xS_4nips",
       "youtubeStart": 0,
-      "youtubeTitle": "Sonoran Desert Saguaro Landscapes \u2014 Arizona",
+      "youtubeTitle": "Sonoran Desert Saguaro Landscapes — Arizona",
       "instagramTag": "saguaronalpark",
       "instagramReels": [],
       "coords": [
@@ -1169,9 +1226,12 @@
       "closeMin": 1080,
       "bestStart": 540,
       "bestEnd": 720,
-      "hoursLabel": "6:00 AM\u20136:00 PM",
-      "bestWindowLabel": "9:00 AM\u201312:00 PM",
-      "closedDates": []
+      "hoursLabel": "6:00 AM–6:00 PM",
+      "bestWindowLabel": "9:00 AM–12:00 PM",
+      "closedDates": [],
+      "photo": "d7-saguaro.jpg",
+      "photoCredit": "Saguaro Pictures · CC BY 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Saguaro_Sunset.jpg"
     },
     {
       "id": "d7-mesilla",
@@ -1190,15 +1250,15 @@
       "coveredByATB": false,
       "active": true,
       "priceNote": "Free",
-      "note": "Festive adobe square\u2014great lunch break before White Sands.",
+      "note": "Festive adobe square—great lunch break before White Sands.",
       "photoKey": "santafe",
-      "description": "Historic adobe plaza near Las Cruces lined with strings of red chile ristras, boutique shops, and classic New Mexican restaurants\u2014the ideal lunch break before climbing over San Augustin Pass to White Sands.",
+      "description": "Historic adobe plaza near Las Cruces lined with strings of red chile ristras, boutique shops, and classic New Mexican restaurants—the ideal lunch break before climbing over San Augustin Pass to White Sands.",
       "highlights": [
         "Historic adobe square",
         "New Mexican lunch spots",
         "Right off I-10 / US-70"
       ],
-      "bestTime": "1:00\u20132:00 PM lunch stop before afternoon White Sands sledding.",
+      "bestTime": "1:00–2:00 PM lunch stop before afternoon White Sands sledding.",
       "youtubeId": "Qu8DDjPslCk",
       "youtubeStart": 0,
       "youtubeTitle": "Historic New Mexico Adobe Plazas & Scenic Drives",
@@ -1212,9 +1272,12 @@
       "closeMin": 1260,
       "bestStart": 720,
       "bestEnd": 870,
-      "hoursLabel": "9:00 AM\u20139:00 PM",
-      "bestWindowLabel": "12:00 PM\u20132:30 PM",
-      "closedDates": []
+      "hoursLabel": "9:00 AM–9:00 PM",
+      "bestWindowLabel": "12:00 PM–2:30 PM",
+      "closedDates": [],
+      "photo": "d7-mesilla.jpg",
+      "photoCredit": "Roger Pierson · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:NewMexico_090614_OldMesilla_RP_025.jpg"
     },
     {
       "id": "d7-whitesands",
@@ -1231,7 +1294,7 @@
       "extraFee": 0,
       "coveredByATB": true,
       "active": true,
-      "priceNote": "$25/vehicle \u00b7 Covered by ATB Pass",
+      "priceNote": "$25/vehicle · Covered by ATB Pass",
       "note": "Bright white gypsum dunes; grab waxed saucers at the gift shop for sledding.",
       "photoKey": "whitesands",
       "description": "275 square miles of dazzling snow-white gypsum sand dunes that stay cool underfoot even in the sun. Grab waxed plastic saucers at the gift shop for sledding and watch the dunes turn pastel pink at sunset.",
@@ -1254,11 +1317,14 @@
       "closeMin": 1080,
       "bestStart": 900,
       "bestEnd": 1065,
-      "hoursLabel": "7:00 AM\u20136:00 PM (winter)",
-      "bestWindowLabel": "3:00 PM\u20135:45 PM",
+      "hoursLabel": "7:00 AM–6:00 PM (winter)",
+      "bestWindowLabel": "3:00 PM–5:45 PM",
       "closedDates": [
         "2026-12-25"
-      ]
+      ],
+      "photo": "d7-whitesands.jpg",
+      "photoCredit": "Pablorgalindo · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:2026_White_Sands_National_Park_Dunes_Clouds_and_Sun.jpg"
     },
     {
       "id": "d8-carlsbad",
@@ -1277,13 +1343,13 @@
       "coveredByATB": true,
       "active": true,
       "priceNote": "$15/adult (ATB Pass covers entry) + $1/person reservation ($4)",
-      "note": "Book $1/person timed entry on Recreation.gov ahead! Always 56\u00b0F inside.",
+      "note": "Book $1/person timed entry on Recreation.gov ahead! Always 56°F inside.",
       "photoKey": "carlsbad",
-      "description": "Descend 750 feet underground into the Big Room\u2014North America's largest single cave chamber\u2014filled with massive illuminated stalactites, stalagmites, and drapery formations in a comfortable 56\u00b0F year-round climate.",
+      "description": "Descend 750 feet underground into the Big Room—North America's largest single cave chamber—filled with massive illuminated stalactites, stalagmites, and drapery formations in a comfortable 56°F year-round climate.",
       "highlights": [
         "1.25-mi paved Big Room loop",
         "Elevator or Natural Entrance",
-        "Constant 56\u00b0F year-round"
+        "Constant 56°F year-round"
       ],
       "bestTime": "Book $1/person timed entry on Recreation.gov weeks ahead for Dec 31!",
       "youtubeId": "qU9ljdAh-gQ",
@@ -1299,12 +1365,15 @@
       "closeMin": 1020,
       "bestStart": 540,
       "bestEnd": 780,
-      "hoursLabel": "8:00 AM\u20135:00 PM (last entry 2:15 PM)",
-      "bestWindowLabel": "9:00 AM\u20131:00 PM",
+      "hoursLabel": "8:00 AM–5:00 PM (last entry 2:15 PM)",
+      "bestWindowLabel": "9:00 AM–1:00 PM",
       "closedDates": [
         "2026-12-25"
       ],
-      "lastEntryMin": 855
+      "lastEntryMin": 855,
+      "photo": "d8-carlsbad.jpg",
+      "photoCredit": "CarlsbadCavernsNPS · Public domain · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Big_Room,_Carlsbad_Cavern_(51234085016).jpg"
     },
     {
       "id": "d8-guadalupe",
@@ -1322,10 +1391,10 @@
       "extraFee": 0,
       "coveredByATB": true,
       "active": true,
-      "priceNote": "$10/adult (under 16 free) \u00b7 Covered by ATB Pass",
+      "priceNote": "$10/adult (under 16 free) · Covered by ATB Pass",
       "note": "El Capitan views & Pine Springs winter desert trails.",
       "photoKey": "carlsbad",
-      "description": "Just 35 minutes south of Carlsbad Caverns across the Texas border, the sheer limestone cliff of El Capitan rises dramatically above the Chihuahuan Desert\u2014offering crisp winter trails and iconic road-trip photos.",
+      "description": "Just 35 minutes south of Carlsbad Caverns across the Texas border, the sheer limestone cliff of El Capitan rises dramatically above the Chihuahuan Desert—offering crisp winter trails and iconic road-trip photos.",
       "highlights": [
         "Iconic El Capitan cliff",
         "35 mins from Carlsbad",
@@ -1345,11 +1414,14 @@
       "closeMin": 990,
       "bestStart": 780,
       "bestEnd": 960,
-      "hoursLabel": "8:00 AM\u20134:30 PM (VC)",
-      "bestWindowLabel": "1:00 PM\u20134:00 PM",
+      "hoursLabel": "8:00 AM–4:30 PM (VC)",
+      "bestWindowLabel": "1:00 PM–4:00 PM",
       "closedDates": [
         "2026-12-25"
-      ]
+      ],
+      "photo": "d8-guadalupe.jpg",
+      "photoCredit": "Leaflet · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Guadalupe_Mtns_El_Capitan_2006.JPG"
     },
     {
       "id": "d9-return",
@@ -1358,7 +1430,7 @@
       "timeSlot": "Morning",
       "durationHours": 0.5,
       "name": "West Texas Return Drive to Irving/Dallas",
-      "location": "Carlsbad \u2192 Big Spring \u2192 Irving",
+      "location": "Carlsbad → Big Spring → Irving",
       "mapsQuery": "Valley Ranch, Irving, TX",
       "category": "free",
       "pricingType": "free",
@@ -1372,7 +1444,7 @@
       "photoKey": "westtexas",
       "description": "An easy, wide-open New Year's Day drive east across the Permian Basin and West Texas plains back to Valley Ranch / Irving. Stop in Midland or Abilene for coffee and lunch to arrive home before dark.",
       "highlights": [
-        "456 mi \u00b7 ~7 hr 15 min",
+        "456 mi · ~7 hr 15 min",
         "Smooth I-20 eastbound",
         "Home by early evening"
       ],
@@ -1391,8 +1463,181 @@
       "bestStart": 540,
       "bestEnd": 1020,
       "hoursLabel": "Open 24h highway",
-      "bestWindowLabel": "9:00 AM\u20135:00 PM",
-      "closedDates": []
+      "bestWindowLabel": "9:00 AM–5:00 PM",
+      "closedDates": [],
+      "photo": "d9-return.jpg",
+      "photoCredit": "Public domain · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:I-20_eastbound,_7_miles_west_of_Pecos.jpg"
+    }
+  ],
+  "scenicDrives": [
+    {
+      "id": "sc1-caprock",
+      "day": 1,
+      "name": "Caprock Mesas & Route 66 Country",
+      "road": "I-40 W (Historic Route 66 corridor)",
+      "from": "Glenrio, TX/NM state line",
+      "to": "Santa Rosa, NM",
+      "miles": 100,
+      "beforeStop": "d1-bluehole",
+      "blurb": "The flat Panhandle drops off the Llano Estacado caprock into flat-topped mesas around Tucumcari, with old Route 66 motels and neon along the business loops.",
+      "photo": "sc1-caprock.jpg",
+      "photoCredit": "Mathieu BROSSAIS · CC BY 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Tucumcari_Mountain_(2010).jpg"
+    },
+    {
+      "id": "sc1-us285",
+      "day": 1,
+      "name": "High-Desert Climb to Santa Fe",
+      "road": "US-285 N",
+      "from": "Clines Corners, NM",
+      "to": "Santa Fe, NM",
+      "miles": 52,
+      "beforeStop": "d1-farolito",
+      "blurb": "Two-lane juniper and piñon hills climbing toward 7,000 ft, with the Sangre de Cristo Mountains filling the windshield as you near Santa Fe at dusk.",
+      "photo": "sc1-us285.jpg",
+      "photoCredit": "Dougtone · CC BY-SA 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:US_Highway_285_-_New_Mexico_-_22618624138.jpg"
+    },
+    {
+      "id": "sc2-labajada",
+      "day": 2,
+      "name": "La Bajada Hill & Rio Grande Valley",
+      "road": "I-25 S",
+      "from": "Santa Fe, NM",
+      "to": "Albuquerque, NM",
+      "miles": 60,
+      "beforeStop": "d2-abqoldtown",
+      "blurb": "I-25 drops down the dark basalt escarpment of La Bajada into the Rio Grande valley, with the Sandia Mountains rising on your left into Albuquerque.",
+      "photo": "sc2-labajada.jpg",
+      "photoCredit": "Dicklyon · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:La_Bajada_Mesa_from_La_Bajada_NM.jpg"
+    },
+    {
+      "id": "sc2-oakcreek",
+      "day": 2,
+      "name": "Oak Creek Canyon Scenic Road",
+      "road": "AZ-89A S",
+      "from": "Oak Creek Vista (Flagstaff)",
+      "to": "Uptown Sedona, AZ",
+      "miles": 14,
+      "beforeStop": null,
+      "blurb": "Tight switchbacks off the Mogollon Rim into a red-and-white canyon along Oak Creek, past Slide Rock, ending among Sedona's red rock spires.",
+      "photo": "sc2-oakcreek.jpg",
+      "photoCredit": "inkknife_2000 · CC BY-SA 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Switchbacks_into_Oak_Creek_Canyon,_AZ_7-30-13c_(9510790184).jpg"
+    },
+    {
+      "id": "sc2-redrock",
+      "day": 2,
+      "name": "Red Rock Scenic Byway",
+      "road": "AZ-179 S",
+      "from": "Sedona, AZ",
+      "to": "I-17 Exit 298 (Village of Oak Creek)",
+      "miles": 15,
+      "beforeStop": null,
+      "blurb": "A short All-American Road past Bell Rock and Courthouse Butte. Time it for late afternoon when the rocks glow, then take I-17 down to Phoenix.",
+      "photo": "sc2-redrock.jpg",
+      "photoCredit": "Josep Renalias · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Bell_Rock.JPG"
+    },
+    {
+      "id": "sc4-redrock",
+      "day": 4,
+      "name": "Red Rock Scenic Byway",
+      "road": "AZ-179 N",
+      "from": "I-17 Exit 298 (Village of Oak Creek)",
+      "to": "Sedona, AZ",
+      "miles": 15,
+      "beforeStop": "d4-chapel",
+      "blurb": "The entrance to Sedona: Bell Rock and Courthouse Butte right beside the road, with pullouts for Cathedral Rock before reaching the Chapel of the Holy Cross.",
+      "photo": "sc4-redrock.jpg",
+      "photoCredit": "Scotwriter21 · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Bell_Rock_in_Sedona_1.jpg"
+    },
+    {
+      "id": "sc5-summitroad",
+      "day": 5,
+      "name": "South Mountain Summit Road",
+      "road": "Summit Rd (South Mountain Park)",
+      "from": "Central Ave park entrance",
+      "to": "Dobbins Lookout",
+      "miles": 5,
+      "beforeStop": "d5-southmtn",
+      "blurb": "A winding climb through saguaros to 2,330 ft for a full panorama of the Phoenix valley and downtown skyline.",
+      "photo": "sc5-summitroad.jpg",
+      "photoCredit": "Domenico Convertini from Zurich, Schweiz · CC BY-SA 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:South_Mountain_Park,_Phoenix,_Arizona,_USA_(54403134809).jpg"
+    },
+    {
+      "id": "sc7-gatespass",
+      "day": 7,
+      "name": "Gates Pass",
+      "road": "Gates Pass Rd",
+      "from": "Speedway Blvd, Tucson",
+      "to": "Kinney Rd (Saguaro NP West)",
+      "miles": 6,
+      "beforeStop": "d7-saguaro",
+      "blurb": "A narrow pass over the Tucson Mountains that opens onto a valley of saguaros. Posted length limits apply to large vehicles.",
+      "photo": "sc7-gatespass.jpg",
+      "photoCredit": "dconvertini · CC BY-SA 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Gates_Pass,_Tucson,_Arizona,_USA_2024-5_3.jpg"
+    },
+    {
+      "id": "sc7-texascanyon",
+      "day": 7,
+      "name": "Texas Canyon Boulder Fields",
+      "road": "I-10 E",
+      "from": "Benson, AZ",
+      "to": "Willcox, AZ",
+      "miles": 36,
+      "beforeStop": "d7-mesilla",
+      "blurb": "I-10 threads between giant stacked granite boulders in the Little Dragoon Mountains around Dragoon. There is a rest area right in the boulders.",
+      "photo": "sc7-texascanyon.jpg",
+      "photoCredit": "StellarD · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Texas_Canyon_AZ.jpg"
+    },
+    {
+      "id": "sc7-sanaugustin",
+      "day": 7,
+      "name": "San Augustin Pass & Organ Mountains",
+      "road": "US-70 E",
+      "from": "Las Cruces, NM",
+      "to": "White Sands National Park",
+      "miles": 52,
+      "beforeStop": "d7-whitesands",
+      "blurb": "Climb past the jagged Organ Mountains to San Augustin Pass, then a long descent into the Tularosa Basin with the white dunes shining ahead.",
+      "photo": "sc7-sanaugustin.jpg",
+      "photoCredit": "Alexander Abair · CC BY 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:2018-12-26_Snow_on_the_Organ_Mountains_01.jpg"
+    },
+    {
+      "id": "sc8-cloudcroft",
+      "day": 8,
+      "name": "Sacramento Mountains Climb to Cloudcroft",
+      "road": "US-82 E",
+      "from": "Alamogordo, NM",
+      "to": "Cloudcroft, NM",
+      "miles": 16,
+      "beforeStop": "d8-carlsbad",
+      "blurb": "Climbs about 4,000 ft from the desert floor into pine forest, with views back over the Tularosa Basin toward White Sands. Can be icy in late December.",
+      "photo": "sc8-cloudcroft.jpg",
+      "photoCredit": "G. Thomas at English Wikipedia · Public domain · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:SacramentoMtnsNM.jpg"
+    },
+    {
+      "id": "sc8-elcapitan",
+      "day": 8,
+      "name": "El Capitan Approach",
+      "road": "US-62/180 W",
+      "from": "Whites City, NM",
+      "to": "Pine Springs, TX",
+      "miles": 35,
+      "beforeStop": "d8-guadalupe",
+      "blurb": "Across the Chihuahuan Desert toward the sheer limestone face of El Capitan, the prow of the Guadalupe Mountains, visible for miles.",
+      "photo": "sc8-elcapitan.jpg",
+      "photoCredit": "Leaflet · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Guadalupe_Mtns_El_Capitan_2006.JPG"
     }
   ]
 }

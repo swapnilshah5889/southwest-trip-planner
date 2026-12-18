@@ -3,6 +3,7 @@ import {
   Navigation, ExternalLink, ArrowUp, ArrowDown, Plus, CheckCircle2, Circle, Trash2,
   Sparkles, AlertOctagon, AlertTriangle, ShieldCheck, Wand2, PlayCircle, Play, Instagram, Car,
 } from 'lucide-react';
+import ScenicDriveCard from './ScenicDriveCard';
 import { getActivityCost, formatMoney, SPLIT_WAYS } from '../utils/budget';
 import {
   simulateDaySchedule,
@@ -11,11 +12,13 @@ import {
   buildGoogleMapsRouteUrl,
   formatMinutes,
   parseTimeToMinutes,
+  getActivityPhotoSrc,
 } from '../utils/routeHelpers';
 
 export default function DayRoutePlanner({
   dayObj,
   dayActivities,
+  scenicDrives = [],
   passType,
   departureTime,
   onChangeDeparture,
@@ -51,6 +54,12 @@ export default function DayRoutePlanner({
   const optCheck = findOptimalOrder(dayObj, activeActs, dep);
   const canOptimize = activeActs.length > 1 && optCheck.sim.score + 5 < sim.score;
   const mapsUrl = buildGoogleMapsRouteUrl(dayObj, activeActs);
+
+  // Scenic drives show in the drive leg just before their anchor stop. If that
+  // stop is switched off (or none is set), they fall to the end of the day.
+  const activeIds = new Set(activeActs.map((a) => a.id));
+  const scenicBefore = (actId) => scenicDrives.filter((s) => s.beforeStop === actId);
+  const scenicAtEnd = scenicDrives.filter((s) => !s.beforeStop || !activeIds.has(s.beforeStop));
 
   const filteredActivities = dayActivities.filter((a) => {
     if (filter === 'free') return a.category === 'free';
@@ -282,6 +291,9 @@ export default function DayRoutePlanner({
                       {st.waitMins > 0 && <span className="text-amber-700"> · Wait {st.waitMins}m for open</span>}
                     </div>
                   )}
+                  {scenicBefore(act.id).map((s) => (
+                    <ScenicDriveCard key={s.id} drive={s} />
+                  ))}
                   <div className={`relative ${cardBorder} border rounded-xl px-3 py-2.5 flex items-center justify-between gap-2`}>
                     <span className={`absolute -left-[18px] w-3 h-3 rounded-full ${dotCls} border-2 border-white`} />
                     <div className="min-w-0">
@@ -297,7 +309,14 @@ export default function DayRoutePlanner({
                           {st.status === 'ok' ? `✓ ${st.statusMsg}` : st.statusMsg}
                         </span>
                       </div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-900 truncate mt-0.5">{act.name}</div>
+                      <button
+                        type="button"
+                        onClick={() => onOpenMedia(act.id, 'overview')}
+                        title={`View ${act.name} info`}
+                        className="block max-w-full text-left text-xs sm:text-sm font-bold text-slate-900 truncate mt-0.5 underline decoration-stone-300 decoration-dotted underline-offset-2 hover:text-[#c85a32] hover:decoration-[#c85a32] transition"
+                      >
+                        {act.name}
+                      </button>
                       <div className="text-[11px] text-slate-500 flex flex-wrap gap-x-2">
                         <span>{act.location}</span>
                         {act.hoursLabel && <span>· Hours: {act.hoursLabel}</span>}
@@ -336,6 +355,10 @@ export default function DayRoutePlanner({
                 </React.Fragment>
               );
             })}
+
+            {scenicAtEnd.map((s) => (
+              <ScenicDriveCard key={s.id} drive={s} />
+            ))}
 
             {sim.finalLeg.mins > 0 && (
               <div className="text-[10px] font-semibold text-slate-400 pl-1 pb-0.5 flex items-center gap-1">
@@ -468,7 +491,8 @@ export default function DayRoutePlanner({
               >
                 <div className="relative h-32 bg-slate-900 overflow-hidden group">
                   <img
-                    src={`/media/${act.photoKey || 'westtexas'}.jpg`}
+                    src={getActivityPhotoSrc(act)}
+                    loading="lazy"
                     alt={act.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                   />
