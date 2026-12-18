@@ -1,10 +1,17 @@
 import React, { useState } from 'react';
 import {
-  MapPin, Navigation, Clock, ArrowUp, ArrowDown, Plus, Trash2,
-  ExternalLink, CheckCircle2, Circle, Car, Sparkles
+  Navigation, ExternalLink, ArrowUp, ArrowDown, Plus, CheckCircle2, Circle, Trash2,
+  Sparkles, AlertOctagon, AlertTriangle, ShieldCheck, Wand2, PlayCircle, Play, Instagram, Car,
 } from 'lucide-react';
-import { buildDaySchedule, buildGoogleMapsRouteUrl } from '../utils/routeHelpers';
 import { getActivityCost, formatMoney, SPLIT_WAYS } from '../utils/budget';
+import {
+  simulateDaySchedule,
+  findOptimalOrder,
+  checkCandidateFeasibility,
+  buildGoogleMapsRouteUrl,
+  formatMinutes,
+  parseTimeToMinutes,
+} from '../utils/routeHelpers';
 
 export default function DayRoutePlanner({
   dayObj,
@@ -14,23 +21,35 @@ export default function DayRoutePlanner({
   onChangeDeparture,
   onToggleActivity,
   onReorderActivity,
+  onOptimizeDay,
   onAddActivity,
   onDeleteActivity,
+  onOpenMedia,
 }) {
   const [filter, setFilter] = useState('all');
   const [showAddForm, setShowAddForm] = useState(false);
   const [form, setForm] = useState({
     name: '',
-    location: dayObj.destination,
+    location: '',
     timeSlot: 'Afternoon',
-    durationHours: 1.5,
-    adultPrice: 0,
-    youthPrice: 0,
+    durationHours: '1.5',
+    adultPrice: '0',
+    youthPrice: '0',
+    openTime: '09:00',
+    closeTime: '17:00',
+    bestStart: '10:00',
+    bestEnd: '15:00',
     note: '',
   });
 
-  const activeActs = dayActivities.filter((a) => a.active);
-  const schedule = buildDaySchedule(dayObj, activeActs, departureTime);
+  const activeActs = dayActivities
+    .filter((a) => a.active)
+    .sort((a, b) => (a.order || 0) - (b.order || 0));
+
+  const dep = departureTime || dayObj.defaultDeparture || '08:00';
+  const sim = simulateDaySchedule(dayObj, activeActs, dep);
+  const optCheck = findOptimalOrder(dayObj, activeActs, dep);
+  const canOptimize = activeActs.length > 1 && optCheck.sim.score + 5 < sim.score;
   const mapsUrl = buildGoogleMapsRouteUrl(dayObj, activeActs);
 
   const filteredActivities = dayActivities.filter((a) => {
@@ -40,18 +59,27 @@ export default function DayRoutePlanner({
     return true;
   });
 
-  const paceStyles = {
-    emerald: 'bg-emerald-100 text-emerald-800',
-    amber: 'bg-amber-100 text-amber-900',
-    rose: 'bg-rose-100 text-rose-800',
-  };
+  const pace =
+    sim.level === 'conflict'
+      ? { label: 'Schedule Conflict', cls: 'bg-rose-100 text-rose-800' }
+      : sim.totalDayHrs > 11.5
+        ? { label: 'Packed Day — Start Early', cls: 'bg-amber-100 text-amber-900' }
+        : sim.totalDayHrs > 8.5
+          ? { label: 'Full Day', cls: 'bg-amber-100 text-amber-900' }
+          : { label: 'Relaxed Pace', cls: 'bg-emerald-100 text-emerald-800' };
 
-  function handleSubmit(e) {
+  function handleSubmitCustom(e) {
     e.preventDefault();
     if (!form.name.trim()) return;
     const adultP = Math.max(0, Number(form.adultPrice) || 0);
     const youthP = Math.max(0, Number(form.youthPrice) || 0);
     const isPaid = adultP > 0 || youthP > 0;
+    const loc = form.location.trim() || dayObj.destination;
+    const openMin = parseTimeToMinutes(form.openTime);
+    const closeMin = parseTimeToMinutes(form.closeTime);
+    const bestStart = parseTimeToMinutes(form.bestStart);
+    const bestEnd = parseTimeToMinutes(form.bestEnd);
+
     onAddActivity({
       id: `custom-${Date.now()}`,
       day: dayObj.day,
@@ -59,8 +87,8 @@ export default function DayRoutePlanner({
       timeSlot: form.timeSlot,
       durationHours: Math.max(0.25, Number(form.durationHours) || 1),
       name: form.name.trim(),
-      location: form.location.trim() || dayObj.destination,
-      mapsQuery: `${form.name.trim()}, ${form.location.trim() || dayObj.destination}`,
+      location: loc,
+      mapsQuery: `${form.name.trim()}, ${loc}`,
       category: isPaid ? 'paid' : 'free',
       pricingType: isPaid ? 'per_person' : 'free',
       adultPrice: adultP,
@@ -71,14 +99,34 @@ export default function DayRoutePlanner({
       custom: true,
       priceNote: isPaid ? `$${adultP.toFixed(2)}/adult · $${youthP.toFixed(2)} youth` : 'Free',
       note: form.note.trim() || 'Custom planned stop.',
+      description: form.note.trim() || 'Custom planned stop along your Southwest road trip.',
+      highlights: ['Custom stop', loc],
+      bestTime: 'Flexible timing.',
+      photoKey: dayObj.day <= 2 ? 'santafe' : dayObj.day === 4 ? 'sedona' : dayObj.day <= 6 ? 'phoenix' : dayObj.day === 7 ? 'whitesands' : 'carlsbad',
+      youtubeId: '',
+      instagramTag: form.name.toLowerCase().replace(/[^a-z0-9]/g, ''),
+      instagramReels: [],
+      coords: dayObj.destCoords || dayObj.coords,
+      openMin,
+      closeMin,
+      bestStart,
+      bestEnd,
+      hoursLabel: `${formatMinutes(openMin)}–${formatMinutes(closeMin)}`,
+      bestWindowLabel: `${formatMinutes(bestStart)}–${formatMinutes(bestEnd)}`,
+      closedDates: [],
     });
-    setForm({ name: '', location: dayObj.destination, timeSlot: 'Afternoon', durationHours: 1.5, adultPrice: 0, youthPrice: 0, note: '' });
+
+    setForm({
+      name: '', location: '', timeSlot: 'Afternoon', durationHours: '1.5',
+      adultPrice: '0', youthPrice: '0', openTime: '09:00', closeTime: '17:00',
+      bestStart: '10:00', bestEnd: '15:00', note: '',
+    });
     setShowAddForm(false);
   }
 
   return (
-    <div className="space-y-4">
-      {/* Selected Day Header & Route Overview Card */}
+    <div className="space-y-5">
+      {/* Day Route & Guardrails Card */}
       <div className="bg-white rounded-2xl border border-stone-200 shadow-sm p-4 sm:p-5 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
           <div>
@@ -91,136 +139,237 @@ export default function DayRoutePlanner({
                   {dayObj.holidayBadge}
                 </span>
               )}
-              <span className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full ${paceStyles[schedule.pace.tone]}`}>
-                {schedule.pace.label}
-              </span>
+              <span className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full ${pace.cls}`}>{pace.label}</span>
             </div>
-            <h2 className="text-lg sm:text-xl font-extrabold text-slate-900 mt-1.5">{dayObj.title}</h2>
+            <h2 className="text-lg font-extrabold text-slate-900 mt-1.5">{dayObj.title}</h2>
             <p className="text-xs sm:text-sm text-slate-600 mt-0.5">{dayObj.summary}</p>
           </div>
-
-          <a
-            href={mapsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="shrink-0 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold shadow-sm transition"
-          >
-            <Navigation className="w-3.5 h-3.5 text-amber-400" />
-            Open Day Route in Google Maps
-            <ExternalLink className="w-3 h-3 opacity-75" />
-          </a>
+          <div className="flex flex-wrap items-center gap-2 shrink-0">
+            <button
+              type="button"
+              onClick={() => onOptimizeDay(dayObj.day, false)}
+              className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#c85a32] hover:bg-[#b04b26] text-white text-xs font-bold shadow-sm transition"
+            >
+              <Sparkles className="w-3.5 h-3.5" /> Auto-Optimize Path
+            </button>
+            <a
+              href={mapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold shadow-sm transition"
+            >
+              <Navigation className="w-3.5 h-3.5 text-amber-400" /> Google Maps
+              <ExternalLink className="w-3 h-3 opacity-75" />
+            </a>
+          </div>
         </div>
 
-        {/* Route Metrics Strip */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-1">
-          <div className="bg-stone-50 border border-stone-200 rounded-xl p-2.5">
-            <div className="text-[10px] font-bold uppercase text-slate-500 flex items-center gap-1">
-              <Car className="w-3 h-3 text-[#c85a32]" /> Drive Distance
+        {/* Guardrail Alert Banner */}
+        {sim.hardConflicts.length > 0 ? (
+          <div className="rounded-xl bg-rose-50 border border-rose-200 p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="space-y-1">
+              <div className="text-xs font-extrabold text-rose-900 flex items-center gap-1.5">
+                <AlertOctagon className="w-4 h-4 text-rose-600 shrink-0" />
+                Time / Hours Guardrail Alert ({sim.hardConflicts.length} {sim.hardConflicts.length === 1 ? 'issue' : 'issues'})
+              </div>
+              <ul className="text-xs text-rose-800 space-y-0.5 list-disc pl-4">
+                {sim.hardConflicts.map((c, idx) => <li key={idx}>{c}</li>)}
+              </ul>
             </div>
-            <div className="text-sm font-extrabold text-slate-900 mt-0.5">{dayObj.driveMiles} mi ({dayObj.driveHours}h)</div>
+            <button
+              type="button"
+              onClick={() => onOptimizeDay(dayObj.day, true)}
+              className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-xs transition"
+            >
+              <Wand2 className="w-3.5 h-3.5" /> Auto-Fix & Optimize
+            </button>
+          </div>
+        ) : (sim.warnings.length > 0 || canOptimize) ? (
+          <div className="rounded-xl bg-amber-50/90 border border-amber-200 p-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+            <div className="space-y-0.5">
+              <div className="text-xs font-extrabold text-amber-950 flex items-center gap-1.5">
+                <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
+                {canOptimize ? 'Better stop order available (shorter drive & better open/peak alignment)' : 'Timing Heads-Up'}
+              </div>
+              {sim.warnings.length > 0 && <p className="text-xs text-amber-900">{sim.warnings[0]}</p>}
+            </div>
+            {canOptimize && (
+              <button
+                type="button"
+                onClick={() => onOptimizeDay(dayObj.day, false)}
+                className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold transition"
+              >
+                <Sparkles className="w-3.5 h-3.5" /> Optimize Order
+              </button>
+            )}
+          </div>
+        ) : activeActs.length > 0 ? (
+          <div className="rounded-xl bg-emerald-50/80 border border-emerald-200 px-3.5 py-2.5 flex items-center justify-between gap-2">
+            <div className="text-xs font-bold text-emerald-900 flex items-center gap-1.5">
+              <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
+              All {activeActs.length} stop{activeActs.length > 1 ? 's' : ''} pass open-hours, drive-time & best-time guardrails.
+            </div>
+            <span className="text-[11px] font-semibold text-emerald-700 hidden sm:inline">Optimized Path</span>
+          </div>
+        ) : null}
+
+        {/* Day KPIs */}
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <div className="bg-stone-50 border border-stone-200 rounded-xl p-2.5">
+            <div className="text-[10px] font-bold uppercase text-slate-500">Est. Drive (Route)</div>
+            <div className="text-sm font-extrabold text-slate-900 mt-0.5">
+              {sim.totalDriveMiles} mi ({(sim.totalDriveMins / 60).toFixed(1)}h)
+            </div>
           </div>
           <div className="bg-stone-50 border border-stone-200 rounded-xl p-2.5">
-            <div className="text-[10px] font-bold uppercase text-slate-500 flex items-center gap-1">
-              <Sparkles className="w-3 h-3 text-teal-700" /> Activity Time
+            <div className="text-[10px] font-bold uppercase text-slate-500">Activity Time</div>
+            <div className="text-sm font-extrabold text-slate-900 mt-0.5">
+              {(sim.totalActMins / 60).toFixed(1)} hrs ({activeActs.length} stops)
             </div>
-            <div className="text-sm font-extrabold text-slate-900 mt-0.5">{schedule.totalActivityHours.toFixed(1)} hrs ({activeActs.length} stops)</div>
           </div>
           <div className="bg-stone-50 border border-stone-200 rounded-xl p-2.5">
-            <div className="text-[10px] font-bold uppercase text-slate-500 flex items-center gap-1">
-              <Clock className="w-3 h-3 text-amber-600" /> Start Time
-            </div>
+            <div className="text-[10px] font-bold uppercase text-slate-500">Start Time</div>
             <input
               type="time"
-              value={departureTime || dayObj.defaultDeparture}
+              value={dep}
               onChange={(e) => onChangeDeparture(dayObj.day, e.target.value)}
               className="mt-0.5 text-sm font-extrabold text-slate-900 bg-transparent focus:outline-none cursor-pointer"
             />
           </div>
           <div className="bg-stone-50 border border-stone-200 rounded-xl p-2.5">
-            <div className="text-[10px] font-bold uppercase text-slate-500 flex items-center gap-1">
-              <MapPin className="w-3 h-3 text-emerald-700" /> Est. Wrap-Up
+            <div className="text-[10px] font-bold uppercase text-slate-500">Est. Wrap-Up</div>
+            <div className={`text-sm font-extrabold mt-0.5 ${sim.wrapMin > (dayObj.maxWrapMin || 1290) ? 'text-rose-700' : 'text-slate-900'}`}>
+              {formatMinutes(sim.wrapMin)}
             </div>
-            <div className="text-sm font-extrabold text-slate-900 mt-0.5">{schedule.estimatedEnd}</div>
           </div>
         </div>
 
-        {/* Visual Step-by-Step Route Timeline */}
+        {/* Route Timeline */}
         <div className="pt-2 border-t border-stone-100">
           <div className="flex items-center justify-between mb-3">
             <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
-              Planned Route Sequence · {dayObj.routeCorridor}
+              Optimized Route Sequence · {dayObj.routeCorridor}
             </h3>
-            <span className="text-[11px] text-slate-500">Use ↑ ↓ to reorder stops</span>
+            <span className="text-[11px] text-slate-500">Auto-Optimize sorts by drive, hours & best time</span>
           </div>
+          <div className="relative pl-5 space-y-2 before:content-[''] before:absolute before:left-[9px] before:top-2 before:bottom-2 before:w-0.5 before:bg-stone-200">
+            <div className="relative flex items-center justify-between gap-2 bg-stone-50 border border-stone-200 rounded-xl px-3 py-2">
+              <span className="absolute -left-[19px] w-3.5 h-3.5 rounded-full border-2 border-white bg-[#c85a32]" />
+              <div>
+                <div className="text-xs font-extrabold text-slate-900">Depart {dayObj.origin}</div>
+                <div className="text-[11px] text-slate-500">{dayObj.routeCorridor}</div>
+              </div>
+              <span className="text-xs font-bold text-slate-700">{formatMinutes(sim.startMin)}</span>
+            </div>
 
-          <div className="relative pl-5 space-y-3 before:content-[''] before:absolute before:left-[9px] before:top-2 before:bottom-2 before:w-0.5 before:bg-stone-200">
-            {schedule.blocks.map((block, i) => {
-              if (block.type === 'departure' || block.type === 'arrival') {
-                return (
-                  <div key={`${block.type}-${i}`} className="relative flex items-center justify-between gap-2 bg-stone-50 border border-stone-200 rounded-xl px-3 py-2">
-                    <span className={`absolute -left-[19px] w-3.5 h-3.5 rounded-full border-2 border-white ${
-                      block.type === 'departure' ? 'bg-[#c85a32]' : 'bg-[#0f766e]'
-                    }`} />
-                    <div>
-                      <div className="text-xs font-extrabold text-slate-900">{block.label}</div>
-                      <div className="text-[11px] text-slate-500">{block.sub}</div>
-                    </div>
-                    <span className="text-xs font-bold text-slate-700 shrink-0">{block.time}</span>
-                  </div>
-                );
-              }
-
-              const act = block.activity;
+            {sim.stops.map((st, idx) => {
+              const act = st.act;
               const cost = getActivityCost(act, passType);
+              const dotCls = st.status === 'conflict' ? 'bg-rose-500' : st.status === 'warn' ? 'bg-amber-400' : 'bg-emerald-500';
+              const cardBorder =
+                st.status === 'conflict'
+                  ? 'border-rose-300 bg-rose-50/40'
+                  : st.status === 'warn'
+                    ? 'border-amber-200 bg-amber-50/20'
+                    : 'border-[#f2d5c7] bg-[#fffcfa]';
+
               return (
-                <div key={act.id} className="relative bg-[#fffcfa] border border-[#f2d5c7] rounded-xl px-3 py-2.5 flex items-center justify-between gap-2">
-                  <span className="absolute -left-[18px] w-3 h-3 rounded-full bg-amber-400 border-2 border-white" />
-                  <div className="min-w-0">
-                    <div className="flex flex-wrap items-center gap-1.5">
-                      <span className="text-[10px] font-bold uppercase px-1.5 py-0.5 rounded bg-stone-100 text-slate-600">
-                        {act.timeSlot}
-                      </span>
-                      <span className="text-[11px] font-semibold text-slate-500">{block.time}</span>
-                      <span className="text-[11px] text-slate-400">· {act.durationHours}h</span>
+                <React.Fragment key={act.id}>
+                  {st.legMins > 0 && (
+                    <div className="text-[10px] font-semibold text-slate-400 pl-1 pb-0.5 flex items-center gap-1">
+                      <Car className="w-3 h-3" />
+                      Drive ~{st.legMiles} mi ({st.legMins >= 60 ? `${Math.floor(st.legMins / 60)}h ${st.legMins % 60}m` : `${st.legMins}m`})
+                      {st.waitMins > 0 && <span className="text-amber-700"> · Wait {st.waitMins}m for open</span>}
                     </div>
-                    <div className="text-xs sm:text-sm font-bold text-slate-900 truncate mt-0.5">{act.name}</div>
-                    <div className="text-[11px] text-slate-500">{act.location} · {cost === 0 ? 'Free' : `${formatMoney(cost, 2)} group`}</div>
+                  )}
+                  <div className={`relative ${cardBorder} border rounded-xl px-3 py-2.5 flex items-center justify-between gap-2`}>
+                    <span className={`absolute -left-[18px] w-3 h-3 rounded-full ${dotCls} border-2 border-white`} />
+                    <div className="min-w-0">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className="text-[10px] font-bold uppercase px-1.5 py-0.5 rounded bg-stone-100 text-slate-600">{act.timeSlot}</span>
+                        <span className="text-[11px] font-bold text-slate-700">{formatMinutes(st.arriveMin)} – {formatMinutes(st.departMin)}</span>
+                        <span className="text-[11px] text-slate-400">· {act.durationHours}h</span>
+                        <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${
+                          st.status === 'conflict' ? 'bg-rose-100 text-rose-800'
+                            : st.status === 'warn' ? 'bg-amber-100 text-amber-900'
+                              : 'bg-emerald-100 text-emerald-800'
+                        }`}>
+                          {st.status === 'ok' ? `✓ ${st.statusMsg}` : st.statusMsg}
+                        </span>
+                      </div>
+                      <div className="text-xs sm:text-sm font-bold text-slate-900 truncate mt-0.5">{act.name}</div>
+                      <div className="text-[11px] text-slate-500 flex flex-wrap gap-x-2">
+                        <span>{act.location}</span>
+                        {act.hoursLabel && <span>· Hours: {act.hoursLabel}</span>}
+                        <span>· {cost === 0 ? 'Free' : `${formatMoney(cost, 2)} group`}</span>
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-1 shrink-0">
+                      <button
+                        type="button"
+                        onClick={() => onOpenMedia(act.id, 'overview')}
+                        className="px-2 py-1 rounded-lg border border-stone-200 bg-white hover:bg-rose-50 hover:border-rose-200 text-[11px] font-bold text-slate-700 inline-flex items-center gap-1 transition"
+                      >
+                        <PlayCircle className="w-3.5 h-3.5 text-rose-600" />
+                        <span className="hidden sm:inline">Media</span>
+                      </button>
+                      <button
+                        type="button"
+                        disabled={idx === 0}
+                        onClick={() => onReorderActivity(dayObj.day, act.id, -1)}
+                        className="p-1 rounded-lg border border-stone-200 bg-white hover:bg-stone-100 disabled:opacity-30 text-slate-600"
+                        title="Move earlier"
+                      >
+                        <ArrowUp className="w-3.5 h-3.5" />
+                      </button>
+                      <button
+                        type="button"
+                        disabled={idx === activeActs.length - 1}
+                        onClick={() => onReorderActivity(dayObj.day, act.id, 1)}
+                        className="p-1 rounded-lg border border-stone-200 bg-white hover:bg-stone-100 disabled:opacity-30 text-slate-600"
+                        title="Move later"
+                      >
+                        <ArrowDown className="w-3.5 h-3.5" />
+                      </button>
+                    </div>
                   </div>
-                  <div className="flex items-center gap-1 shrink-0">
-                    <button
-                      type="button"
-                      disabled={block.index === 0}
-                      onClick={() => onReorderActivity(dayObj.day, act.id, -1)}
-                      className="p-1 rounded-lg border border-stone-200 bg-white hover:bg-stone-100 disabled:opacity-30 text-slate-600"
-                      title="Move stop earlier"
-                    >
-                      <ArrowUp className="w-3.5 h-3.5" />
-                    </button>
-                    <button
-                      type="button"
-                      disabled={block.index === block.totalStops - 1}
-                      onClick={() => onReorderActivity(dayObj.day, act.id, 1)}
-                      className="p-1 rounded-lg border border-stone-200 bg-white hover:bg-stone-100 disabled:opacity-30 text-slate-600"
-                      title="Move stop later"
-                    >
-                      <ArrowDown className="w-3.5 h-3.5" />
-                    </button>
-                  </div>
-                </div>
+                </React.Fragment>
               );
             })}
+
+            {sim.finalLeg.mins > 0 && (
+              <div className="text-[10px] font-semibold text-slate-400 pl-1 pb-0.5 flex items-center gap-1">
+                <Car className="w-3 h-3" />
+                Final drive ~{sim.finalLeg.miles} mi ({sim.finalLeg.mins >= 60 ? `${Math.floor(sim.finalLeg.mins / 60)}h ${sim.finalLeg.mins % 60}m` : `${sim.finalLeg.mins}m`})
+              </div>
+            )}
+
+            <div className="relative flex items-center justify-between gap-2 bg-stone-50 border border-stone-200 rounded-xl px-3 py-2">
+              <span className="absolute -left-[19px] w-3.5 h-3.5 rounded-full border-2 border-white bg-[#0f766e]" />
+              <div>
+                <div className="text-xs font-extrabold text-slate-900">Arrive {dayObj.overnight}</div>
+                <div className="text-[11px] text-slate-500">
+                  {dayObj.lodgingType === 'friend' ? "Friend's Place ($0 lodging)" : dayObj.lodgingType === 'hotel' ? 'Paid Hotel Night' : 'Welcome Home!'}
+                </div>
+              </div>
+              <span className={`text-xs font-bold ${sim.wrapMin > (dayObj.maxWrapMin || 1290) ? 'text-rose-700' : 'text-slate-700'}`}>
+                {formatMinutes(sim.wrapMin)}
+              </span>
+            </div>
           </div>
         </div>
       </div>
 
-      {/* Activity Picker for Selected Day */}
+      {/* Activity Picker */}
       <div className="bg-white rounded-2xl border border-stone-200 shadow-sm p-4 sm:p-5 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h3 className="text-sm sm:text-base font-extrabold text-slate-900">
               Select Activities for Day {dayObj.day} ({dayObj.shortDate})
             </h3>
-            <p className="text-xs text-slate-500">Toggle stops on or off to update the day's route timeline and trip split.</p>
+            <p className="text-xs text-slate-500">
+              Toggle stops on/off, preview photos/videos/Reels, and check live time guardrails.
+            </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
             <div className="inline-flex rounded-lg bg-stone-100 p-0.5 text-xs font-semibold">
@@ -233,13 +382,13 @@ export default function DayRoutePlanner({
                     filter === f ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
-                  {f}
+                  {f === 'active' ? 'Selected' : f}
                 </button>
               ))}
             </div>
             <button
               type="button"
-              onClick={() => setShowAddForm((v) => !v)}
+              onClick={() => setShowAddForm((s) => !s)}
               className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#c85a32] hover:bg-[#b04b26] text-white text-xs font-bold transition"
             >
               <Plus className="w-3.5 h-3.5" /> Add Stop
@@ -247,73 +396,51 @@ export default function DayRoutePlanner({
           </div>
         </div>
 
-        {/* Inline Add Stop Form */}
         {showAddForm && (
-          <form onSubmit={handleSubmit} className="p-3.5 rounded-xl bg-stone-50 border border-stone-200 space-y-3">
+          <form onSubmit={handleSubmitCustom} className="p-3.5 rounded-xl bg-stone-50 border border-stone-200 space-y-3">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               <input
-                type="text"
-                required
-                placeholder="Activity name (e.g., Sunset Point)"
-                value={form.name}
-                onChange={(e) => setForm({ ...form, name: e.target.value })}
-                className="rounded-lg border border-stone-300 px-3 py-1.5 text-xs bg-white focus:outline-none focus:ring-2 focus:ring-[#c85a32]"
+                type="text" required placeholder="Activity name (e.g., Sunset Point)"
+                value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })}
+                className="rounded-lg border border-stone-300 px-3 py-1.5 text-xs bg-white"
               />
               <input
-                type="text"
-                placeholder="City / Location"
-                value={form.location}
-                onChange={(e) => setForm({ ...form, location: e.target.value })}
-                className="rounded-lg border border-stone-300 px-3 py-1.5 text-xs bg-white focus:outline-none focus:ring-2 focus:ring-[#c85a32]"
+                type="text" placeholder="City / Location"
+                value={form.location} onChange={(e) => setForm({ ...form, location: e.target.value })}
+                className="rounded-lg border border-stone-300 px-3 py-1.5 text-xs bg-white"
               />
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
               <select
-                value={form.timeSlot}
-                onChange={(e) => setForm({ ...form, timeSlot: e.target.value })}
+                value={form.timeSlot} onChange={(e) => setForm({ ...form, timeSlot: e.target.value })}
                 className="rounded-lg border border-stone-300 px-2.5 py-1.5 text-xs bg-white"
               >
                 <option value="Morning">Morning</option>
                 <option value="Afternoon">Afternoon</option>
                 <option value="Evening">Evening</option>
               </select>
-              <input
-                type="number"
-                step="0.25"
-                min="0.25"
-                placeholder="Hours"
-                value={form.durationHours}
-                onChange={(e) => setForm({ ...form, durationHours: e.target.value })}
-                className="rounded-lg border border-stone-300 px-2.5 py-1.5 text-xs bg-white"
-                title="Duration in hours"
-              />
-              <input
-                type="number"
-                step="0.01"
-                min="0"
-                placeholder="Adult $"
-                value={form.adultPrice}
-                onChange={(e) => setForm({ ...form, adultPrice: e.target.value })}
-                className="rounded-lg border border-stone-300 px-2.5 py-1.5 text-xs bg-white"
-                title="Adult ticket price"
-              />
-              <input
-                type="number"
-                step="0.01"
-                min="0"
-                placeholder="Youth $"
-                value={form.youthPrice}
-                onChange={(e) => setForm({ ...form, youthPrice: e.target.value })}
-                className="rounded-lg border border-stone-300 px-2.5 py-1.5 text-xs bg-white"
-                title="Youth ticket price"
-              />
+              <input type="number" step="0.25" min="0.25" value={form.durationHours} onChange={(e) => setForm({ ...form, durationHours: e.target.value })} placeholder="Hours" className="rounded-lg border border-stone-300 px-2.5 py-1.5 text-xs bg-white" />
+              <input type="number" step="0.01" min="0" value={form.adultPrice} onChange={(e) => setForm({ ...form, adultPrice: e.target.value })} placeholder="Adult $" className="rounded-lg border border-stone-300 px-2.5 py-1.5 text-xs bg-white" />
+              <input type="number" step="0.01" min="0" value={form.youthPrice} onChange={(e) => setForm({ ...form, youthPrice: e.target.value })} placeholder="Youth $" className="rounded-lg border border-stone-300 px-2.5 py-1.5 text-xs bg-white" />
+            </div>
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <label className="text-[10px] font-bold text-slate-600 flex flex-col gap-0.5">Opens
+                <input type="time" value={form.openTime} onChange={(e) => setForm({ ...form, openTime: e.target.value })} className="rounded-lg border border-stone-300 px-2 py-1 text-xs bg-white text-slate-900" />
+              </label>
+              <label className="text-[10px] font-bold text-slate-600 flex flex-col gap-0.5">Closes
+                <input type="time" value={form.closeTime} onChange={(e) => setForm({ ...form, closeTime: e.target.value })} className="rounded-lg border border-stone-300 px-2 py-1 text-xs bg-white text-slate-900" />
+              </label>
+              <label className="text-[10px] font-bold text-slate-600 flex flex-col gap-0.5">Best From
+                <input type="time" value={form.bestStart} onChange={(e) => setForm({ ...form, bestStart: e.target.value })} className="rounded-lg border border-stone-300 px-2 py-1 text-xs bg-white text-slate-900" />
+              </label>
+              <label className="text-[10px] font-bold text-slate-600 flex flex-col gap-0.5">Best Until
+                <input type="time" value={form.bestEnd} onChange={(e) => setForm({ ...form, bestEnd: e.target.value })} className="rounded-lg border border-stone-300 px-2 py-1 text-xs bg-white text-slate-900" />
+              </label>
             </div>
             <div className="flex items-center gap-2">
               <input
-                type="text"
-                placeholder="Notes (hours, reservation tip...)"
-                value={form.note}
-                onChange={(e) => setForm({ ...form, note: e.target.value })}
+                type="text" placeholder="Notes (hours, reservation tip...)"
+                value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })}
                 className="flex-1 rounded-lg border border-stone-300 px-3 py-1.5 text-xs bg-white"
               />
               <button type="submit" className="px-3.5 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold hover:bg-slate-800">
@@ -323,76 +450,120 @@ export default function DayRoutePlanner({
           </form>
         )}
 
-        {/* Activity Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
           {filteredActivities.map((act) => {
             const cost = getActivityCost(act, passType);
-            const noPassCost = getActivityCost(act, 'none');
-            const passApplied = passType !== 'none' && act.coveredByATB && cost < noPassCost;
+            const noPass = getActivityCost(act, 'none');
+            const passApplied = passType !== 'none' && act.coveredByATB && cost < noPass;
+            const reelCount = Array.isArray(act.instagramReels) ? act.instagramReels.length : 0;
+            const feas = checkCandidateFeasibility(dayObj, act, activeActs, dep);
+
             return (
               <div
                 key={act.id}
                 onClick={() => onToggleActivity(act.id)}
-                className={`cursor-pointer rounded-xl border p-3.5 transition flex flex-col justify-between gap-2 ${
-                  act.active
-                    ? 'border-[#c85a32] bg-[#fffcfa] shadow-xs'
-                    : 'border-stone-200 bg-stone-50/70 opacity-75 hover:opacity-100'
+                className={`cursor-pointer rounded-xl border overflow-hidden transition flex flex-col justify-between ${
+                  act.active ? 'border-[#c85a32] bg-[#fffcfa] shadow-xs' : 'border-stone-200 bg-stone-50/70 opacity-80 hover:opacity-100'
                 }`}
               >
-                <div>
-                  <div className="flex items-start justify-between gap-2">
-                    <div className="flex flex-wrap items-center gap-1.5">
-                      <span className={`text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full ${
-                        act.category === 'free' ? 'bg-emerald-100 text-emerald-800' : 'bg-orange-100 text-orange-900'
-                      }`}>
-                        {act.category}
-                      </span>
-                      <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-stone-100 text-slate-600">
-                        {act.timeSlot} · {act.durationHours}h
-                      </span>
-                      {passApplied && (
-                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-900">
-                          ATB Pass
-                        </span>
-                      )}
-                    </div>
+                <div className="relative h-32 bg-slate-900 overflow-hidden group">
+                  <img
+                    src={`/media/${act.photoKey || 'westtexas'}.jpg`}
+                    alt={act.name}
+                    className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-slate-950/25" />
+                  <div className="absolute top-2 left-2 flex flex-wrap items-center gap-1">
+                    <span className={`text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full text-white ${act.category === 'free' ? 'bg-emerald-500/95' : 'bg-orange-500/95'}`}>
+                      {act.category}
+                    </span>
+                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-900/75 text-white">
+                      {act.timeSlot} · {act.durationHours}h
+                    </span>
+                    {passApplied && (
+                      <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-400 text-slate-950">ATB Pass</span>
+                    )}
+                    <span
+                      title={feas.reason}
+                      className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full ${
+                        feas.status === 'conflict'
+                          ? 'bg-rose-600 text-white'
+                          : feas.status === 'warn'
+                            ? 'bg-amber-400 text-slate-950'
+                            : 'bg-emerald-600/90 text-white'
+                      }`}
+                    >
+                      {feas.status === 'conflict' ? `⛔ ${feas.label}` : feas.status === 'warn' ? `⚠ ${feas.label}` : `✓ ${feas.label}`}
+                    </span>
+                  </div>
+                  <div className="absolute top-2 right-2">
                     {act.active ? (
-                      <CheckCircle2 className="w-5 h-5 text-[#c85a32] shrink-0" />
+                      <CheckCircle2 className="w-5 h-5 text-amber-400 fill-slate-900/60 drop-shadow" />
                     ) : (
-                      <Circle className="w-5 h-5 text-stone-300 shrink-0" />
+                      <Circle className="w-5 h-5 text-white/80 drop-shadow" />
                     )}
                   </div>
-                  <h4 className="text-sm font-bold text-slate-900 mt-1.5">{act.name}</h4>
-                  <p className="text-xs text-slate-600 mt-0.5 leading-relaxed">{act.note}</p>
+                  <div className="absolute bottom-2 left-2 right-2 flex items-center justify-between gap-2">
+                    <span className="text-[10px] font-bold text-stone-100 truncate drop-shadow">{act.location}</span>
+                    <button
+                      type="button"
+                      onClick={(e) => { e.stopPropagation(); onOpenMedia(act.id, 'overview'); }}
+                      className="shrink-0 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white/95 hover:bg-white text-slate-900 text-[10px] font-extrabold shadow-sm transition"
+                    >
+                      <Play className="w-2.5 h-2.5 text-rose-600 fill-rose-600" /> Video & Info
+                    </button>
+                  </div>
                 </div>
 
-                <div className="pt-2 border-t border-stone-100 flex items-center justify-between gap-2">
+                <div className="p-3.5 flex-1 flex flex-col justify-between gap-2.5">
                   <div>
-                    <div className="text-[11px] text-slate-500">{act.priceNote}</div>
-                    <div className="text-xs font-extrabold text-slate-900">
-                      {cost === 0 ? (
-                        <span className="text-emerald-700">$0 Group</span>
-                      ) : (
-                        <>
-                          {formatMoney(cost, 2)} group{' '}
-                          <span className="text-[#c85a32] font-semibold">({formatMoney(cost / SPLIT_WAYS, 2)}/share)</span>
-                        </>
+                    <h4 className="text-sm font-bold text-slate-900 leading-snug">{act.name}</h4>
+                    <p className="text-xs text-slate-600 mt-1 leading-relaxed line-clamp-2">{act.description || act.note}</p>
+                    <div className="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[10px] font-semibold text-slate-500">
+                      {act.hoursLabel && <span>🕒 {act.hoursLabel}</span>}
+                      {act.bestWindowLabel && <span className="text-[#9a3412]">★ Best: {act.bestWindowLabel}</span>}
+                    </div>
+                    {feas.status === 'conflict' && (
+                      <div className="mt-1.5 text-[11px] font-semibold text-rose-700 bg-rose-50 border border-rose-200 rounded-lg px-2 py-1">
+                        {feas.reason}
+                      </div>
+                    )}
+                  </div>
+                  <div className="pt-2 border-t border-stone-100 flex items-center justify-between gap-2">
+                    <div className="min-w-0">
+                      <div className="text-[11px] text-slate-500 truncate">{act.priceNote}</div>
+                      <div className="text-xs font-extrabold text-slate-900">
+                        {cost === 0 ? (
+                          <span className="text-emerald-700">$0 Group</span>
+                        ) : (
+                          <>
+                            {formatMoney(cost, 2)} group{' '}
+                            <span className="text-[#c85a32] font-semibold">({formatMoney(cost / SPLIT_WAYS, 2)}/share)</span>
+                          </>
+                        )}
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-1 shrink-0">
+                      <button
+                        type="button"
+                        onClick={(e) => { e.stopPropagation(); onOpenMedia(act.id, 'instagram'); }}
+                        className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-fuchsia-50 hover:bg-fuchsia-100 text-fuchsia-700 text-[10px] font-bold transition"
+                        title="Instagram Reels"
+                      >
+                        <Instagram className="w-3 h-3" /> {reelCount > 0 ? reelCount : 'Reels'}
+                      </button>
+                      {act.custom && (
+                        <button
+                          type="button"
+                          onClick={(e) => { e.stopPropagation(); onDeleteActivity(act.id); }}
+                          className="p-1.5 rounded-lg text-rose-600 hover:bg-rose-50"
+                          title="Remove"
+                        >
+                          <Trash2 className="w-3.5 h-3.5" />
+                        </button>
                       )}
                     </div>
                   </div>
-                  {act.custom && (
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        onDeleteActivity(act.id);
-                      }}
-                      className="p-1.5 rounded-lg text-rose-600 hover:bg-rose-50"
-                      title="Remove custom stop"
-                    >
-                      <Trash2 className="w-3.5 h-3.5" />
-                    </button>
-                  )}
                 </div>
               </div>
             );

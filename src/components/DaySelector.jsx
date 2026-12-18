@@ -1,7 +1,8 @@
 import React from 'react';
 import { getActivityCost, formatMoney } from '../utils/budget';
+import { simulateDaySchedule } from '../utils/routeHelpers';
 
-export default function DaySelector({ days, activities, selectedDay, passType, onSelectDay }) {
+export default function DaySelector({ days, activities, selectedDay, passType, departureTimes = {}, onSelectDay }) {
   return (
     <div className="bg-white rounded-2xl border border-stone-200 shadow-sm p-3">
       <div className="flex items-center justify-between mb-2 px-1">
@@ -9,19 +10,25 @@ export default function DaySelector({ days, activities, selectedDay, passType, o
           Select a Day to Plan Routes & Activities
         </span>
         <span className="text-xs font-medium text-slate-500">
-          {days.reduce((s, d) => s + d.driveMiles, 0).toLocaleString()} mi total loop
+          ~{days.reduce((s, d) => s + (Number(d.driveMiles) || 0), 0).toLocaleString()} mi total loop
         </span>
       </div>
       <div className="flex gap-2 overflow-x-auto pb-1.5">
         {days.map((d) => {
           const isSelected = d.day === selectedDay;
-          const activeActs = activities.filter((a) => a.day === d.day && a.active);
+          const activeActs = activities
+            .filter((a) => a.day === d.day && a.active)
+            .sort((a, b) => (a.order || 0) - (b.order || 0));
           const dayCost = activeActs.reduce((s, a) => s + getActivityCost(a, passType), 0);
-          const dotColor = d.direction === 'outbound'
-            ? 'bg-[#c85a32]'
-            : d.direction === 'base'
-              ? 'bg-amber-500'
-              : 'bg-[#0f766e]';
+          const sim = simulateDaySchedule(d, activeActs, departureTimes[d.day] || d.defaultDeparture);
+          const dotColor =
+            sim.level === 'conflict'
+              ? 'bg-rose-500 ring-2 ring-rose-200'
+              : d.direction === 'outbound'
+                ? 'bg-[#c85a32]'
+                : d.direction === 'base'
+                  ? 'bg-amber-500'
+                  : 'bg-[#0f766e]';
 
           return (
             <button
@@ -40,7 +47,7 @@ export default function DaySelector({ days, activities, selectedDay, passType, o
                 </span>
                 <span className={`w-2 h-2 rounded-full ${dotColor}`} />
               </div>
-              <div className="text-xs font-bold text-slate-900 truncate mt-0.5">{d.destination}</div>
+              <div className="text-xs font-bold text-slate-900 truncate mt-0.5">{d.overnight || d.destination}</div>
               <div className="flex items-center justify-between text-[10px] text-slate-500 mt-1">
                 <span>{d.driveMiles} mi · {activeActs.length} stops</span>
                 <span className={`font-bold ${dayCost > 0 ? 'text-slate-800' : 'text-emerald-700'}`}>

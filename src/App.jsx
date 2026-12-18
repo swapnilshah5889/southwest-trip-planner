@@ -1,30 +1,31 @@
 import React, { useState, useMemo } from 'react';
 import initialTripData from './data/tripData.json';
 import { computeTripBudget, formatMoney, getActivityCost } from './utils/budget';
+import { simulateDaySchedule, findOptimalOrder, parseTimeToMinutes, formatMinutes } from './utils/routeHelpers';
 import HeaderBar from './components/HeaderBar';
 import DaySelector from './components/DaySelector';
 import DayRoutePlanner from './components/DayRoutePlanner';
 import BudgetSidebar from './components/BudgetSidebar';
 import JsonDataModal from './components/JsonDataModal';
+import ActivityMediaModal from './components/ActivityMediaModal';
+import RouteMap from './components/RouteMap';
 
-const FALLBACK_SETTINGS = {
+const DEFAULT_SETTINGS = {
   passType: 'us',
-  lodgingRate: 150,
+  lodgingRate: 160,
   foodRate: 120,
-  mpg: 28,
-  gasPrice: 3.0,
-  miscCost: 100,
+  mpg: 26,
+  gasPrice: 3.35,
+  miscCost: 60,
 };
 
 export default function App() {
   const [tripData, setTripData] = useState(initialTripData);
   const [selectedDay, setSelectedDay] = useState(1);
-  const [settings, setSettings] = useState({
-    ...FALLBACK_SETTINGS,
-    ...(initialTripData.meta?.defaultSettings || {}),
-  });
+  const [settings, setSettings] = useState(initialTripData.meta?.defaultSettings || DEFAULT_SETTINGS);
   const [departureTimes, setDepartureTimes] = useState({});
   const [showJsonModal, setShowJsonModal] = useState(false);
+  const [mediaModal, setMediaModal] = useState({ id: null, tab: 'overview' });
   const [toast, setToast] = useState('');
 
   const budget = useMemo(
@@ -34,10 +35,13 @@ export default function App() {
 
   const currentDay = tripData.days.find((d) => d.day === selectedDay) || tripData.days[0];
   const currentDayActivities = tripData.activities.filter((a) => a.day === currentDay.day);
+  const activeMediaActivity = mediaModal.id
+    ? tripData.activities.find((a) => a.id === mediaModal.id)
+    : null;
 
   function notify(msg) {
     setToast(msg);
-    setTimeout(() => setToast(''), 2200);
+    setTimeout(() => setToast(''), 2500);
   }
 
   function handleToggleActivity(id) {
@@ -66,6 +70,54 @@ export default function App() {
     });
   }
 
+  function handleOptimizeDay(dayNum, autoEarlier = false) {
+    const d = tripData.days.find((x) => x.day === dayNum);
+    if (!d) return;
+    const active = tripData.activities
+      .filter((a) => a.day === dayNum && a.active)
+      .sort((a, b) => (a.order || 0) - (b.order || 0));
+    if (active.length === 0) {
+      notify('Select at least 1 stop to optimize.');
+      return;
+    }
+    const dep = departureTimes[dayNum] || d.defaultDeparture || '08:00';
+    const before = simulateDaySchedule(d, active, dep);
+    let best = findOptimalOrder(d, active, dep);
+    let newDep = dep;
+
+    if (autoEarlier && best.sim.hardConflicts.length > 0) {
+      for (const tryDep of ['07:30', '07:00', '06:30', '06:00']) {
+        if (parseTimeToMinutes(tryDep) < parseTimeToMinutes(dep)) {
+          const cand = findOptimalOrder(d, active, tryDep);
+          if (cand.sim.score < best.sim.score) {
+            best = cand;
+            newDep = tryDep;
+            if (cand.sim.hardConflicts.length === 0) break;
+          }
+        }
+      }
+      if (newDep !== dep) {
+        setDepartureTimes((prev) => ({ ...prev, [dayNum]: newDep }));
+      }
+    }
+
+    const orderMap = {};
+    best.order.forEach((item, idx) => { orderMap[item.id] = idx + 1; });
+    setTripData((prev) => ({
+      ...prev,
+      activities: prev.activities.map((a) => (orderMap[a.id] ? { ...a, order: orderMap[a.id] } : a)),
+    }));
+
+    const savedDrive = Math.max(0, before.totalDriveMins - best.sim.totalDriveMins);
+    const fixedConflicts = Math.max(0, before.hardConflicts.length - best.sim.hardConflicts.length);
+    let msg = `Optimized Day ${dayNum} route`;
+    if (fixedConflicts > 0) msg += ` · resolved ${fixedConflicts} conflict${fixedConflicts > 1 ? 's' : ''}`;
+    if (savedDrive >= 5) msg += ` · saved ${savedDrive}m drive`;
+    if (newDep !== dep) msg += ` · start moved to ${formatMinutes(parseTimeToMinutes(newDep))}`;
+    if (fixedConflicts === 0 && savedDrive < 5 && newDep === dep) msg = `Day ${dayNum} is already in its most optimized order!`;
+    notify(msg);
+  }
+
   function handleAddActivity(newAct) {
     setTripData((prev) => ({
       ...prev,
@@ -80,6 +132,28 @@ export default function App() {
       activities: prev.activities.filter((a) => a.id !== id),
     }));
     notify('Custom stop removed');
+  }
+
+  function handleAddReel(actId, url) {
+    setTripData((prev) => ({
+      ...prev,
+      activities: prev.activities.map((a) =>
+        a.id === actId ? { ...a, instagramReels: [...(a.instagramReels || []), url] } : a
+      ),
+    }));
+    notify('Embedded & saved Instagram Reel!');
+  }
+
+  function handleRemoveReel(actId, idx) {
+    setTripData((prev) => ({
+      ...prev,
+      activities: prev.activities.map((a) => {
+        if (a.id !== actId) return a;
+        const next = [...(a.instagramReels || [])];
+        next.splice(idx, 1);
+        return { ...a, instagramReels: next };
+      }),
+    }));
   }
 
   function handleCopySplit() {
@@ -119,11 +193,13 @@ export default function App() {
           activities={tripData.activities}
           selectedDay={selectedDay}
           passType={settings.passType}
+          departureTimes={departureTimes}
           onSelectDay={setSelectedDay}
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
-          <div className="lg:col-span-8">
+          <div className="lg:col-span-8 space-y-5">
+            <RouteMap days={tripData.days} selectedDay={selectedDay} onSelectDay={setSelectedDay} />
             <DayRoutePlanner
               dayObj={currentDay}
               dayActivities={currentDayActivities}
@@ -132,8 +208,10 @@ export default function App() {
               onChangeDeparture={(dayNum, time) => setDepartureTimes((prev) => ({ ...prev, [dayNum]: time }))}
               onToggleActivity={handleToggleActivity}
               onReorderActivity={handleReorderActivity}
+              onOptimizeDay={handleOptimizeDay}
               onAddActivity={handleAddActivity}
               onDeleteActivity={handleDeleteActivity}
+              onOpenMedia={(id, tab) => setMediaModal({ id, tab })}
             />
           </div>
           <div className="lg:col-span-4">
@@ -146,6 +224,18 @@ export default function App() {
           </div>
         </div>
       </main>
+
+      {activeMediaActivity && (
+        <ActivityMediaModal
+          activity={activeMediaActivity}
+          initialTab={mediaModal.tab}
+          passType={settings.passType}
+          onToggleActive={handleToggleActivity}
+          onAddReel={handleAddReel}
+          onRemoveReel={handleRemoveReel}
+          onClose={() => setMediaModal({ id: null, tab: 'overview' })}
+        />
+      )}
 
       {showJsonModal && (
         <JsonDataModal

@@ -7,11 +7,11 @@
     "freePhoenixNights": 5,
     "defaultSettings": {
       "passType": "us",
-      "lodgingRate": 150,
+      "lodgingRate": 160,
       "foodRate": 120,
-      "mpg": 28,
-      "gasPrice": 3.0,
-      "miscCost": 100
+      "mpg": 26,
+      "gasPrice": 3.35,
+      "miscCost": 60
     }
   },
   "days": [
