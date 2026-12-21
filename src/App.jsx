@@ -11,6 +11,7 @@ import {
 import HeaderBar from './components/HeaderBar';
 import DaySelector from './components/DaySelector';
 import DayRoutePlanner from './components/DayRoutePlanner';
+import DayEvents from './components/DayEvents';
 import BudgetSidebar from './components/BudgetSidebar';
 import JsonDataModal from './components/JsonDataModal';
 import ActivityMediaModal from './components/ActivityMediaModal';
@@ -285,6 +286,7 @@ export default function App() {
               onDeleteActivity={handleDeleteActivity}
               onOpenMedia={(id, tab) => setMediaModal({ id, tab })}
             />
+            <DayEvents events={tripData.events || []} dayObj={currentDay} allDays={tripData.days} />
           </div>
           <div className="lg:col-span-4">
             <BudgetSidebar

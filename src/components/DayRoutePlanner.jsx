@@ -17,6 +17,18 @@ import {
 } from '../utils/routeHelpers';
 import { evaluateActivityWeather } from '../utils/weather';
 
+const TAG_LABELS = {
+  kids: 'Family',
+  adventure: 'Adventure',
+  water: 'Water',
+  snow: 'Snow',
+  animals: 'Animals',
+  museum: 'Museum',
+  hike: 'Hike',
+  history: 'History',
+  lights: 'Lights',
+};
+
 function weatherBadgeClasses(status) {
   if (status === 'avoid') return 'bg-rose-100 text-rose-800 border-rose-200';
   if (status === 'caution') return 'bg-amber-100 text-amber-900 border-amber-200';
@@ -106,6 +118,8 @@ export default function DayRoutePlanner({
     if (filter === 'paid') return a.category === 'paid';
     if (filter === 'active') return a.active;
     if (filter === 'indoor') return a.weatherProfile === 'indoor' || a.weatherProfile === 'indoor_outdoor';
+    if (filter === 'family') return (a.tags || []).includes('kids');
+    if (filter === 'adventure') return (a.tags || []).some((t) => t === 'adventure' || t === 'water' || t === 'snow');
     return true;
   });
 
@@ -500,8 +514,8 @@ export default function DayRoutePlanner({
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <div className="inline-flex rounded-lg bg-stone-100 p-0.5 text-xs font-semibold">
-              {['all', 'free', 'paid', 'indoor', 'active'].map((f) => (
+            <div className="inline-flex flex-wrap rounded-lg bg-stone-100 p-0.5 text-xs font-semibold">
+              {['all', 'free', 'paid', 'family', 'adventure', 'indoor', 'active'].map((f) => (
                 <button
                   key={f}
                   type="button"
@@ -668,6 +682,15 @@ export default function DayRoutePlanner({
                 <div className="p-3.5 flex-1 flex flex-col justify-between gap-2.5">
                   <div>
                     <h4 className="text-sm font-bold text-slate-900 leading-snug">{act.name}</h4>
+                    {(act.tags || []).length > 0 && (
+                      <div className="mt-1 flex flex-wrap gap-1">
+                        {act.tags.map((t) => (
+                          <span key={t} className="text-[9px] font-bold uppercase tracking-wide px-1.5 py-0.5 rounded bg-stone-200/70 text-stone-600">
+                            {TAG_LABELS[t] || t}
+                          </span>
+                        ))}
+                      </div>
+                    )}
                     <p className="text-xs text-slate-600 mt-1 leading-relaxed line-clamp-2">{act.description || act.note}</p>
                     <div className="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[10px] font-semibold text-slate-500">
                       {act.hoursLabel && <span>🕒 {act.hoursLabel}</span>}

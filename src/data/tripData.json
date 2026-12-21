@@ -345,7 +345,10 @@
       "photo": "d1-cadillac.jpg",
       "photoCredit": "Thcipriani · CC BY-SA 4.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Cadillac_Ranch_sunrise.jpg",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids"
+      ]
     },
     {
       "id": "d1-paloduro",
@@ -392,7 +395,12 @@
       "photo": "d1-paloduro.jpg",
       "photoCredit": "Kimberly Vardeman from Lubbock, TX, USA · CC BY 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Palo_Duro_Canyon_2.jpg",
-      "weatherProfile": "hike"
+      "weatherProfile": "hike",
+      "tags": [
+        "adventure",
+        "hike",
+        "kids"
+      ]
     },
     {
       "id": "d1-bluehole",
@@ -439,7 +447,11 @@
       "photo": "d1-bluehole.jpg",
       "photoCredit": "Eric T Gunther · CC BY 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Blue_Hole_New_Mexico_dive.JPG",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "water"
+      ]
     },
     {
       "id": "d1-farolito",
@@ -486,7 +498,11 @@
       "photo": "d1-farolito.jpg",
       "photoCredit": "MARELBU · CC BY 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Canyon_Road_-_Santa_Fe,_New_Mexico,_USA_-_panoramio_(6).jpg",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "lights"
+      ]
     },
     {
       "id": "d1-meowwolf",
@@ -535,7 +551,11 @@
       "photo": "d1-meowwolf.jpg",
       "photoCredit": "Grendelkhan · CC BY-SA 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File%3AMeow_Wolf_exterior_first_anniversary.jpg",
-      "weatherProfile": "indoor"
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "museum"
+      ]
     },
     {
       "id": "d2-sfmorning",
@@ -582,7 +602,10 @@
       "photo": "d2-sfmorning.jpg",
       "photoCredit": "Wikimedia Commons user · CC BY 2.0",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Santa_Fe_Plaza.jpg",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "history"
+      ]
     },
     {
       "id": "d2-abqoldtown",
@@ -629,7 +652,11 @@
       "photo": "d2-abqoldtown.jpg",
       "photoCredit": "Don McCulley · CC0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:San_Felipe_de_Neri_Church_IMG_5545.jpg",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "history"
+      ]
     },
     {
       "id": "d2-oakcreek",
@@ -676,7 +703,10 @@
       "photo": "d2-oakcreek.jpg",
       "photoCredit": "Brady Smith; Coconino National Forest · CC BY-SA 2.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Panorama_of_Oak_Creek_Canyon_as_seen_from_the_overlook_vista_(4107520102).jpg",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids"
+      ]
     },
     {
       "id": "d2-nuclear",
@@ -725,7 +755,11 @@
       "photo": "d2-nuclear.jpg",
       "photoCredit": "AllenS · Public domain · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File%3ANational_Museum_of_Nuclear_Science_and_History_entrance.jpg",
-      "weatherProfile": "indoor_outdoor"
+      "weatherProfile": "indoor_outdoor",
+      "tags": [
+        "kids",
+        "museum"
+      ]
     },
     {
       "id": "d3-papago",
@@ -772,7 +806,11 @@
       "photo": "d3-papago.jpg",
       "photoCredit": "Bigmacthealmanac · CC0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Hole-in-the-Rock_at_Papago_Park_hangout.jpg",
-      "weatherProfile": "hike"
+      "weatherProfile": "hike",
+      "tags": [
+        "kids",
+        "hike"
+      ]
     },
     {
       "id": "d3-oldtownscottsdale",
@@ -819,7 +857,10 @@
       "photo": "d3-oldtownscottsdale.jpg",
       "photoCredit": "User:Joseph Plotz · Public domain · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Scottsdale_Waterfront_Condos.JPG",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "history"
+      ]
     },
     {
       "id": "d3-dbg-luminarias",
@@ -868,7 +909,11 @@
       "photo": "d3-dbg-luminarias.jpg",
       "photoCredit": "Dru Bloomfield from Scottsdale, Arizona, USA · CC BY 2.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Las_Noches_de_las_Luminarias,_DBG_Phx.jpg",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "lights"
+      ]
     },
     {
       "id": "d3-dbg-day",
@@ -917,7 +962,10 @@
       "photo": "d3-dbg-day.jpg",
       "photoCredit": "Simeon87 · CC BY-SA 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Desert_Botanical_Garden_Phoenix_Arizona_53.JPG",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids"
+      ]
     },
     {
       "id": "d3-azcaf",
@@ -967,7 +1015,11 @@
       "photo": "d3-azcaf.jpg",
       "photoCredit": "Marine 69-71 · CC BY-SA 4.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File%3AMesa-Arizona_Commemorative_Air_Force_Museum-3-1940.jpg",
-      "weatherProfile": "indoor"
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "museum"
+      ]
     },
     {
       "id": "d3-ussarizona",
@@ -1014,7 +1066,11 @@
       "photo": "d3-ussarizona.jpg",
       "photoCredit": "Diego Delso · CC BY-SA 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:USS_Arizona_Memorial,_Oahu,_Hawaii,_USA6.jpg",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "history"
+      ]
     },
     {
       "id": "d4-chapel",
@@ -1063,7 +1119,10 @@
       "photo": "d4-chapel.jpg",
       "photoCredit": "Matthew P. Del Buono · CC BY-SA 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Holy_Cross,_Sedona,_AZ.jpg",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "history"
+      ]
     },
     {
       "id": "d4-airportmesa",
@@ -1110,7 +1169,11 @@
       "photo": "d4-airportmesa.jpg",
       "photoCredit": "sedona.org · CC BY-SA 4.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Airport_Mesa.jpg",
-      "weatherProfile": "hike"
+      "weatherProfile": "hike",
+      "tags": [
+        "adventure",
+        "hike"
+      ]
     },
     {
       "id": "d4-meteor",
@@ -1159,7 +1222,10 @@
       "photo": "d4-meteor.jpg",
       "photoCredit": "National Map Seamless Server · Public domain · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Meteor_Crater_-_Arizona.jpg",
-      "weatherProfile": "indoor_outdoor"
+      "weatherProfile": "indoor_outdoor",
+      "tags": [
+        "kids"
+      ]
     },
     {
       "id": "d4-lowell",
@@ -1211,7 +1277,10 @@
       "photo": "d4-lowell.jpg",
       "photoCredit": "en:User:Pretzelpaws · CC BY-SA 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File%3AClark_dome.jpg",
-      "weatherProfile": "stargazing"
+      "weatherProfile": "stargazing",
+      "tags": [
+        "kids"
+      ]
     },
     {
       "id": "d4-stargazing",
@@ -1258,7 +1327,10 @@
       "photo": "d4-stargazing.jpg",
       "photoCredit": "TwinsofSedona · CC0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File%3ASedona%2C_Arizona%2C_night_time_with_Moon.JPG",
-      "weatherProfile": "stargazing"
+      "weatherProfile": "stargazing",
+      "tags": [
+        "kids"
+      ]
     },
     {
       "id": "d5-southmtn",
@@ -1305,7 +1377,12 @@
       "photo": "d5-southmtn.jpg",
       "photoCredit": "J Etzel · CC BY 2.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Dobbins_Lookout_(28522489664).jpg",
-      "weatherProfile": "hike"
+      "weatherProfile": "hike",
+      "tags": [
+        "adventure",
+        "hike",
+        "kids"
+      ]
     },
     {
       "id": "d5-mim",
@@ -1354,7 +1431,11 @@
       "photo": "d5-mim.jpg",
       "photoCredit": "Marine 69-71 · CC BY-SA 4.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Phoenix-Musical_Instrument_Museum-2.jpg",
-      "weatherProfile": "indoor"
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "museum"
+      ]
     },
     {
       "id": "d5-heard",
@@ -1403,7 +1484,11 @@
       "photo": "d5-heard.jpg",
       "photoCredit": "Yassie · CC BY-SA 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:HeardMuseum_May2013.jpg",
-      "weatherProfile": "indoor"
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "museum"
+      ]
     },
     {
       "id": "d6-camelback",
@@ -1450,7 +1535,11 @@
       "photo": "d6-camelback.jpg",
       "photoCredit": "Dru Bloomfield from Scottsdale, Arizona, USA · CC BY 2.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Camelback_Mountain_2.jpg",
-      "weatherProfile": "hike"
+      "weatherProfile": "hike",
+      "tags": [
+        "adventure",
+        "hike"
+      ]
     },
     {
       "id": "d6-taliesin",
@@ -1499,7 +1588,10 @@
       "photo": "d6-taliesin.jpg",
       "photoCredit": "Jwagg0309 · CC BY-SA 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Taliesin_West,_Scottsdale_2011_015.jpg",
-      "weatherProfile": "indoor"
+      "weatherProfile": "indoor",
+      "tags": [
+        "history"
+      ]
     },
     {
       "id": "d7-saguaro",
@@ -1545,7 +1637,11 @@
       "photo": "d7-saguaro.jpg",
       "photoCredit": "Saguaro Pictures · CC BY 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Saguaro_Sunset.jpg",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "hike"
+      ]
     },
     {
       "id": "d7-mesilla",
@@ -1592,7 +1688,10 @@
       "photo": "d7-mesilla.jpg",
       "photoCredit": "Roger Pierson · CC BY-SA 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:NewMexico_090614_OldMesilla_RP_025.jpg",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "history"
+      ]
     },
     {
       "id": "d7-whitesands",
@@ -1640,7 +1739,11 @@
       "photo": "d7-whitesands.jpg",
       "photoCredit": "Pablorgalindo · CC BY-SA 4.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:2026_White_Sands_National_Park_Dunes_Clouds_and_Sun.jpg",
-      "weatherProfile": "dunes"
+      "weatherProfile": "dunes",
+      "tags": [
+        "adventure",
+        "kids"
+      ]
     },
     {
       "id": "d7-desertmuseum",
@@ -1687,7 +1790,11 @@
       "photo": "d7-desertmuseum.jpg",
       "photoCredit": "HarmonyonPlanetEarth · CC BY 2.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Black_Bear_-_Desert_Museum_-_Tucson_-AZ_-_2015-10-12at10-26-341_(22254513945).jpg",
-      "weatherProfile": "indoor_outdoor"
+      "weatherProfile": "indoor_outdoor",
+      "tags": [
+        "kids",
+        "animals"
+      ]
     },
     {
       "id": "d7-pimaair",
@@ -1734,7 +1841,11 @@
       "photo": "d7-pimaair.jpg",
       "photoCredit": "The original uploader was MCB at English Wikipedia. · CC BY-SA 2.5 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Pima-air-and-space-MCB.jpg",
-      "weatherProfile": "indoor_outdoor"
+      "weatherProfile": "indoor_outdoor",
+      "tags": [
+        "kids",
+        "museum"
+      ]
     },
     {
       "id": "d7-titanmissile",
@@ -1784,7 +1895,11 @@
       "photo": "d7-titanmissile.jpg",
       "photoCredit": "DiscoA340 · CC BY-SA 4.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Titan_II_Missile_at_the_Titan_Missile_Museum.jpg",
-      "weatherProfile": "indoor"
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "history"
+      ]
     },
     {
       "id": "d7-wsmr",
@@ -1831,7 +1946,11 @@
       "photo": "d7-wsmr.jpg",
       "photoCredit": "Pi3.124 · CC BY-SA 4.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:White_Sands_Missile_Range_Museum_Roland_display.jpg",
-      "weatherProfile": "indoor_outdoor"
+      "weatherProfile": "indoor_outdoor",
+      "tags": [
+        "kids",
+        "history"
+      ]
     },
     {
       "id": "d8-carlsbad",
@@ -1881,7 +2000,11 @@
       "photo": "d8-carlsbad.jpg",
       "photoCredit": "CarlsbadCavernsNPS · Public domain · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Big_Room,_Carlsbad_Cavern_(51234085016).jpg",
-      "weatherProfile": "indoor"
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "adventure"
+      ]
     },
     {
       "id": "d8-guadalupe",
@@ -1930,7 +2053,11 @@
       "photo": "d8-guadalupe.jpg",
       "photoCredit": "Leaflet · CC BY-SA 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Guadalupe_Mtns_El_Capitan_2006.JPG",
-      "weatherProfile": "hike"
+      "weatherProfile": "hike",
+      "tags": [
+        "adventure",
+        "hike"
+      ]
     },
     {
       "id": "d8-spacemuseum",
@@ -1981,7 +2108,11 @@
       "photo": "d8-spacemuseum.jpg",
       "photoCredit": "AllenS · Public domain · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:New_Mexico_Museum_of_Space_History.jpg",
-      "weatherProfile": "indoor"
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "museum"
+      ]
     },
     {
       "id": "d9-return",
@@ -2028,7 +2159,2011 @@
       "photo": "d9-return.jpg",
       "photoCredit": "Public domain · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:I-20_eastbound,_7_miles_west_of_Pecos.jpg",
-      "weatherProfile": "outdoor_scenic"
+      "weatherProfile": "outdoor_scenic",
+      "tags": []
+    },
+    {
+      "id": "d1-amarillozoo",
+      "day": 1,
+      "order": 6,
+      "timeSlot": "Afternoon",
+      "durationHours": 1,
+      "name": "Amarillo Zoo (Thompson Park)",
+      "location": "Amarillo, TX",
+      "mapsQuery": "Amarillo Zoo, Thompson Park, Amarillo, TX",
+      "category": "free",
+      "pricingType": "free",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "Free (donations welcome)",
+      "note": "Small, free zoo right off the Route 66 corridor — a quick leg-stretch for kids. Christmas Eve hours not confirmed; call ahead.",
+      "photoKey": "westtexas",
+      "description": "A compact, free community zoo in Amarillo's Thompson Park with North American and exotic animals. Easy 1-hour break from the long drive to Santa Fe.",
+      "highlights": [
+        "Free admission",
+        "Easy 1-hour kids' stop",
+        "Right by I-40"
+      ],
+      "bestTime": "Midday, before the afternoon push west.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "amarillozoo",
+      "instagramReels": [],
+      "coords": [
+        35.2361,
+        -101.8265
+      ],
+      "openMin": 600,
+      "closeMin": 960,
+      "bestStart": 660,
+      "bestEnd": 840,
+      "hoursLabel": "≈10:00 AM–4:00 PM (confirm Dec 24 hours)",
+      "bestWindowLabel": "11:00 AM–2:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "animals"
+      ],
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "photo": "d1-amarillozoo.jpg",
+      "photoCredit": "Bradley Gordon from Lakewood, Colorado, U.S.A. · CC BY 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Miniature_horse_at_Amarillo_Zoo(3290197347).jpg"
+    },
+    {
+      "id": "d1-discovery",
+      "day": 1,
+      "order": 7,
+      "timeSlot": "Afternoon",
+      "durationHours": 1.5,
+      "name": "Don Harrington Discovery Center",
+      "location": "Amarillo, TX",
+      "mapsQuery": "Don Harrington Discovery Center, 1200 Streit Dr, Amarillo, TX",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $12 adult / $8 child — price not confirmed, check website",
+      "note": "Hands-on science museum with a planetarium and a small live-animal area. Holiday-eve hours not confirmed.",
+      "photoKey": "westtexas",
+      "description": "Amarillo's hands-on science center: exhibits to climb, build, and experiment with, plus live reptiles and a planetarium. Good indoor option if the Panhandle wind is brutal.",
+      "highlights": [
+        "Hands-on science exhibits",
+        "Live reptiles",
+        "Planetarium"
+      ],
+      "bestTime": "Early afternoon.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "dhdiscoverycenter",
+      "instagramReels": [],
+      "coords": [
+        35.1856,
+        -101.8723
+      ],
+      "openMin": 600,
+      "closeMin": 1020,
+      "bestStart": 660,
+      "bestEnd": 900,
+      "hoursLabel": "≈10:00 AM–5:00 PM (confirm Dec 24 hours)",
+      "bestWindowLabel": "11:00 AM–3:00 PM",
+      "closedDates": [],
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "museum"
+      ],
+      "adultPrice": 12,
+      "youthPrice": 8,
+      "photo": "d1-discovery.jpg",
+      "photoCredit": "Who What Where Nguyen Why · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Don_harrington_discovery_center_in_amarillo_texas_usa.jpg"
+    },
+    {
+      "id": "d1-rt66museum",
+      "day": 1,
+      "order": 8,
+      "timeSlot": "Afternoon",
+      "durationHours": 0.75,
+      "name": "Route 66 Auto Museum",
+      "location": "Santa Rosa, NM",
+      "mapsQuery": "Route 66 Auto Museum, 2866 Historic Route 66, Santa Rosa, NM",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $5 per person — confirm",
+      "note": "Classic cars and Route 66 memorabilia, a short walk from the Blue Hole. Closing time can be early on Dec 24.",
+      "photoKey": "westtexas",
+      "description": "A quirky collection of vintage cars, hot rods and Route 66 memorabilia in the town that put Blue Hole on the map. Quick, cheap, and kid-friendly.",
+      "highlights": [
+        "Vintage cars & hot rods",
+        "Route 66 memorabilia",
+        "Quick stop"
+      ],
+      "bestTime": "Pair with the Blue Hole stop.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "route66automuseum",
+      "instagramReels": [],
+      "coords": [
+        34.9387,
+        -104.6836
+      ],
+      "openMin": 540,
+      "closeMin": 1020,
+      "bestStart": 900,
+      "bestEnd": 990,
+      "hoursLabel": "≈9:00 AM–5:00 PM (confirm)",
+      "bestWindowLabel": "3:00–4:30 PM",
+      "closedDates": [],
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "museum"
+      ],
+      "adultPrice": 5,
+      "youthPrice": 5,
+      "photo": "d1-rt66museum.jpg",
+      "photoCredit": "Greg Gjerdingen from Willmar, USA · CC BY 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:DSC01720_(32354229162).jpg"
+    },
+    {
+      "id": "d1-bluehole-dive",
+      "day": 1,
+      "order": 9,
+      "timeSlot": "Afternoon",
+      "durationHours": 1.5,
+      "name": "Blue Hole: Scuba or Snorkel",
+      "location": "Santa Rosa, NM",
+      "mapsQuery": "Blue Hole, 1085 Blue Hole Rd, Santa Rosa, NM",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 10,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $20–25 weekly dive permit per diver (certified only) · parking ≈ $10–15 · cold water (~61°F)",
+      "note": "Divers need certification and a permit from the Santa Rosa visitor center. The water is ~61°F year-round, so a drysuit helps in December. Kids can watch from the edge.",
+      "photoKey": "westtexas",
+      "description": "An 80-ft-deep, crystal-clear artesian pool that's one of the most famous freshwater dive sites in the country. Certified divers can drop in; everyone else can watch the divers and the electric-blue water from the rim.",
+      "highlights": [
+        "Famous 80-ft dive site",
+        "Crystal-clear 61°F water",
+        "Great viewing from the rim"
+      ],
+      "bestTime": "Midday sun for the best water clarity.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "santarosabluehole",
+      "instagramReels": [],
+      "coords": [
+        34.9394,
+        -104.6799
+      ],
+      "openMin": 480,
+      "closeMin": 1020,
+      "bestStart": 720,
+      "bestEnd": 900,
+      "hoursLabel": "Daylight hours (permit needed to dive)",
+      "bestWindowLabel": "12:00–3:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "adventure",
+        "water",
+        "kids"
+      ],
+      "adultPrice": 25,
+      "youthPrice": 0,
+      "photo": "d1-bluehole.jpg",
+      "photoCredit": "Eric T Gunther · CC BY 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Blue_Hole_New_Mexico_dive.JPG"
+    },
+    {
+      "id": "d2-skisantafe",
+      "day": 2,
+      "order": 5,
+      "timeSlot": "Morning",
+      "durationHours": 5,
+      "name": "Ski Santa Fe: Ski, Snowboard or Tube",
+      "location": "Santa Fe, NM",
+      "mapsQuery": "Ski Santa Fe, 1477 NM-475, Santa Fe, NM",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $110 adult / $70 youth lift ticket — prices change by day, check skisantafe.com · snow-dependent",
+      "note": "A full-day activity (17 miles up from the Plaza). Only realistic if you shift the Phoenix arrival or make Santa Fe a longer stop. Depends on snow depth.",
+      "photoKey": "santafe",
+      "description": "A high-altitude (10,000–12,000 ft) ski area 16 miles above Santa Fe with beginner terrain, lessons for kids, and a tubing hill when conditions allow.",
+      "highlights": [
+        "Skiing & snowboarding",
+        "Kids' lessons",
+        "Easy 25-min drive from the Plaza"
+      ],
+      "bestTime": "Morning for the best snow.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "skisantafe",
+      "instagramReels": [],
+      "coords": [
+        35.7955,
+        -105.8047
+      ],
+      "openMin": 540,
+      "closeMin": 960,
+      "bestStart": 540,
+      "bestEnd": 840,
+      "hoursLabel": "≈9:00 AM–4:00 PM (conditions permitting)",
+      "bestWindowLabel": "9:00 AM–2:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "adventure",
+        "snow",
+        "kids"
+      ],
+      "adultPrice": 110,
+      "youthPrice": 70,
+      "photo": "d2-skisantafe.jpg",
+      "photoCredit": "Will Keightley · CC BY-SA 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Parachute_at_Ski_Santa_Fe.jpg"
+    },
+    {
+      "id": "d2-sandiatram",
+      "day": 2,
+      "order": 6,
+      "timeSlot": "Morning",
+      "durationHours": 2,
+      "name": "Sandia Peak Tramway",
+      "location": "Albuquerque, NM",
+      "mapsQuery": "Sandia Peak Tramway, 30 Tramway Rd NE, Albuquerque, NM",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "$35 adult round trip + ≈$3.75 grounds fee · youth ≈ $26 — confirm · buy online",
+      "note": "Christmas Day runs an abbreviated schedule (typically 9 AM–4 PM). Tickets are sold online for same/next day only, and cold or wind can close it.",
+      "photoKey": "santafe",
+      "description": "One of the longest aerial tramways in the world: a 15-minute ride up 4,000 ft to the 10,378-ft crest of the Sandia Mountains for sweeping views over Albuquerque and the Rio Grande valley.",
+      "highlights": [
+        "2.7-mile aerial tram ride",
+        "10,378-ft summit views",
+        "Snow at the top in winter"
+      ],
+      "bestTime": "Early, before wind picks up.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "sandiapeak",
+      "instagramReels": [],
+      "coords": [
+        35.2036,
+        -106.4138
+      ],
+      "openMin": 540,
+      "closeMin": 960,
+      "bestStart": 570,
+      "bestEnd": 780,
+      "hoursLabel": "Dec 25 abbreviated ≈9:00 AM–4:00 PM",
+      "bestWindowLabel": "9:30 AM–1:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "adventure"
+      ],
+      "adultPrice": 38.75,
+      "youthPrice": 26,
+      "photo": "d2-sandiatram.jpg",
+      "photoCredit": "Mike McBey · CC BY 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Albuquerque_cable_car_(45872520494).jpg"
+    },
+    {
+      "id": "d2-petroglyph",
+      "day": 2,
+      "order": 7,
+      "timeSlot": "Morning",
+      "durationHours": 1.5,
+      "name": "Petroglyph National Monument (Boca Negra Canyon)",
+      "location": "Albuquerque, NM",
+      "mapsQuery": "Boca Negra Canyon, Petroglyph National Monument, Albuquerque, NM",
+      "category": "paid",
+      "pricingType": "per_vehicle",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $1 weekday parking ($2 weekends)",
+      "note": "Short, kid-friendly trails past hundreds of ancient carved images. Open daylight hours; the visitor center is closed on Christmas Day.",
+      "photoKey": "santafe",
+      "description": "More than 20,000 images carved into volcanic rock by ancestral Pueblo people and Spanish settlers. Boca Negra Canyon has the most accessible trails, with petroglyphs you can spot within a few hundred feet of the parking lot.",
+      "highlights": [
+        "Short easy trails",
+        "Ancient carvings",
+        "Scavenger-hunt fun for kids"
+      ],
+      "bestTime": "Morning light on the dark basalt.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "petroglyphnps",
+      "instagramReels": [],
+      "coords": [
+        35.1636,
+        -106.727
+      ],
+      "openMin": 480,
+      "closeMin": 1020,
+      "bestStart": 540,
+      "bestEnd": 720,
+      "hoursLabel": "Trails open daylight hours",
+      "bestWindowLabel": "9:00 AM–12:00 PM",
+      "closedDates": [],
+      "weatherProfile": "hike",
+      "tags": [
+        "kids",
+        "hike",
+        "history"
+      ],
+      "vehiclePrice": 1,
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "photo": "d2-petroglyph.jpg",
+      "photoCredit": "SunnyintheSouthwest · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Petroglyphs_on_Rock_in_Boca_Negra_Canyon_at_Petroglyph_National_Monument.jpg"
+    },
+    {
+      "id": "d3-odysea",
+      "day": 3,
+      "order": 7,
+      "timeSlot": "Afternoon",
+      "durationHours": 3,
+      "name": "OdySea Aquarium",
+      "location": "Scottsdale, AZ",
+      "mapsQuery": "OdySea Aquarium, 9500 E Via de Ventura, Scottsdale, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "$49.95 adult / $39.95 child (2–12) · ≈ $25 after 4:30 PM",
+      "note": "Last entry 60 min before close. No re-entry. Christmas Day hours conflict between sources; Dec 26 is a normal day.",
+      "photoKey": "phoenix",
+      "description": "Arizona's largest aquarium: 65 exhibits, a jellyfish gallery, penguin and otter habitats, shark tunnel, and a 3-D theater. Lots of indoor time on a chilly day.",
+      "highlights": [
+        "Shark & stingray tunnel",
+        "Penguin and otter habitats",
+        "Evening discount after 4:30 PM"
+      ],
+      "bestTime": "Late afternoon for the $25 evening rate.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "odyseaaquarium",
+      "instagramReels": [],
+      "coords": [
+        33.542,
+        -111.8862
+      ],
+      "openMin": 540,
+      "closeMin": 1140,
+      "bestStart": 990,
+      "bestEnd": 1110,
+      "hoursLabel": "9:00 AM–7:00 PM (last entry 6 PM)",
+      "bestWindowLabel": "4:30–6:30 PM (discount)",
+      "closedDates": [],
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "animals",
+        "water"
+      ],
+      "adultPrice": 49.95,
+      "youthPrice": 39.95,
+      "photo": "d3-odysea.jpg",
+      "photoCredit": "Richard N Horne · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:OdySea_Aquarium_Arizona.jpg"
+    },
+    {
+      "id": "d3-butterfly",
+      "day": 3,
+      "order": 8,
+      "timeSlot": "Morning",
+      "durationHours": 2,
+      "name": "Butterfly Wonderland",
+      "location": "Scottsdale, AZ",
+      "mapsQuery": "Butterfly Wonderland, 9500 E Via de Ventura, Scottsdale, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $32 adult / $25 child — price not confirmed, check website",
+      "note": "Open 9 AM–5 PM, 365 days a year. Warm and humid inside, which is a nice break on a cold morning. Share a parking lot with OdySea.",
+      "photoKey": "phoenix",
+      "description": "North America's largest butterfly conservatory: a 10,000 sq ft tropical rainforest with 3,000 free-flying butterflies, a butterfly emerging lab, and a rainforest 3-D film.",
+      "highlights": [
+        "3,000 free-flying butterflies",
+        "Tropical rainforest dome",
+        "Warm & humid indoors"
+      ],
+      "bestTime": "Morning, when butterflies are most active.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "butterflywonderland",
+      "instagramReels": [],
+      "coords": [
+        33.5421,
+        -111.887
+      ],
+      "openMin": 540,
+      "closeMin": 1020,
+      "bestStart": 540,
+      "bestEnd": 720,
+      "hoursLabel": "9:00 AM–5:00 PM daily (last admit 4 PM)",
+      "bestWindowLabel": "9:00 AM–12:00 PM",
+      "closedDates": [],
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "animals"
+      ],
+      "adultPrice": 32,
+      "youthPrice": 25,
+      "photo": "d3-butterfly.jpg",
+      "photoCredit": "Richard N Horne · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Butterfly_Wonderland_Scottsdale_Arizona.jpg"
+    },
+    {
+      "id": "d3-tempekayak",
+      "day": 3,
+      "order": 9,
+      "timeSlot": "Morning",
+      "durationHours": 2,
+      "name": "Tempe Town Lake: Kayak or Paddleboard",
+      "location": "Tempe, AZ",
+      "mapsQuery": "Tempe Town Lake, 80 W Rio Salado Pkwy, Tempe, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $25 per person for 2 hrs (single kayak/SUP) · tandem ≈ $40",
+      "note": "Full-service rental Fri–Sun 9:30 AM–4 PM; weekday hours vary. No swimming — paddling only. Bring layers; the water is cold in winter.",
+      "photoKey": "phoenix",
+      "description": "Paddle an urban lake in the middle of Tempe with views of Tempe Butte and downtown skyline. Calm water makes it easy for beginners, and tandem kayaks work for parents with kids.",
+      "highlights": [
+        "Kayak & SUP rentals",
+        "Calm beginner-friendly water",
+        "Tandem kayaks for kids"
+      ],
+      "bestTime": "Late morning once the air warms up.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "tempetownlake",
+      "instagramReels": [],
+      "coords": [
+        33.4322,
+        -111.9285
+      ],
+      "openMin": 570,
+      "closeMin": 960,
+      "bestStart": 630,
+      "bestEnd": 840,
+      "hoursLabel": "Full service Fri–Sun 9:30 AM–4 PM",
+      "bestWindowLabel": "10:30 AM–2:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "adventure",
+        "water",
+        "kids"
+      ],
+      "adultPrice": 25,
+      "youthPrice": 25,
+      "photo": "d3-tempekayak.jpg",
+      "photoCredit": "Cygnusloop99 · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Tempe_Town_Lake_-_West_Dams_-_2009-09-04.JPG"
+    },
+    {
+      "id": "d3-balloon",
+      "day": 3,
+      "order": 10,
+      "timeSlot": "Morning",
+      "durationHours": 3.5,
+      "name": "Sunrise Hot-Air Balloon Ride",
+      "location": "Phoenix / Scottsdale, AZ",
+      "mapsQuery": "Rainbow Ryders Hot Air Balloon Rides, Phoenix, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $179–$250 per person (shared flight) — book ahead; check child age/height minimum",
+      "note": "Pickup is ~5:30–6:00 AM and the flight is about an hour, with a champagne/juice toast after. Weather-dependent; operators rebook if it's too windy.",
+      "photoKey": "phoenix",
+      "description": "Float over the Sonoran Desert at sunrise with saguaro-covered foothills below and the mountains turning pink. A splurge, and a memorable one.",
+      "highlights": [
+        "Sunrise over the Sonoran Desert",
+        "About 1 hour aloft",
+        "Toast & photos after landing"
+      ],
+      "bestTime": "Sunrise.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "phoenixballoon",
+      "instagramReels": [],
+      "coords": [
+        33.7,
+        -112.05
+      ],
+      "openMin": 360,
+      "closeMin": 660,
+      "bestStart": 390,
+      "bestEnd": 570,
+      "hoursLabel": "Sunrise flights (weather permitting)",
+      "bestWindowLabel": "6:30–9:30 AM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "adventure"
+      ],
+      "adultPrice": 210,
+      "youthPrice": 210,
+      "photo": "d3-balloon.jpg",
+      "photoCredit": "Airman 1st Class Michael Shoemaker · Public domain · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:21st_Annual_White_Sands_Balloon_Invitational_120916-F-YJ486-129.jpg"
+    },
+    {
+      "id": "d3-pinnacle",
+      "day": 3,
+      "order": 11,
+      "timeSlot": "Morning",
+      "durationHours": 2,
+      "name": "Pinnacle Peak Park Hike",
+      "location": "Scottsdale, AZ",
+      "mapsQuery": "Pinnacle Peak Park, 26802 N 102nd Way, Scottsdale, AZ",
+      "category": "free",
+      "pricingType": "free",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "Free",
+      "note": "3.5-mile round trip with ~1,000 ft gain — moderate. Great sunrise hike; bring water. Dogs allowed on leash.",
+      "photoKey": "phoenix",
+      "description": "A granite-topped desert peak in north Scottsdale with a well-maintained trail through saguaros and cholla and wide views over the Valley.",
+      "highlights": [
+        "Free & well-maintained trail",
+        "Saguaro forest",
+        "Valley views from the saddle"
+      ],
+      "bestTime": "Early morning.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "pinnaclepeakpark",
+      "instagramReels": [],
+      "coords": [
+        33.7106,
+        -111.8686
+      ],
+      "openMin": 390,
+      "closeMin": 1050,
+      "bestStart": 420,
+      "bestEnd": 600,
+      "hoursLabel": "Daylight hours",
+      "bestWindowLabel": "7:00–10:00 AM",
+      "closedDates": [],
+      "weatherProfile": "hike",
+      "tags": [
+        "hike",
+        "adventure"
+      ],
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "photo": "d3-pinnacle.jpg",
+      "photoCredit": "Ray Redstone · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Pinnacle_Peak_Hiking_Trail_In_Scottsdale,_AZ.jpg"
+    },
+    {
+      "id": "d4-pinkjeep",
+      "day": 4,
+      "order": 6,
+      "timeSlot": "Afternoon",
+      "durationHours": 2.5,
+      "name": "Pink Jeep Tour: Broken Arrow",
+      "location": "Sedona, AZ",
+      "mapsQuery": "Pink Jeep Tours, 204 N State Route 89A, Sedona, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "$97 adult / $87 child — book online; check child age rules",
+      "note": "Rough, bouncy 4x4 route over red rock slickrock (the Chicken Point stop is a favorite). A gentler 'Red Rock Range' tour is the same price if you want smoother.",
+      "photoKey": "sedona",
+      "description": "The classic Sedona off-road adventure: a 4x4 Jeep climbs red-rock ledges and the famous Submarine Rock, with a guide narrating geology and local legends.",
+      "highlights": [
+        "Off-road red rock 4x4",
+        "Chicken Point overlook",
+        "Narrated by a local guide"
+      ],
+      "bestTime": "Late morning to mid-afternoon.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "pinkjeep",
+      "instagramReels": [],
+      "coords": [
+        34.8697,
+        -111.761
+      ],
+      "openMin": 480,
+      "closeMin": 1020,
+      "bestStart": 600,
+      "bestEnd": 900,
+      "hoursLabel": "Tours depart through the day (book ahead)",
+      "bestWindowLabel": "10:00 AM–3:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "adventure",
+        "kids"
+      ],
+      "adultPrice": 97,
+      "youthPrice": 87,
+      "photo": "d4-pinkjeep.jpg",
+      "photoCredit": "inkknife_2000 · CC BY-SA 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Uptown,_Sedona,_AZ_7-30-13p_(9549214202).jpg"
+    },
+    {
+      "id": "d4-bellrock",
+      "day": 4,
+      "order": 7,
+      "timeSlot": "Morning",
+      "durationHours": 2,
+      "name": "Bell Rock & Cathedral Rock Hikes",
+      "location": "Sedona, AZ",
+      "mapsQuery": "Bell Rock Trailhead, Sedona, AZ",
+      "category": "paid",
+      "pricingType": "per_vehicle",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $5 Red Rock Pass per vehicle per day — confirm",
+      "note": "Bell Rock Pathway is easy and flat; climbing Bell Rock itself is steeper. Cathedral Rock is a short but steep scramble (~1.2 mi round trip). Good shoes help.",
+      "photoKey": "sedona",
+      "description": "The two most photographed formations in Sedona. Walk the flat Bell Rock Pathway with kids, or scramble up Cathedral Rock for panoramic views.",
+      "highlights": [
+        "Easy Bell Rock Pathway",
+        "Cathedral Rock scramble",
+        "Free to hike with Red Rock Pass"
+      ],
+      "bestTime": "Early morning or late afternoon light.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "bellrocksedona",
+      "instagramReels": [],
+      "coords": [
+        34.8111,
+        -111.7667
+      ],
+      "openMin": 420,
+      "closeMin": 1050,
+      "bestStart": 450,
+      "bestEnd": 660,
+      "hoursLabel": "Daylight hours",
+      "bestWindowLabel": "7:30–11:00 AM",
+      "closedDates": [],
+      "weatherProfile": "hike",
+      "tags": [
+        "hike",
+        "adventure",
+        "kids"
+      ],
+      "vehiclePrice": 5,
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "photo": "d4-bellrock.jpg",
+      "photoCredit": "Terrydarc · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Cathedral_Rock_-_Sedona_AZ-1.jpg"
+    },
+    {
+      "id": "d4-walnut",
+      "day": 4,
+      "order": 8,
+      "timeSlot": "Morning",
+      "durationHours": 1.5,
+      "name": "Walnut Canyon National Monument",
+      "location": "Flagstaff, AZ",
+      "mapsQuery": "Walnut Canyon National Monument, Flagstaff, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": true,
+      "active": false,
+      "priceNote": "≈ $8 per person (16+) per an older NPS notice; may be higher now · ATB pass covers it · kids free",
+      "note": "Island Trail: 240 steps down to cliff dwellings. Can be icy in winter — Rim Trail is an easy alternative. Closed Christmas Day only.",
+      "photoKey": "sedona",
+      "description": "Cliff dwellings of the Sinagua people tucked into the walls of a 400-ft-deep canyon. A 1-mile loop takes you right past 25 rooms built into the limestone.",
+      "highlights": [
+        "Ancient cliff dwellings",
+        "1-mile Island Trail loop",
+        "Easier Rim Trail option"
+      ],
+      "bestTime": "Midday when ice has melted.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "walnutcanyonnps",
+      "instagramReels": [],
+      "coords": [
+        35.1672,
+        -111.5103
+      ],
+      "openMin": 540,
+      "closeMin": 1020,
+      "bestStart": 600,
+      "bestEnd": 840,
+      "hoursLabel": "9:00 AM–5:00 PM (Island Trail closes ~4 PM)",
+      "bestWindowLabel": "10:00 AM–2:00 PM",
+      "closedDates": [],
+      "weatherProfile": "hike",
+      "tags": [
+        "kids",
+        "hike",
+        "history"
+      ],
+      "adultPrice": 8,
+      "youthPrice": 0,
+      "photo": "d4-walnut.jpg",
+      "photoCredit": "Daniel Schwen · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Walnut_canyon_cliff_dwellings.jpg"
+    },
+    {
+      "id": "d4-sunsetcrater",
+      "day": 4,
+      "order": 9,
+      "timeSlot": "Afternoon",
+      "durationHours": 3,
+      "name": "Sunset Crater Volcano & Wupatki Loop",
+      "location": "Flagstaff, AZ",
+      "mapsQuery": "Sunset Crater Volcano National Monument, AZ",
+      "category": "paid",
+      "pricingType": "per_vehicle",
+      "extraFee": 0,
+      "coveredByATB": true,
+      "active": false,
+      "priceNote": "≈ $20/vehicle covers Sunset Crater + Wupatki · ATB pass covers it",
+      "note": "A 35-mile scenic loop road: volcanic cinder cone, lava flows, then Wupatki's red-rock pueblos. Snow can close trails — check conditions.",
+      "photoKey": "sedona",
+      "description": "Walk a lava flow beside a 900-year-old cinder cone, then drive on to Wupatki's multi-story pueblo ruins. Together they make an easy half-day for kids who like volcanoes and ruins.",
+      "highlights": [
+        "Lava Flow Trail",
+        "Wupatki pueblo ruins",
+        "Free with ATB pass"
+      ],
+      "bestTime": "Midday for the best light on the ruins.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "sunsetcraternps",
+      "instagramReels": [],
+      "coords": [
+        35.3674,
+        -111.5085
+      ],
+      "openMin": 540,
+      "closeMin": 1020,
+      "bestStart": 600,
+      "bestEnd": 900,
+      "hoursLabel": "≈9:00 AM–5:00 PM (confirm winter hours)",
+      "bestWindowLabel": "10:00 AM–3:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "hike",
+        "history"
+      ],
+      "vehiclePrice": 20,
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "photo": "d4-sunsetcrater.jpg",
+      "photoCredit": "Mikesanchez1109 · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Sunsetcrater13.JPG"
+    },
+    {
+      "id": "d4-snowbowl",
+      "day": 4,
+      "order": 10,
+      "timeSlot": "Afternoon",
+      "durationHours": 3,
+      "name": "Arizona Snowbowl: Scenic Gondola or Skiing",
+      "location": "Flagstaff, AZ",
+      "mapsQuery": "Arizona Snowbowl, 9300 N Snowbowl Rd, Flagstaff, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $19–$69 gondola (demand-priced) · lift tickets $10–$232 — buy early online",
+      "note": "14 miles north of Flagstaff. The gondola rides to 11,500 ft for views toward the Grand Canyon on clear days. Skiing is a full-day commitment.",
+      "photoKey": "sedona",
+      "description": "Arizona's biggest ski area on the San Francisco Peaks. In winter you can ski, snowboard, or just ride the scenic gondola for sweeping views without needing gear.",
+      "highlights": [
+        "Scenic gondola to 11,500 ft",
+        "Skiing & snowboarding",
+        "Grand Canyon views on clear days"
+      ],
+      "bestTime": "Midday when the gondola views are clearest.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "arizonasnowbowl",
+      "instagramReels": [],
+      "coords": [
+        35.3299,
+        -111.712
+      ],
+      "openMin": 540,
+      "closeMin": 960,
+      "bestStart": 600,
+      "bestEnd": 840,
+      "hoursLabel": "≈9:00 AM–4:00 PM (conditions permitting)",
+      "bestWindowLabel": "10:00 AM–2:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "adventure",
+        "snow",
+        "kids"
+      ],
+      "adultPrice": 45,
+      "youthPrice": 30,
+      "photo": "d4-snowbowl.jpg",
+      "photoCredit": "Coconino National Forest · CC0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Arizona_Snowbowl_Grand_Canyon_Express_Ski_Lift_Opening_Celebration_(31458531742).jpg"
+    },
+    {
+      "id": "d5-phxzoo",
+      "day": 5,
+      "order": 4,
+      "timeSlot": "Morning",
+      "durationHours": 3.5,
+      "name": "Phoenix Zoo",
+      "location": "Phoenix, AZ",
+      "mapsQuery": "Phoenix Zoo, 455 N Galvin Pkwy, Phoenix, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $30 adult / $20 child — price not confirmed, check website · ZooLights is a separate evening ticket",
+      "note": "125 acres of walking; kids love the Africa Trail and Arizona Trail. Pair with ZooLights in the evening if you buy separate tickets.",
+      "photoKey": "phoenix",
+      "description": "The largest privately owned non-profit zoo in the US, with 3,000+ animals, a petting area, and the Harmony Farm for toddlers.",
+      "highlights": [
+        "3,000+ animals",
+        "Africa & Arizona trails",
+        "Kids' farm"
+      ],
+      "bestTime": "Morning when animals are active.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "phoenixzoo",
+      "instagramReels": [],
+      "coords": [
+        33.4503,
+        -111.9494
+      ],
+      "openMin": 540,
+      "closeMin": 1020,
+      "bestStart": 540,
+      "bestEnd": 780,
+      "hoursLabel": "≈9:00 AM–5:00 PM (confirm)",
+      "bestWindowLabel": "9:00 AM–1:00 PM",
+      "closedDates": [],
+      "weatherProfile": "indoor_outdoor",
+      "tags": [
+        "kids",
+        "animals"
+      ],
+      "adultPrice": 30,
+      "youthPrice": 20,
+      "photo": "d5-phxzoo.jpg",
+      "photoCredit": "Iflysouthwest · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Phoenix_Zoo_Giraffe.jpg"
+    },
+    {
+      "id": "d5-zoolights",
+      "day": 5,
+      "order": 5,
+      "timeSlot": "Evening",
+      "durationHours": 2,
+      "name": "ZooLights at the Phoenix Zoo",
+      "location": "Phoenix, AZ",
+      "mapsQuery": "Phoenix Zoo, 455 N Galvin Pkwy, Phoenix, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "$35 general admission · kids 2 and under free",
+      "note": "Nov 25, 2026 – Jan 15, 2027, nightly 5:30–10:30 PM. New in 2026: an expanded Lake Lights show. Tickets are non-refundable and valid for one night.",
+      "photoKey": "phoenix",
+      "description": "Millions of LED lights, glowing animal sculptures, and the Lake Lights show lighting up the zoo after dark — one of the Valley's best holiday traditions.",
+      "highlights": [
+        "Millions of lights",
+        "Lake Lights show",
+        "Open nightly through Jan 15"
+      ],
+      "bestTime": "Right after opening, before the crowds.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "phoenixzoo",
+      "instagramReels": [],
+      "coords": [
+        33.4503,
+        -111.9494
+      ],
+      "openMin": 1050,
+      "closeMin": 1350,
+      "bestStart": 1050,
+      "bestEnd": 1230,
+      "hoursLabel": "5:30–10:30 PM nightly",
+      "bestWindowLabel": "5:30–8:30 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "lights"
+      ],
+      "adultPrice": 35,
+      "youthPrice": 35,
+      "photo": "d5-zoolights.jpg",
+      "photoCredit": "Dave Pape · Public domain · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Savanna_-_Phoenix_Zoo.jpg"
+    },
+    {
+      "id": "d5-childrens",
+      "day": 5,
+      "order": 6,
+      "timeSlot": "Morning",
+      "durationHours": 2.5,
+      "name": "Children's Museum of Phoenix",
+      "location": "Phoenix, AZ",
+      "mapsQuery": "Children's Museum of Phoenix, 215 N 7th St, Phoenix, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $17 per person (adults pay the same) — buy at the door · under 1 free",
+      "note": "Hours 9 AM–4 PM daily through Jan 10. Best for ages 1–10. Dec 31 needs a special ticket.",
+      "photoKey": "phoenix",
+      "description": "Three floors of hands-on play in a 1920s schoolhouse: climbing structures, art studios, a giant pretend city, and a rooftop play area.",
+      "highlights": [
+        "Three floors of hands-on play",
+        "Great for under-10s",
+        "Open daily over winter break"
+      ],
+      "bestTime": "Morning, less crowded.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "childrensmuseumofphoenix",
+      "instagramReels": [],
+      "coords": [
+        33.4505,
+        -112.0627
+      ],
+      "openMin": 540,
+      "closeMin": 960,
+      "bestStart": 540,
+      "bestEnd": 720,
+      "hoursLabel": "9:00 AM–4:00 PM daily (through Jan 10)",
+      "bestWindowLabel": "9:00 AM–12:00 PM",
+      "closedDates": [],
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "museum"
+      ],
+      "adultPrice": 17,
+      "youthPrice": 17,
+      "photo": "d5-childrens.jpg",
+      "photoCredit": "Beyond My Ken · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:2021_Former_Monroe_School,_Children%27s_Museum_of_Phoenix,_entrance.jpg"
+    },
+    {
+      "id": "d5-wildlifeworld",
+      "day": 5,
+      "order": 7,
+      "timeSlot": "Afternoon",
+      "durationHours": 4,
+      "name": "Wildlife World Zoo, Aquarium & Safari Park",
+      "location": "Litchfield Park, AZ",
+      "mapsQuery": "Wildlife World Zoo, 16501 W Northern Ave, Litchfield Park, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $49 adult / $27 child (3–12) — price not confirmed · includes zoo, aquarium & safari park",
+      "note": "Zoo closes 6 PM (last entry ~5), aquarium 7 PM. Open every day including holidays per local reports. About a 35-min drive west of Phoenix.",
+      "photoKey": "phoenix",
+      "description": "Over 3,000 animals including giraffes you can feed, an aquarium, safari park train, and Flume ride. Kids can get close to a wider variety of animals than at most zoos.",
+      "highlights": [
+        "Feed giraffes & lorikeets",
+        "Zoo + aquarium + safari park",
+        "Open holidays"
+      ],
+      "bestTime": "Start after lunch and stay for the aquarium at the end.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "wildlifeworldzoo",
+      "instagramReels": [],
+      "coords": [
+        33.5527,
+        -112.414
+      ],
+      "openMin": 540,
+      "closeMin": 1080,
+      "bestStart": 600,
+      "bestEnd": 900,
+      "hoursLabel": "9:00 AM–6:00 PM (aquarium to 7 PM)",
+      "bestWindowLabel": "10:00 AM–3:00 PM",
+      "closedDates": [],
+      "weatherProfile": "indoor_outdoor",
+      "tags": [
+        "kids",
+        "animals"
+      ],
+      "adultPrice": 49,
+      "youthPrice": 27,
+      "photo": "d5-wildlifeworld.jpg",
+      "photoCredit": "Bernard Spragg. NZ from Christchurch, New Zealand · CC0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Giraffe_portrait._(10622766983).jpg"
+    },
+    {
+      "id": "d5-glendale",
+      "day": 5,
+      "order": 8,
+      "timeSlot": "Evening",
+      "durationHours": 1.5,
+      "name": "Glendale Glitters (Free Light Show)",
+      "location": "Glendale, AZ",
+      "mapsQuery": "Glendale Glitters, Murphy Park, Glendale, AZ",
+      "category": "free",
+      "pricingType": "free",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "Free",
+      "note": "About 16 blocks of free lights and a nightly holiday atmosphere in downtown Glendale. Runs through Jan 1; dates are from the usual schedule, so confirm. Parking can be tight on weekends.",
+      "photoKey": "phoenix",
+      "description": "Arizona's largest free holiday light show: millions of lights across downtown Glendale, plus food vendors, shops, and a Christmas carousel and train in the park.",
+      "highlights": [
+        "Free admission",
+        "Millions of lights",
+        "Food, carousel & train"
+      ],
+      "bestTime": "After dark, around 6–8 PM.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "glendaleglitters",
+      "instagramReels": [],
+      "coords": [
+        33.5387,
+        -112.1859
+      ],
+      "openMin": 1020,
+      "closeMin": 1320,
+      "bestStart": 1080,
+      "bestEnd": 1230,
+      "hoursLabel": "≈5:00–10:00 PM nightly through Jan 1",
+      "bestWindowLabel": "6:00–8:30 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "lights"
+      ],
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "photo": "d5-glendale.jpg",
+      "photoCredit": "Gage Skidmore · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Glendale_Glitters_by_Gage_Skidmore.jpg"
+    },
+    {
+      "id": "d6-science",
+      "day": 6,
+      "order": 3,
+      "timeSlot": "Morning",
+      "durationHours": 3,
+      "name": "Arizona Science Center",
+      "location": "Phoenix, AZ",
+      "mapsQuery": "Arizona Science Center, 600 E Washington St, Phoenix, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $29.95 adult / $19.95 youth (3–17) — from an undated source, confirm",
+      "note": "Open Tue–Sun 10:30 AM–4 PM; closed Mondays except select winter-break days. Buy tickets online to skip the line.",
+      "photoKey": "phoenix",
+      "description": "Hundreds of interactive exhibits, a giant-screen theater, a planetarium, and a kids' area. A reliable indoor choice for any weather.",
+      "highlights": [
+        "Interactive science exhibits",
+        "Giant-screen theater",
+        "Planetarium"
+      ],
+      "bestTime": "Right at opening.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "azsciencecenter",
+      "instagramReels": [],
+      "coords": [
+        33.4485,
+        -112.0678
+      ],
+      "openMin": 630,
+      "closeMin": 960,
+      "bestStart": 630,
+      "bestEnd": 840,
+      "hoursLabel": "Tue–Sun 10:30 AM–4:00 PM",
+      "bestWindowLabel": "10:30 AM–2:00 PM",
+      "closedDates": [],
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "museum"
+      ],
+      "adultPrice": 29.95,
+      "youthPrice": 19.95,
+      "photo": "d6-science.jpg",
+      "photoCredit": "Visitor7 · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Arizona_Science_Center-5.jpg"
+    },
+    {
+      "id": "d6-lostdutchman",
+      "day": 6,
+      "order": 4,
+      "timeSlot": "Morning",
+      "durationHours": 3,
+      "name": "Lost Dutchman State Park: Superstition Mountains",
+      "location": "Apache Junction, AZ",
+      "mapsQuery": "Lost Dutchman State Park, 6109 N Apache Trail, Apache Junction, AZ",
+      "category": "paid",
+      "pricingType": "per_vehicle",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "$10 per vehicle (1–4 adults)",
+      "note": "Easy Discovery Trail and Treasure Loop work for kids; Siphon Draw is 4 mi round trip and has been closed/detoured at times — check with the park. Bring a gallon of water per person.",
+      "photoKey": "phoenix",
+      "description": "Hike beneath the cliffs of the Superstition Mountains, legendary home of the Lost Dutchman's gold mine, with saguaro forest and views of Weaver's Needle.",
+      "highlights": [
+        "Superstition Mountain views",
+        "Kid-friendly Discovery Trail",
+        "Siphon Draw & Flatiron for experts"
+      ],
+      "bestTime": "Morning, cool and clear.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "lostdutchmanstatepark",
+      "instagramReels": [],
+      "coords": [
+        33.4627,
+        -111.4822
+      ],
+      "openMin": 360,
+      "closeMin": 1050,
+      "bestStart": 480,
+      "bestEnd": 720,
+      "hoursLabel": "Daylight hours",
+      "bestWindowLabel": "8:00 AM–12:00 PM",
+      "closedDates": [],
+      "weatherProfile": "hike",
+      "tags": [
+        "hike",
+        "adventure",
+        "kids"
+      ],
+      "vehiclePrice": 10,
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "photo": "d6-lostdutchman.jpg",
+      "photoCredit": "Beyond My Ken · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:2021_Superstition_Mountains_from_Lost_Dutchman_State_Park_1.jpg"
+    },
+    {
+      "id": "d6-goldfield",
+      "day": 6,
+      "order": 5,
+      "timeSlot": "Afternoon",
+      "durationHours": 2.5,
+      "name": "Goldfield Ghost Town & Mine Tour",
+      "location": "Apache Junction, AZ",
+      "mapsQuery": "Goldfield Ghost Town, 4650 N Mammoth Mine Rd, Apache Junction, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "Town entry free · ≈ $12 adult / $8 child mine tour (older price) · zipline & train extra",
+      "note": "Old West town with a mine tour, a narrow-gauge train, and the Superstition Zipline. Individual shops set their own hours; the town typically closes on Christmas Day.",
+      "photoKey": "phoenix",
+      "description": "A restored 1890s gold-mining town at the foot of the Superstition Mountains with a real underground mine tour, shops, a train ride, and a zipline.",
+      "highlights": [
+        "Underground mine tour",
+        "Narrow-gauge train",
+        "Superstition Zipline"
+      ],
+      "bestTime": "Late morning to afternoon.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "goldfieldghosttown",
+      "instagramReels": [],
+      "coords": [
+        33.4716,
+        -111.4825
+      ],
+      "openMin": 600,
+      "closeMin": 1020,
+      "bestStart": 660,
+      "bestEnd": 900,
+      "hoursLabel": "≈10:00 AM–5:00 PM (shops vary)",
+      "bestWindowLabel": "11:00 AM–3:00 PM",
+      "closedDates": [],
+      "weatherProfile": "indoor_outdoor",
+      "tags": [
+        "kids",
+        "adventure",
+        "history"
+      ],
+      "adultPrice": 12,
+      "youthPrice": 8,
+      "photo": "d6-goldfield.jpg",
+      "photoCredit": "Cindy Devin · CC BY 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Goldfield_Ghost_Town_(14540063576).jpg"
+    },
+    {
+      "id": "d6-saguarolake",
+      "day": 6,
+      "order": 6,
+      "timeSlot": "Morning",
+      "durationHours": 3.5,
+      "name": "Saguaro Lake Guided Kayak Tour",
+      "location": "Tonto National Forest, AZ",
+      "mapsQuery": "Butcher Jones Beach, Saguaro Lake, Mesa, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $120–$128 per person for a 3-hr guided tour · Tonto Pass parking ≈ $8/day",
+      "note": "Paddle cliff-lined coves with a guide; bald eagles and wild burros are possible sightings. Check minimum age with the outfitter. Wear layers — the lake is cold.",
+      "photoKey": "phoenix",
+      "description": "A guided paddle across a blue desert lake beneath the Goldfield Mountains, with stops at quiet coves and wildlife spotting.",
+      "highlights": [
+        "Guided desert-lake paddle",
+        "Wildlife spotting",
+        "Scenic cliff coves"
+      ],
+      "bestTime": "Morning, when it's calmest.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "saguarolake",
+      "instagramReels": [],
+      "coords": [
+        33.56,
+        -111.505
+      ],
+      "openMin": 480,
+      "closeMin": 1020,
+      "bestStart": 540,
+      "bestEnd": 750,
+      "hoursLabel": "Morning & afternoon departures",
+      "bestWindowLabel": "9:00 AM–12:30 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "adventure",
+        "water"
+      ],
+      "adultPrice": 125,
+      "youthPrice": 125,
+      "photo": "d6-saguarolake.jpg",
+      "photoCredit": "Sean Foster · CC BY 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Saquaro_Lake_-_panoramio.jpg"
+    },
+    {
+      "id": "d6-ifly",
+      "day": 6,
+      "order": 7,
+      "timeSlot": "Afternoon",
+      "durationHours": 2,
+      "name": "iFLY Indoor Skydiving",
+      "location": "Scottsdale, AZ",
+      "mapsQuery": "iFLY Indoor Skydiving Phoenix, Scottsdale, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $103–$123 for a two-flight package (reseller prices) · ages 3+",
+      "note": "Kids as young as 3 can fly (parent consent for under 18). Briefing and gear included; flights are about 1 minute each but feel longer.",
+      "photoKey": "phoenix",
+      "description": "Float on a column of air in a vertical wind tunnel with an instructor right beside you. Safe, fast, and wildly fun for all ages 3 and up.",
+      "highlights": [
+        "No experience needed",
+        "Ages 3+ can fly",
+        "Gear and coach included"
+      ],
+      "bestTime": "Book a time slot online.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "iflyindoorskydiving",
+      "instagramReels": [],
+      "coords": [
+        33.627,
+        -111.91
+      ],
+      "openMin": 600,
+      "closeMin": 1200,
+      "bestStart": 660,
+      "bestEnd": 1020,
+      "hoursLabel": "≈10:00 AM–8:00 PM (book a slot)",
+      "bestWindowLabel": "11:00 AM–5:00 PM",
+      "closedDates": [],
+      "weatherProfile": "indoor",
+      "tags": [
+        "adventure",
+        "kids"
+      ],
+      "adultPrice": 110,
+      "youthPrice": 110,
+      "photo": "d6-ifly.jpg",
+      "photoCredit": "LiseHdezG · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Indoor_Skydiving_Freestyle.jpg"
+    },
+    {
+      "id": "d6-urbanair",
+      "day": 6,
+      "order": 8,
+      "timeSlot": "Afternoon",
+      "durationHours": 2.5,
+      "name": "Urban Air Adventure Park (Ropes, Zipline, Trampolines)",
+      "location": "Phoenix / Ahwatukee, AZ",
+      "mapsQuery": "Urban Air Adventure Park, Ahwatukee, Phoenix, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $30–$40 per person for an all-attractions pass — confirm",
+      "note": "Indoor zipline, ropes course, trampolines, ninja course, and a toddler zone for kids 7 and under. Ropes/zipline need 48 inches minimum height.",
+      "photoKey": "phoenix",
+      "description": "An indoor adventure park that's built for energy burning — zipline, ropes course, trampolines, climbing walls and an obstacle course, all weather-proof.",
+      "highlights": [
+        "Indoor zipline & ropes",
+        "Trampoline courts",
+        "Toddler zone"
+      ],
+      "bestTime": "Afternoon, any weather.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "urbanair",
+      "instagramReels": [],
+      "coords": [
+        33.32,
+        -112.008
+      ],
+      "openMin": 600,
+      "closeMin": 1260,
+      "bestStart": 720,
+      "bestEnd": 1020,
+      "hoursLabel": "≈10:00 AM–9:00 PM (confirm)",
+      "bestWindowLabel": "12:00–5:00 PM",
+      "closedDates": [],
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "adventure"
+      ],
+      "adultPrice": 35,
+      "youthPrice": 35,
+      "photo": "d6-urbanair.jpg",
+      "photoCredit": "HouseofAir · CC BY-SA 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:House_of_Air_The_Matrix.jpg"
+    },
+    {
+      "id": "d6-mesalights",
+      "day": 6,
+      "order": 9,
+      "timeSlot": "Evening",
+      "durationHours": 1,
+      "name": "Mesa Temple Lights (Free)",
+      "location": "Mesa, AZ",
+      "mapsQuery": "Mesa Arizona Temple, 101 S LeSueur, Mesa, AZ",
+      "category": "free",
+      "pricingType": "free",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "Free",
+      "note": "Free holiday lights display on the temple grounds nightly 5–10 PM through Dec 30 (based on the usual schedule — confirm). Crowded on weekends.",
+      "photoKey": "phoenix",
+      "description": "A glittering display of lights and nativity scenes on the grounds of the Mesa Arizona Temple. Free, easy, and a good evening stroll with kids.",
+      "highlights": [
+        "Free admission",
+        "Nightly through Dec 30",
+        "Easy stroll for all ages"
+      ],
+      "bestTime": "Right after sunset.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "mesatemplelights",
+      "instagramReels": [],
+      "coords": [
+        33.413,
+        -111.8324
+      ],
+      "openMin": 1020,
+      "closeMin": 1320,
+      "bestStart": 1050,
+      "bestEnd": 1200,
+      "hoursLabel": "≈5:00–10:00 PM nightly",
+      "bestWindowLabel": "5:30–8:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "lights"
+      ],
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "photo": "d6-mesalights.jpg",
+      "photoCredit": "Tony the Marine (talk) · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Mesa-Mesa_Arizona_Temple-1919.jpg"
+    },
+    {
+      "id": "d7-sabino",
+      "day": 7,
+      "order": 8,
+      "timeSlot": "Morning",
+      "durationHours": 2,
+      "name": "Sabino Canyon Tram & Trails",
+      "location": "Tucson, AZ",
+      "mapsQuery": "Sabino Canyon Recreation Area, 5900 N Sabino Canyon Rd, Tucson, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "$15 adult / $8 child (under 12) Sabino tram · parking ≈ $5",
+      "note": "Narrated 45-min tram up the canyon with stops for hiking; trams leave every 30 minutes. Visitor center closes on Christmas and other federal holidays.",
+      "photoKey": "phoenix",
+      "description": "A lush Sonoran Desert canyon in the Santa Catalina foothills. Ride the tram to the top, then walk back down along the creek and giant saguaros.",
+      "highlights": [
+        "Narrated tram ride",
+        "Creekside walking",
+        "Saguaros & wildlife"
+      ],
+      "bestTime": "Morning.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "sabinocanyon",
+      "instagramReels": [],
+      "coords": [
+        32.3158,
+        -110.8155
+      ],
+      "openMin": 480,
+      "closeMin": 990,
+      "bestStart": 540,
+      "bestEnd": 720,
+      "hoursLabel": "8:00 AM–4:30 PM (visitor center)",
+      "bestWindowLabel": "9:00 AM–12:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "hike"
+      ],
+      "adultPrice": 15,
+      "youthPrice": 8,
+      "photo": "d7-sabino.jpg",
+      "photoCredit": "Jon Abbott · CC BY 2.5 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Bear_Canyon_Trail_at_Sabino_Canyon.jpg"
+    },
+    {
+      "id": "d7-sanxavier",
+      "day": 7,
+      "order": 9,
+      "timeSlot": "Morning",
+      "durationHours": 1,
+      "name": "Mission San Xavier del Bac",
+      "location": "Tucson, AZ",
+      "mapsQuery": "Mission San Xavier del Bac, 1950 W San Xavier Rd, Tucson, AZ",
+      "category": "free",
+      "pricingType": "free",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "Free (donations appreciated)",
+      "note": "A working church — dress modestly and be quiet during services. Often called the 'White Dove of the Desert'; check for a Mass schedule before you go.",
+      "photoKey": "phoenix",
+      "description": "A stunning 18th-century Spanish mission church of white stucco, domes, and elaborate interior frescoes. One of the most beautiful historic buildings in the Southwest.",
+      "highlights": [
+        "'White Dove of the Desert'",
+        "Ornate interior frescoes",
+        "Free to visit"
+      ],
+      "bestTime": "Morning for light on the facade.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "sanxavierdelbac",
+      "instagramReels": [],
+      "coords": [
+        32.1073,
+        -111.0003
+      ],
+      "openMin": 420,
+      "closeMin": 1020,
+      "bestStart": 540,
+      "bestEnd": 660,
+      "hoursLabel": "≈7:00 AM–5:00 PM (confirm)",
+      "bestWindowLabel": "9:00–11:00 AM",
+      "closedDates": [],
+      "weatherProfile": "indoor_outdoor",
+      "tags": [
+        "history"
+      ],
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "photo": "d7-sanxavier.jpg",
+      "photoCredit": "dconvertini · CC BY-SA 2.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:San_Xavier_del_Bac_Mission,_Tucson,_Arizona,_USA_5-2024_2.jpg"
+    },
+    {
+      "id": "d7-lcmuseum",
+      "day": 7,
+      "order": 10,
+      "timeSlot": "Afternoon",
+      "durationHours": 1.25,
+      "name": "Las Cruces Museum of Nature & Science",
+      "location": "Las Cruces, NM",
+      "mapsQuery": "Las Cruces Museum of Nature & Science, 411 N Main St, Las Cruces, NM",
+      "category": "free",
+      "pricingType": "free",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ Free — confirm (city museum)",
+      "note": "Hands-on exhibits for kids, Chihuahuan Desert animals, fossil trackways, and space-themed interactives. Hours and any holiday closures not confirmed.",
+      "photoKey": "phoenix",
+      "description": "A small, free city museum in downtown Las Cruces, with a living collection of Chihuahuan Desert animals and a Dinosaur Trackways exhibit.",
+      "highlights": [
+        "Live desert animals",
+        "Fossil trackways",
+        "Free & kid-friendly"
+      ],
+      "bestTime": "Afternoon, after Mesilla.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "lascrucesmuseums",
+      "instagramReels": [],
+      "coords": [
+        32.3166,
+        -106.7787
+      ],
+      "openMin": 540,
+      "closeMin": 1020,
+      "bestStart": 780,
+      "bestEnd": 960,
+      "hoursLabel": "≈9:00 AM–5:00 PM (confirm)",
+      "bestWindowLabel": "1:00–4:00 PM",
+      "closedDates": [],
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "museum"
+      ],
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "photo": "d7-lcmuseum.jpg",
+      "photoCredit": "AllenS · Public domain · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Las_Cruces_New_Mexico_Museum_of_Natural_History.jpg"
+    },
+    {
+      "id": "d8-oliverlee",
+      "day": 8,
+      "order": 4,
+      "timeSlot": "Morning",
+      "durationHours": 1.5,
+      "name": "Oliver Lee Memorial State Park",
+      "location": "Alamogordo, NM",
+      "mapsQuery": "Oliver Lee Memorial State Park, 409 Dog Canyon Rd, Alamogordo, NM",
+      "category": "paid",
+      "pricingType": "per_vehicle",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $5 per vehicle — confirm",
+      "note": "A short, easy nature trail by the visitor center plus a ranch house tour on select days. A green oasis at the edge of the Tularosa Basin.",
+      "photoKey": "carlsbad",
+      "description": "A canyon oasis where the Sacramento Mountains drop into the desert, with a spring-fed creek, a historic ranch, and easy hiking.",
+      "highlights": [
+        "Easy nature trail",
+        "Historic ranch house",
+        "Quiet and uncrowded"
+      ],
+      "bestTime": "Morning.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "oliverleestatepark",
+      "instagramReels": [],
+      "coords": [
+        32.7466,
+        -105.9189
+      ],
+      "openMin": 480,
+      "closeMin": 1020,
+      "bestStart": 510,
+      "bestEnd": 660,
+      "hoursLabel": "Daylight hours",
+      "bestWindowLabel": "8:30–11:00 AM",
+      "closedDates": [],
+      "weatherProfile": "hike",
+      "tags": [
+        "hike",
+        "kids"
+      ],
+      "vehiclePrice": 5,
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "photo": "d8-oliverlee.jpg",
+      "photoCredit": "MRobison · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:OLIVER_LEE_DOG_CANYON_RANCH_HOUSE.jpg"
+    },
+    {
+      "id": "d8-toytrain",
+      "day": 8,
+      "order": 5,
+      "timeSlot": "Morning",
+      "durationHours": 1,
+      "name": "Toy Train Depot & Mini-Train Ride",
+      "location": "Alamogordo, NM",
+      "mapsQuery": "Toy Train Depot, 1991 N White Sands Blvd, Alamogordo, NM",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $8 museum + ride combo (older price) — confirm",
+      "note": "Hours are limited and not confirmed for Dec 31; check ahead. A narrow-gauge mini-train circles Alameda Park.",
+      "photoKey": "carlsbad",
+      "description": "A restored 1898 depot full of toy trains and railroad memorabilia, with a miniature train ride through Alameda Park.",
+      "highlights": [
+        "Toy trains & memorabilia",
+        "Mini-train park ride",
+        "Small & quick"
+      ],
+      "bestTime": "Mid-morning.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "toytraindepot",
+      "instagramReels": [],
+      "coords": [
+        32.8982,
+        -105.9593
+      ],
+      "openMin": 600,
+      "closeMin": 960,
+      "bestStart": 600,
+      "bestEnd": 720,
+      "hoursLabel": "≈10:00 AM–4:00 PM (confirm)",
+      "bestWindowLabel": "10:00 AM–12:00 PM",
+      "closedDates": [],
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids"
+      ],
+      "adultPrice": 8,
+      "youthPrice": 8,
+      "photo": "d8-toytrain.jpg",
+      "photoCredit": "AllenS · Public domain · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Alamogordo_Toy_Train_Depot_museum_building.jpg"
+    },
+    {
+      "id": "d8-livingdesert",
+      "day": 8,
+      "order": 6,
+      "timeSlot": "Afternoon",
+      "durationHours": 2,
+      "name": "Living Desert Zoo & Gardens State Park",
+      "location": "Carlsbad, NM",
+      "mapsQuery": "Living Desert Zoo and Gardens State Park, 1504 Miehls Dr N, Carlsbad, NM",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $5 adult / $3 youth — confirm",
+      "note": "Native Chihuahuan Desert animals including Mexican wolves and black bears, plus a cactus garden. Mostly outdoor; dress warm. Hours not confirmed for Dec 31.",
+      "photoKey": "carlsbad",
+      "description": "A state park zoo and garden showcasing Chihuahuan Desert wildlife and plants on a 1.3-mile loop with views over Carlsbad.",
+      "highlights": [
+        "Native desert wildlife",
+        "Cactus gardens",
+        "Short, easy loop"
+      ],
+      "bestTime": "Afternoon sun.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "livingdesertnm",
+      "instagramReels": [],
+      "coords": [
+        32.44,
+        -104.25
+      ],
+      "openMin": 480,
+      "closeMin": 1020,
+      "bestStart": 780,
+      "bestEnd": 960,
+      "hoursLabel": "≈8:00 AM–5:00 PM (confirm)",
+      "bestWindowLabel": "1:00–4:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "animals"
+      ],
+      "adultPrice": 5,
+      "youthPrice": 3,
+      "photo": "d8-livingdesert.jpg",
+      "photoCredit": "J Dykstra · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Living_desert_zoo_2.jpg"
+    },
+    {
+      "id": "d8-pecos",
+      "day": 8,
+      "order": 7,
+      "timeSlot": "Evening",
+      "durationHours": 1.5,
+      "name": "Christmas on the Pecos Boat Ride",
+      "location": "Carlsbad, NM",
+      "mapsQuery": "Pecos River Village, 711 Muscatel Ave, Carlsbad, NM",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $20 per person — not confirmed; boats sell out, book early",
+      "note": "A ~45-minute boat ride past lit homes and docks along the Pecos River, usually leaving at 6 PM. The 2026 season end date isn't confirmed (some sources say Dec 30, others Dec 31) — verify before counting on New Year's Eve.",
+      "photoKey": "carlsbad",
+      "description": "A New Mexico holiday tradition: glide down the Pecos in a covered boat as homes and yards along the riverbank glow with lights and displays.",
+      "highlights": [
+        "Holiday lights from the water",
+        "Family tradition",
+        "New Year's Eve option"
+      ],
+      "bestTime": "Evening.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "christmasonthepecos",
+      "instagramReels": [],
+      "coords": [
+        32.429,
+        -104.231
+      ],
+      "openMin": 1080,
+      "closeMin": 1260,
+      "bestStart": 1080,
+      "bestEnd": 1200,
+      "hoursLabel": "≈6:00 PM departures (confirm 2026 schedule)",
+      "bestWindowLabel": "6:00–8:00 PM",
+      "closedDates": [
+        "2026-12-25"
+      ],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "lights",
+        "water"
+      ],
+      "adultPrice": 20,
+      "youthPrice": 20
+    },
+    {
+      "id": "d9-odessameteor",
+      "day": 9,
+      "order": 2,
+      "timeSlot": "Afternoon",
+      "durationHours": 0.75,
+      "name": "Odessa Meteor Crater",
+      "location": "Odessa, TX",
+      "mapsQuery": "Odessa Meteor Crater, 3000 Meteor Crater Rd, Odessa, TX",
+      "category": "free",
+      "pricingType": "free",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "Free (donations welcome)",
+      "note": "A short walking trail into a 550-ft-wide impact crater, about 10 miles west of Odessa. The small museum is open Tue–Sat 10–5, so it may be closed on New Year's Day; the crater trail is outdoors.",
+      "photoKey": "westtexas",
+      "description": "The second-largest meteorite crater in the US, formed about 63,000 years ago. A short trail loops through the crater floor.",
+      "highlights": [
+        "Free & quick",
+        "Walk into an impact crater",
+        "Right off the highway"
+      ],
+      "bestTime": "Midday.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "odessameteorcrater",
+      "instagramReels": [],
+      "coords": [
+        31.7567,
+        -102.5398
+      ],
+      "openMin": 600,
+      "closeMin": 1020,
+      "bestStart": 660,
+      "bestEnd": 900,
+      "hoursLabel": "Museum Tue–Sat 10 AM–5 PM · crater trail daylight",
+      "bestWindowLabel": "11:00 AM–3:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids"
+      ],
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "photo": "d9-odessameteor.jpg",
+      "photoCredit": "Fredlyfish4 · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Odessa_Meteor_Crater_2.JPG"
+    },
+    {
+      "id": "d9-petroleum",
+      "day": 9,
+      "order": 3,
+      "timeSlot": "Afternoon",
+      "durationHours": 1.5,
+      "name": "Permian Basin Petroleum Museum",
+      "location": "Midland, TX",
+      "mapsQuery": "Petroleum Museum, 1500 W I-20, Midland, TX",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "$12 adult / $8 youth (12–17) · 5 & under free",
+      "note": "Mon–Sat 10–5, Sun 2–5. Likely closed on New Year's Day — confirm before planning a stop. Sits right on I-20.",
+      "photoKey": "westtexas",
+      "description": "A giant museum of oil-patch history with the world's largest collection of antique oil rigs, a walk-through oil-boom town, and a kids' exploration area.",
+      "highlights": [
+        "World's largest antique oil-rig collection",
+        "Walk-through boom town",
+        "Right on I-20"
+      ],
+      "bestTime": "Early afternoon.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "petroleummuseum",
+      "instagramReels": [],
+      "coords": [
+        31.9978,
+        -102.1195
+      ],
+      "openMin": 600,
+      "closeMin": 1020,
+      "bestStart": 660,
+      "bestEnd": 900,
+      "hoursLabel": "Mon–Sat 10 AM–5 PM, Sun 2–5 PM",
+      "bestWindowLabel": "11:00 AM–3:00 PM",
+      "closedDates": [
+        "2027-01-01"
+      ],
+      "weatherProfile": "indoor",
+      "tags": [
+        "kids",
+        "museum"
+      ],
+      "adultPrice": 12,
+      "youthPrice": 8,
+      "photo": "d9-petroleum.jpg",
+      "photoCredit": "Texas State Archives from Austin, Texas, USA · No restrictions · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:1991077_106_018ac_(18304965569).jpg"
+    },
+    {
+      "id": "d9-bigspring",
+      "day": 9,
+      "order": 4,
+      "timeSlot": "Afternoon",
+      "durationHours": 1,
+      "name": "Big Spring State Park: Scenic Mountain Overlook",
+      "location": "Big Spring, TX",
+      "mapsQuery": "Big Spring State Park, 1 Scenic Dr, Big Spring, TX",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $5 per adult · kids 12 and under free — confirm",
+      "note": "A short drive up Scenic Mountain for panoramic plains views, with prairie dogs and an easy nature trail. A good leg-stretch an hour or so east of Midland.",
+      "photoKey": "westtexas",
+      "description": "A small state park on Scenic Mountain with a short scenic drive, prairie dog town, and sweeping views across the West Texas plains.",
+      "highlights": [
+        "Scenic Mountain overlook",
+        "Prairie dog town",
+        "Easy leg-stretch"
+      ],
+      "bestTime": "Afternoon.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "bigspringstatepark",
+      "instagramReels": [],
+      "coords": [
+        32.234,
+        -101.496
+      ],
+      "openMin": 480,
+      "closeMin": 1320,
+      "bestStart": 780,
+      "bestEnd": 1020,
+      "hoursLabel": "Daily (gate 8 AM–10 PM)",
+      "bestWindowLabel": "1:00–5:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids",
+        "hike"
+      ],
+      "adultPrice": 5,
+      "youthPrice": 0,
+      "photo": "d9-bigspring.jpg",
+      "photoCredit": "Leaflet · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Big_Spring_State_Park_Scarp_2009.jpg"
     }
   ],
   "scenicDrives": [
@@ -2199,6 +4334,398 @@
       "photo": "sc8-elcapitan.jpg",
       "photoCredit": "Leaflet · CC BY-SA 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Guadalupe_Mtns_El_Capitan_2006.JPG"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-farolito",
+      "region": "nm",
+      "days": [
+        1
+      ],
+      "name": "Canyon Road Farolito Walk",
+      "city": "Santa Fe, NM",
+      "kind": "culture",
+      "when": "Thu Dec 24 · from sundown (~5 PM)",
+      "cost": "Free",
+      "status": "tradition",
+      "desc": "Santa Fe's signature Christmas Eve: thousands of candle-lit paper lanterns line Canyon Road and the Plaza, with carolers, bonfires and hot cider. The walk is described as circling the Plaza and ending with carols at the Plaza Bandstand and refreshments under the Palace of the Governors portal. Streets near Canyon Road close to cars and parking is hard — park downtown and walk. A near-full moon is expected around Dec 24 (approx.).",
+      "url": "https://santafe.com/santa-fe-farolito-walk-on-canyon-road/",
+      "urlLabel": "SantaFe.com guide"
+    },
+    {
+      "id": "ev-midnightmass",
+      "region": "nm",
+      "days": [
+        1
+      ],
+      "name": "Christmas Eve Midnight Mass",
+      "city": "Santa Fe, NM",
+      "kind": "culture",
+      "when": "Thu Dec 24 · late evening",
+      "cost": "Free",
+      "status": "verify",
+      "desc": "Candlelit Mass with choir and Spanish-language traditions at the Cathedral Basilica of St. Francis of Assisi, a few blocks from the Plaza. Service times for 2026 not confirmed; arrive early, it fills up. Respectful dress; it is a worship service.",
+      "url": "https://www.santafe.org/blog/post/december-events/",
+      "urlLabel": "Santa Fe tourism"
+    },
+    {
+      "id": "ev-plazalights",
+      "region": "nm",
+      "days": [
+        1,
+        2
+      ],
+      "name": "Santa Fe Plaza Holiday Lights",
+      "city": "Santa Fe, NM",
+      "kind": "lights",
+      "when": "Plaza lit Nov 27 · nightly through the holidays",
+      "cost": "Free",
+      "status": "confirmed",
+      "desc": "The Plaza and surrounding portals are already lit (lighting ceremony was Nov 27). A free evening stroll on Dec 24 and a quiet pre-drive walk on Christmas morning.",
+      "url": "https://www.abqjournal.com/news/santa-fe-plaza-lighting-celebration/3170711",
+      "urlLabel": "ABQ Journal"
+    },
+    {
+      "id": "ev-pueblos-sf",
+      "region": "nm",
+      "days": [
+        1,
+        2
+      ],
+      "name": "Pueblo Christmas Eve & Christmas Day Dances",
+      "city": "Pueblos near Santa Fe, NM",
+      "kind": "culture",
+      "when": "Dec 24 evening Mass + bonfires · Dec 25 dances",
+      "cost": "Free (donations welcome)",
+      "status": "verify",
+      "desc": "Most northern pueblos (Cochiti, Ohkay Owingeh, Picuris and Santa Clara are named for Christmas dances) hold midnight Mass, bonfires and dances on Dec 24–25. These are religious ceremonies, not performances; some pueblos limit visitors, and photography is often banned. Call the pueblo's visitor line before driving out.",
+      "url": "https://santafe.com/10-fun-ways-to-enjoy-the-holidays-in-santa-fe/",
+      "urlLabel": "SantaFe.com"
+    },
+    {
+      "id": "ev-abqluminarias",
+      "region": "nm",
+      "days": [
+        1,
+        2
+      ],
+      "name": "Albuquerque Old Town & Country Club Luminarias",
+      "city": "Albuquerque, NM",
+      "kind": "lights",
+      "when": "Dec 24 · after dark (Old Town ~1 hr south of Santa Fe)",
+      "cost": "Free to drive/walk",
+      "status": "tradition",
+      "desc": "Albuquerque's biggest luminaria displays are on Christmas Eve around Old Town Plaza and the Country Club neighborhood. ABQ RIDE's Luminaria Tour is reported sold out, but you can do a self-guided walk or drive. Old Town's Christmas Day programming was listed 'TBD'.",
+      "url": "https://www.abqjournal.com/lifestyles/while-the-luminaria-tour-is-sold-out-you-can-take-your-own-trip-through-the-lights/3180470",
+      "urlLabel": "ABQ Journal"
+    },
+    {
+      "id": "ev-pueblos-abq",
+      "region": "nm",
+      "days": [
+        2
+      ],
+      "name": "Acoma, Laguna & San Felipe Pueblo Christmas Dances",
+      "city": "West of Albuquerque, NM",
+      "kind": "culture",
+      "when": "Dec 24 night / Dec 25 · after Mass",
+      "cost": "Free",
+      "status": "verify",
+      "desc": "Acoma's luminarias and dances fall around Christmas Eve; Laguna (about 50 mi west of Albuquerque, right off I-40) and San Felipe (32 mi north) offer traditional dances after Christmas Eve Mass. This guide is from an earlier year and feast plans change — call ahead.",
+      "url": "https://tucson.com/travel/new-mexico-christmas-luminarias-and-processions/article_a3829c57-d74e-5465-b748-db4d976bd9f9.html",
+      "urlLabel": "Tucson.com guide"
+    },
+    {
+      "id": "ev-xmasclosures",
+      "region": "nm",
+      "days": [
+        2
+      ],
+      "name": "Christmas Day: Expect Closures",
+      "city": "New Mexico & Arizona",
+      "kind": "notice",
+      "when": "Fri Dec 25",
+      "cost": "",
+      "status": "confirmed",
+      "desc": "ABQ BioPark (zoo, aquarium, gardens) is closed Dec 25, Sandia Peak Tramway runs an abbreviated schedule (~9–4), and many museums and park visitor centers are shut. Plan outdoor and free stops for the drive day.",
+      "url": "",
+      "urlLabel": ""
+    },
+    {
+      "id": "ev-carlsbadpecos",
+      "region": "nm",
+      "days": [
+        8
+      ],
+      "name": "Christmas on the Pecos",
+      "city": "Carlsbad, NM",
+      "kind": "lights",
+      "when": "Nov 28 – Dec 30/31 · boats ~6 PM (closed Dec 24 & 25)",
+      "cost": "≈ $20 per person (unconfirmed)",
+      "status": "verify",
+      "desc": "A ~45-minute covered-boat ride past lit homes and docks along the Pecos River, plus a small Pecos Express train. Sources disagree on the 2026 end date (Dec 30 vs Dec 31) — confirm before relying on New Year's Eve. Boats sell out on weekends. Departs Pecos River Village, 711 Muscatel Ave.",
+      "url": "https://www.newmexico.org/events/winter-events/christmas-on-the-pecos",
+      "urlLabel": "NM Tourism"
+    },
+    {
+      "id": "ev-nyecarlsbad",
+      "region": "nm",
+      "days": [
+        8
+      ],
+      "name": "Carlsbad New Year's Eve Fireworks",
+      "city": "Carlsbad, NM",
+      "kind": "festival",
+      "when": "Thu Dec 31 · around midnight",
+      "cost": "Free",
+      "status": "verify",
+      "desc": "An older New Mexico tourism listing mentions fireworks over Carlsbad on New Year's Eve; no 2026 schedule found. Ask your hotel or check the Visit Carlsbad events page.",
+      "url": "https://visitcarlsbad.com/blog/welcome-the-new-year-in-carlsbad-2025",
+      "urlLabel": "Visit Carlsbad (2025 guide)"
+    },
+    {
+      "id": "ev-chiledrop",
+      "region": "nm",
+      "days": [
+        8
+      ],
+      "name": "Las Cruces Chile Drop",
+      "city": "Las Cruces, NM",
+      "kind": "festival",
+      "when": "Thu Dec 31 · evening to ~12:30 AM (start time unconfirmed)",
+      "cost": "Free",
+      "status": "tradition",
+      "desc": "A giant glowing chile pepper is lowered at midnight in downtown Las Cruces, with food, music and vendors. It's ~65 miles back west of Alamogordo, so only works if you spend New Year's Eve in Las Cruces instead of Carlsbad.",
+      "url": "https://www.visitlascruces.com/events/annual-events-festivals/las-cruces-chile-drop/",
+      "urlLabel": "Visit Las Cruces"
+    },
+    {
+      "id": "ev-nonm",
+      "region": "nm",
+      "days": [
+        7
+      ],
+      "name": "Tucson / Las Cruces / Alamogordo: No Dec 30 Festival Found",
+      "city": "Dec 30 route",
+      "kind": "notice",
+      "when": "Wed Dec 30",
+      "cost": "",
+      "status": "confirmed",
+      "desc": "No confirmed festival or cultural event turned up for Dec 30 on this leg. Tucson's Winterhaven Festival of Lights ended Dec 26. Mesilla's luminarias are a Christmas Eve tradition (already past). Stick with the stops, or check Mesilla Plaza and White Sands for ranger programs.",
+      "url": "",
+      "urlLabel": ""
+    },
+    {
+      "id": "ev-cottonbowl",
+      "region": "nm",
+      "days": [
+        9
+      ],
+      "name": "Goodyear Cotton Bowl Classic",
+      "city": "Arlington, TX (DFW)",
+      "kind": "sports",
+      "when": "Fri Jan 1, 2027 · 11:00 AM, AT&T Stadium",
+      "cost": "Ticketed",
+      "status": "confirmed",
+      "desc": "A College Football Playoff 'New Year's Six' game at AT&T Stadium. Teams not confirmed. Expect heavy traffic on I-20/I-30 around Arlington mid-morning and mid-afternoon on your drive home.",
+      "url": "https://www.visitdallas.com/events/goodyear-cotton-bowl-classic-2",
+      "urlLabel": "Visit Dallas"
+    },
+    {
+      "id": "ev-firstday",
+      "region": "nm",
+      "days": [
+        9
+      ],
+      "name": "First Day Hikes at State Parks",
+      "city": "West Texas parks (e.g. Big Spring)",
+      "kind": "culture",
+      "when": "Fri Jan 1, 2027",
+      "cost": "Typically free with park entry",
+      "status": "verify",
+      "desc": "State parks nationwide host guided 'First Day Hikes' on Jan 1. Not confirmed for a specific West Texas park — check Texas Parks & Wildlife before relying on it.",
+      "url": "",
+      "urlLabel": ""
+    },
+    {
+      "id": "ev-dbg",
+      "region": "az",
+      "start": "2026-12-26",
+      "end": "2027-01-03",
+      "exclude": [],
+      "name": "Las Noches de las Luminarias",
+      "city": "Desert Botanical Garden, Phoenix",
+      "kind": "lights",
+      "when": "Dec 26–31 & Jan 1–3 · gates 5–9:30 PM · not held Dec 24–25",
+      "cost": "Timed tickets: $39.95–44.95 adult, $18.95 child (GA)",
+      "status": "confirmed",
+      "desc": "Thousands of hand-lit luminarias along the garden paths with live music — the Valley's classic holiday evening. Entry is timed and capacity is limited, so book ahead. (This is the 'Luminarias' stop in Day 3.)",
+      "url": "https://www.experiencescottsdale.com/event/las-noches-de-las-luminarias/374861/",
+      "urlLabel": "Experience Scottsdale"
+    },
+    {
+      "id": "ev-zoolights",
+      "region": "az",
+      "start": "2026-11-25",
+      "end": "2027-01-15",
+      "exclude": [],
+      "name": "ZooLights",
+      "city": "Phoenix Zoo",
+      "kind": "lights",
+      "when": "Nightly 5:30–10:30 PM through Jan 15",
+      "cost": "$35 · kids 2 & under free",
+      "status": "confirmed",
+      "desc": "Millions of LED lights, animal light sculptures and the Lake Lights show. Tickets are valid for one night. Christmas Day status not confirmed.",
+      "url": "https://phoenixzoo.org/zoolights",
+      "urlLabel": "Phoenix Zoo"
+    },
+    {
+      "id": "ev-scottsdazzle",
+      "region": "az",
+      "start": "2026-11-28",
+      "end": "2026-12-31",
+      "exclude": [],
+      "name": "Scottsdazzle",
+      "city": "Scottsdale Waterfront / Old Town",
+      "kind": "lights",
+      "when": "Nov 28 – Dec 31 · evenings",
+      "cost": "Free",
+      "status": "confirmed",
+      "desc": "Scottsdale's holiday lights and décor along the Waterfront and Old Town, great for a free stroll after dinner.",
+      "url": "https://ktar.com/arizona-news/phoenix-events-listings-fall-2026-2027",
+      "urlLabel": "KTAR 2026 calendar"
+    },
+    {
+      "id": "ev-mccormick",
+      "region": "az",
+      "start": "2026-11-27",
+      "end": "2026-12-30",
+      "exclude": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "name": "Holiday Lights at McCormick-Stillman Railroad Park",
+      "city": "Scottsdale, AZ",
+      "kind": "lights",
+      "when": "Nov 27 – Dec 30 · closed Dec 24–25",
+      "cost": "Price not confirmed",
+      "status": "confirmed",
+      "desc": "A miniature-train and carousel park dressed in lights — a good kid-friendly evening. Dates are from the 2026 KTAR holiday calendar; check for ticket price.",
+      "url": "https://ktar.com/arizona-news/phoenix-events-listings-fall-2026-2027",
+      "urlLabel": "KTAR 2026 calendar"
+    },
+    {
+      "id": "ev-livestock",
+      "region": "az",
+      "start": "2026-12-27",
+      "end": "2026-12-31",
+      "exclude": [],
+      "name": "Arizona National Livestock Show",
+      "city": "Arizona State Fairgrounds, Phoenix",
+      "kind": "festival",
+      "when": "Dec 27–31",
+      "cost": "Free admission (per listing)",
+      "status": "verify",
+      "desc": "A big rodeo-and-ranching tradition: livestock exhibitions, youth competitions and Western culture. Listing found via search; confirm hours and any event tickets with the fairgrounds.",
+      "url": "",
+      "urlLabel": ""
+    },
+    {
+      "id": "ev-worldillum",
+      "region": "az",
+      "start": "2026-11-27",
+      "end": "2027-01-03",
+      "exclude": [],
+      "name": "World of Illumination",
+      "city": "Tempe Diablo Stadium, Tempe",
+      "kind": "lights",
+      "when": "Through Jan 3",
+      "cost": "Paid (price not confirmed)",
+      "status": "verify",
+      "desc": "A drive-through and walk-through light show including 'Reindeer Road'. Listed in KTAR's 2026 calendar; pricing and exact nightly hours not confirmed.",
+      "url": "https://ktar.com/arizona-news/phoenix-events-listings-fall-2026-2027",
+      "urlLabel": "KTAR 2026 calendar"
+    },
+    {
+      "id": "ev-mesatemple",
+      "region": "az",
+      "start": "2026-11-27",
+      "end": "2026-12-30",
+      "exclude": [],
+      "name": "Mesa Arizona Temple Christmas Lights",
+      "city": "Mesa, AZ",
+      "kind": "lights",
+      "when": "Nov 27 – Dec 30 · ~5–10 PM (one 2026 guide says only Dec 18–20)",
+      "cost": "Free",
+      "status": "verify",
+      "desc": "A free grounds display of lights and nativity scenes at 101 S. LeSueur. Sources disagree on the 2026 dates, so confirm before driving over.",
+      "url": "https://ktar.com/arizona-news/phoenix-events-listings-fall-2026-2027",
+      "urlLabel": "KTAR 2026 calendar"
+    },
+    {
+      "id": "ev-glendale",
+      "region": "az",
+      "start": "2026-11-27",
+      "end": "2027-01-01",
+      "exclude": [],
+      "name": "Glendale Glitters",
+      "city": "Downtown Glendale, AZ",
+      "kind": "lights",
+      "when": "Nightly ~5–10 PM through ~Jan 1",
+      "cost": "Free",
+      "status": "tradition",
+      "desc": "Arizona's largest free holiday light show across about 16 blocks of downtown Glendale, with food, a carousel and a small train. Dates are the usual schedule; confirm.",
+      "url": "",
+      "urlLabel": ""
+    },
+    {
+      "id": "ev-princess",
+      "region": "az",
+      "start": "2026-11-27",
+      "end": "2027-01-03",
+      "exclude": [],
+      "name": "Christmas at the Princess",
+      "city": "Fairmont Scottsdale Princess",
+      "kind": "lights",
+      "when": "Through early January (dates from 2025)",
+      "cost": "Free to view (resort)",
+      "status": "verify",
+      "desc": "A north Scottsdale resort known for 16+ million lights. Only a 2025 listing found; check the resort for 2026 dates.",
+      "url": "https://www.azfamily.com/2025/12/05/boost-your-holiday-cheer-with-these-december-events-across-arizona/",
+      "urlLabel": "azfamily (2025)"
+    },
+    {
+      "id": "ev-skate",
+      "region": "az",
+      "start": "2026-12-01",
+      "end": "2027-01-04",
+      "exclude": [],
+      "name": "Outdoor Ice Skating (CitySkate & others)",
+      "city": "CityScape / Westgate, Phoenix area",
+      "kind": "festival",
+      "when": "Dec – early Jan (dates unconfirmed)",
+      "cost": "Paid (≈ $15–25 est.)",
+      "status": "verify",
+      "desc": "Seasonal outdoor rinks with skate rental — a fun surprise for kids in the desert. Hours and prices not confirmed.",
+      "url": "",
+      "urlLabel": ""
+    },
+    {
+      "id": "ev-sedonalights",
+      "region": "az",
+      "start": "2026-11-27",
+      "end": "2027-01-01",
+      "exclude": [],
+      "name": "Sedona Holiday Lights & Festival of Lights",
+      "city": "Tlaquepaque, Sedona, AZ",
+      "kind": "lights",
+      "when": "Season late Nov – Jan 1 · Festival of Lights luminaria date unconfirmed",
+      "cost": "Free",
+      "status": "verify",
+      "desc": "Tlaquepaque's arts village glows with lights and thousands of luminarias at its Festival of Lights. The 2026 tree lighting (Dec 4) has passed; I couldn't confirm the luminaria night. Check the Visit Sedona calendar before your Sedona day.",
+      "url": "https://visitsedona.com/events-calendar/festival-of-lights",
+      "urlLabel": "Visit Sedona"
     }
   ]
 }
