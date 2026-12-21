@@ -12,6 +12,7 @@ import HeaderBar from './components/HeaderBar';
 import DaySelector from './components/DaySelector';
 import DayRoutePlanner from './components/DayRoutePlanner';
 import DayEvents from './components/DayEvents';
+import AdventureMenu from './components/AdventureMenu';
 import BudgetSidebar from './components/BudgetSidebar';
 import JsonDataModal from './components/JsonDataModal';
 import ActivityMediaModal from './components/ActivityMediaModal';
@@ -297,6 +298,14 @@ export default function App() {
               onOpenMedia={(id, tab) => setMediaModal({ id, tab })}
             />
             <DayEvents events={tripData.events || []} dayObj={currentDay} allDays={tripData.days} />
+            <AdventureMenu
+              adventures={tripData.adventures || []}
+              kinds={tripData.adventureKinds || {}}
+              dayObj={currentDay}
+              dayActivities={currentDayActivities}
+              onAddActivity={handleAddActivity}
+              onSelectDay={setSelectedDay}
+            />
           </div>
           <div className="hidden md:block lg:col-span-4">
             <BudgetSidebar

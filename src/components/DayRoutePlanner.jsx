@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import {
   Navigation, ExternalLink, ArrowUp, ArrowDown, Plus, CheckCircle2, Circle, Trash2,
-  Sparkles, AlertOctagon, AlertTriangle, ShieldCheck, Wand2, PlayCircle, Play, Instagram, Car, CloudRain, BedDouble,
+  Sparkles, AlertOctagon, AlertTriangle, ShieldCheck, Wand2, PlayCircle, Play, Instagram, Car, CloudRain,
 } from 'lucide-react';
 import ScenicDriveCard from './ScenicDriveCard';
 import DayWeatherStrip from './DayWeatherStrip';
@@ -17,6 +17,7 @@ import {
 } from '../utils/routeHelpers';
 import { evaluateActivityWeather } from '../utils/weather';
 import Collapsible from './Collapsible';
+import HotelStayCard from './HotelStayCard';
 
 const TAG_LABELS = {
   kids: 'Family',
@@ -218,27 +219,7 @@ export default function DayRoutePlanner({
             </div>
             <h2 className="text-lg font-extrabold text-slate-900 mt-1.5">{dayObj.title}</h2>
             <p className="text-xs sm:text-sm text-slate-600 mt-0.5">{dayObj.summary}</p>
-            {dayObj.hotel && (
-              <a
-                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(dayObj.hotel.mapsQuery)}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-2 inline-flex items-start gap-2 rounded-xl border border-indigo-200 bg-indigo-50/70 hover:bg-indigo-50 px-3 py-2 transition"
-              >
-                <BedDouble className="w-4 h-4 text-indigo-700 mt-0.5 shrink-0" />
-                <span className="text-xs leading-snug">
-                  <span className="block font-extrabold text-indigo-950">
-                    {dayObj.dateISO === dayObj.hotel.checkInDate ? 'Tonight' : 'Check out'}: {dayObj.hotel.name}
-                  </span>
-                  <span className="block text-indigo-900/80">{dayObj.hotel.address}</span>
-                  <span className="block font-semibold text-indigo-900">
-                    {dayObj.dateISO === dayObj.hotel.checkInDate
-                      ? `Booked for Dec 24 · ${formatMoney(dayObj.hotel.bookedCost, 2)} · ${dayObj.hotel.checkOutNote}`
-                      : `${dayObj.hotel.checkOutNote} · leave earlier to keep the daylight stops`}
-                  </span>
-                </span>
-              </a>
-            )}
+            <HotelStayCard hotel={dayObj.hotel} dayISO={dayObj.dateISO} />
           </div>
           <div className="flex flex-wrap items-center gap-2 shrink-0">
             <button
