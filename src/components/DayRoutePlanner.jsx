@@ -16,6 +16,7 @@ import {
   getActivityPhotoSrc,
 } from '../utils/routeHelpers';
 import { evaluateActivityWeather } from '../utils/weather';
+import Collapsible from './Collapsible';
 
 const TAG_LABELS = {
   kids: 'Family',
@@ -123,6 +124,15 @@ export default function DayRoutePlanner({
     return true;
   });
 
+  const checksSummary =
+    sim.hardConflicts.length > 0
+      ? `⛔ ${sim.hardConflicts.length} issue${sim.hardConflicts.length === 1 ? '' : 's'} · ${sim.totalDriveMiles} mi · wrap ${formatMinutes(sim.wrapMin)}`
+      : sim.warnings.length > 0 || canOptimize
+        ? `⚠ heads-up · ${sim.totalDriveMiles} mi · wrap ${formatMinutes(sim.wrapMin)}`
+        : activeActs.length > 0
+          ? `✓ all OK · ${sim.totalDriveMiles} mi · wrap ${formatMinutes(sim.wrapMin)}`
+          : `${sim.totalDriveMiles} mi · wrap ${formatMinutes(sim.wrapMin)}`;
+
   const pace =
     sim.level === 'conflict'
       ? { label: 'Schedule Conflict', cls: 'bg-rose-100 text-rose-800' }
@@ -229,6 +239,12 @@ export default function DayRoutePlanner({
           </div>
         </div>
 
+        <Collapsible
+          title="Timing checks, alerts & day stats"
+          summary={checksSummary}
+          defaultOpenMobile={false}
+          bodyClassName="mt-2 space-y-4"
+        >
         {/* Guardrail Alert Banner */}
         {sim.hardConflicts.length > 0 ? (
           <div className="rounded-xl bg-rose-50 border border-rose-200 p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -335,24 +351,33 @@ export default function DayRoutePlanner({
           </div>
         </div>
 
+        </Collapsible>
+
         {/* Daily + Hourly Weather Forecast Strip */}
-        <DayWeatherStrip
-          dayWeather={dayWeather}
-          scheduledStops={sim.stops}
-          loading={weatherLoading}
-          scenario={weatherScenario}
-          onChangeScenario={onChangeWeatherScenario}
-          onRefresh={onRefreshWeather}
-        />
+        <Collapsible
+          title="Weather forecast"
+          summary={dayWeather ? `${dayWeather.icon} ${dayWeather.high}°/${dayWeather.low}°F · ${dayWeather.label}` : 'Loading…'}
+          defaultOpenMobile={false}
+          bodyClassName="mt-2"
+        >
+          <DayWeatherStrip
+            dayWeather={dayWeather}
+            scheduledStops={sim.stops}
+            loading={weatherLoading}
+            scenario={weatherScenario}
+            onChangeScenario={onChangeWeatherScenario}
+            onRefresh={onRefreshWeather}
+          />
+        </Collapsible>
 
         {/* Route Timeline */}
-        <div className="pt-2 border-t border-stone-100">
-          <div className="flex items-center justify-between mb-3">
-            <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
-              Optimized Route Sequence · {dayObj.routeCorridor}
-            </h3>
-            <span className="text-[11px] text-slate-500">Auto-Optimize sorts by drive, hours & best time</span>
-          </div>
+        <Collapsible
+          className="pt-2 border-t border-stone-100"
+          title={`Route Sequence · ${dayObj.routeCorridor}`}
+          summary={`${activeActs.length} stop${activeActs.length === 1 ? '' : 's'} · wrap-up ${formatMinutes(sim.wrapMin)}`}
+          bodyClassName="mt-3"
+        >
+          <p className="text-[11px] text-slate-500 mb-3">Auto-Optimize sorts by drive, hours &amp; best time</p>
           <div className="relative pl-5 space-y-2 before:content-[''] before:absolute before:left-[9px] before:top-2 before:bottom-2 before:w-0.5 before:bg-stone-200">
             <div className="relative flex items-center justify-between gap-2 bg-stone-50 border border-stone-200 rounded-xl px-3 py-2">
               <span className="absolute -left-[19px] w-3.5 h-3.5 rounded-full border-2 border-white bg-[#c85a32]" />
@@ -499,20 +524,21 @@ export default function DayRoutePlanner({
               </span>
             </div>
           </div>
-        </div>
+        </Collapsible>
       </div>
 
       {/* Activity Picker */}
-      <div className="bg-white rounded-2xl border border-stone-200 shadow-sm p-4 sm:p-5 space-y-4">
+      <Collapsible
+        className="bg-white rounded-2xl border border-stone-200 shadow-sm p-4 sm:p-5"
+        title={`Select Activities for Day ${dayObj.day} (${dayObj.shortDate})`}
+        titleClassName="text-sm sm:text-base font-extrabold text-slate-900"
+        summary={`${activeActs.length} of ${dayActivities.length} selected`}
+        bodyClassName="mt-3 space-y-4"
+      >
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <h3 className="text-sm sm:text-base font-extrabold text-slate-900">
-              Select Activities for Day {dayObj.day} ({dayObj.shortDate})
-            </h3>
-            <p className="text-xs text-slate-500">
-              Toggle stops on/off, preview photos/videos/Reels, and check live time & hourly weather suitability.
-            </p>
-          </div>
+          <p className="text-xs text-slate-500 basis-full sm:basis-auto sm:flex-1">
+            Toggle stops on/off, preview photos/videos/Reels, and check live time &amp; hourly weather suitability.
+          </p>
           <div className="flex flex-wrap items-center gap-2">
             <div className="inline-flex flex-wrap rounded-lg bg-stone-100 p-0.5 text-xs font-semibold">
               {['all', 'free', 'paid', 'family', 'adventure', 'indoor', 'active'].map((f) => (
@@ -748,7 +774,7 @@ export default function DayRoutePlanner({
             );
           })}
         </div>
-      </div>
+      </Collapsible>
     </div>
   );
 }

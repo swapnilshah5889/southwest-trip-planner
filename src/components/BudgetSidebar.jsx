@@ -1,4 +1,5 @@
 import React from 'react';
+import Collapsible from './Collapsible';
 import { Calculator, Copy, Ticket } from 'lucide-react';
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip } from 'recharts';
 import { formatMoney } from '../utils/budget';
@@ -15,12 +16,14 @@ export default function BudgetSidebar({ budget, settings, onUpdateSettings, onCo
   ];
 
   return (
-    <div className="bg-white rounded-2xl border border-stone-200 shadow-sm p-4 sm:p-5 space-y-4">
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <Calculator className="w-4 h-4 text-[#c85a32]" />
-          <h2 className="text-sm font-bold text-slate-900">Budget & 3-Way Split</h2>
-        </div>
+    <Collapsible
+      className="bg-white rounded-2xl border border-stone-200 shadow-sm p-4 sm:p-5"
+      title="Budget & 3-Way Split"
+      titleClassName="text-sm font-bold text-slate-900"
+      icon={<Calculator className="w-4 h-4 text-[#c85a32] shrink-0" />}
+      summary={`${formatMoney(budget.perShare, 2)} each`}
+      bodyClassName="space-y-4 mt-3"
+      actions={
         <button
           type="button"
           onClick={onCopySplit}
@@ -28,7 +31,8 @@ export default function BudgetSidebar({ budget, settings, onUpdateSettings, onCo
         >
           <Copy className="w-3.5 h-3.5" /> Copy Split
         </button>
-      </div>
+      }
+    >
 
       {/* Equal 3-Way Split Highlight */}
       <div className="rounded-xl bg-gradient-to-br from-slate-900 to-slate-800 text-white p-4">
@@ -49,6 +53,11 @@ export default function BudgetSidebar({ budget, settings, onUpdateSettings, onCo
         </div>
       </div>
 
+      <Collapsible
+        title="Pass & cost settings"
+        summary={settings.passType === 'none' ? 'No pass' : 'Pass on'}
+        bodyClassName="space-y-4 mt-2"
+      >
       {/* National Parks Pass */}
       <div className="p-3 rounded-xl bg-amber-50/70 border border-amber-200/80 space-y-2">
         <div className="flex items-center justify-between gap-2">
@@ -174,9 +183,10 @@ export default function BudgetSidebar({ budget, settings, onUpdateSettings, onCo
         </div>
       </div>
 
+      </Collapsible>
+
       {/* Recharts Cost Breakdown */}
-      <div className="pt-2 border-t border-stone-100">
-        <div className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Cost Breakdown</div>
+      <Collapsible className="pt-2 border-t border-stone-100" title="Cost Breakdown" bodyClassName="mt-1">
         <div className="h-44 w-full">
           <ResponsiveContainer width="100%" height="100%">
             <PieChart>
@@ -197,7 +207,7 @@ export default function BudgetSidebar({ budget, settings, onUpdateSettings, onCo
             </span>
           ))}
         </div>
-      </div>
-    </div>
+      </Collapsible>
+    </Collapsible>
   );
 }

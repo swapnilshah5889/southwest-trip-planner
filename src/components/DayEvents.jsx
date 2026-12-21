@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { CalendarHeart, ExternalLink, Lock, Shuffle } from 'lucide-react';
+import Collapsible from './Collapsible';
 
 const KIND = {
   lights: { icon: '✨', label: 'Lights' },
@@ -97,28 +98,41 @@ export default function DayEvents({ events = [], dayObj, allDays = [] }) {
 
   return (
     <section className="bg-white rounded-2xl border border-stone-200 shadow-xs p-4 sm:p-5">
-      <div className="flex items-center gap-2 mb-1">
-        <CalendarHeart className="w-4 h-4 text-[#c85a32]" />
-        <h3 className="text-base font-extrabold text-slate-900">Festivals &amp; Culture · Day {dayObj.day} ({dayObj.shortDate})</h3>
-      </div>
-
+      <Collapsible
+        title={`Festivals & Culture · Day ${dayObj.day} (${dayObj.shortDate})`}
+        titleClassName="text-base font-extrabold text-slate-900"
+        icon={<CalendarHeart className="w-4 h-4 text-[#c85a32] shrink-0" />}
+        summary={`${lockedToday.length + visibleAz.length} events`}
+        defaultOpenMobile={false}
+        bodyClassName="mt-2 space-y-4"
+      >
       {lockedToday.length > 0 && (
-        <>
-          <p className="text-xs text-slate-500 mb-3 flex items-center gap-1">
-            <Lock className="w-3 h-3" /> These are tied to today&apos;s date and city — the New Mexico / Texas days are fixed.
+        <Collapsible
+          title="Locked to today's date"
+          icon={<Lock className="w-3 h-3 text-slate-500 shrink-0" />}
+          summary={`${lockedToday.length}`}
+          bodyClassName="mt-2"
+        >
+          <p className="text-xs text-slate-500 mb-3">
+            These are tied to today&apos;s date and city — the New Mexico / Texas days are fixed.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             {lockedToday.map((e) => (
               <EventCard key={e.id} ev={e} />
             ))}
           </div>
-        </>
+        </Collapsible>
       )}
 
       {azEvents.length > 0 && (
-        <>
-          <p className={`text-xs text-slate-500 mb-3 flex items-center gap-1 ${lockedToday.length ? 'mt-5' : ''}`}>
-            <Shuffle className="w-3 h-3" /> Arizona is flexible: these run across several nights, so swap them in whenever the mood hits.
+        <Collapsible
+          title="Arizona · flexible"
+          icon={<Shuffle className="w-3 h-3 text-slate-500 shrink-0" />}
+          summary={`${visibleAz.length}${hiddenCount ? ` open today · ${hiddenCount} more` : ''}`}
+          bodyClassName="mt-2"
+        >
+          <p className="text-xs text-slate-500 mb-3">
+            Arizona is flexible: these run across several nights, so swap them in whenever the mood hits.
             {showAll ? ' Showing every Arizona event.' : ` Showing events open on ${dayObj.shortDate}.`}
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -133,8 +147,9 @@ export default function DayEvents({ events = [], dayObj, allDays = [] }) {
           >
             {showAll ? 'Show only events open this day' : `Show all Arizona events (${azWithState.length})${hiddenCount ? ` · ${hiddenCount} more on other dates` : ''}`}
           </button>
-        </>
+        </Collapsible>
       )}
+      </Collapsible>
     </section>
   );
 }

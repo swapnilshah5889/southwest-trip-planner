@@ -1,3 +1,4 @@
+import Collapsible from './Collapsible';
 import React, { useState } from 'react';
 import { Map as MapIcon } from 'lucide-react';
 
@@ -70,14 +71,18 @@ export default function RouteMap({ days, selectedDay, onSelectDay }) {
   const gridLats = [32, 34, 36];
 
   return (
-    <div className="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
-      <div className="px-4 py-2.5 border-b border-stone-100 flex flex-wrap items-center justify-between gap-2 bg-stone-50/60">
-        <div className="flex items-center gap-2">
-          <MapIcon className="w-4 h-4 text-[#c85a32]" />
-          <h2 className="text-sm font-bold text-slate-800">Southwest Route Map</h2>
-          <span className="text-xs text-slate-500 hidden sm:inline">· Click any city pin to switch days</span>
-        </div>
-        <div className="inline-flex rounded-lg bg-stone-200/70 p-0.5 text-xs font-semibold">
+    <Collapsible
+      className="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden"
+      headerClassName="px-4 py-2 bg-stone-50/60"
+      title="Southwest Route Map"
+      titleClassName="text-sm font-bold text-slate-800"
+      icon={<MapIcon className="w-4 h-4 text-[#c85a32] shrink-0" />}
+      hint="· Click any city pin to switch days"
+      summary={`Day ${selectedDay} highlighted`}
+      defaultOpenMobile={false}
+      bodyClassName="border-t border-stone-100"
+      actions={
+        <div className="inline-flex rounded-lg bg-stone-200/70 p-0.5 text-xs font-semibold shrink-0">
           <button
             type="button"
             onClick={() => setMode('all')}
@@ -93,8 +98,8 @@ export default function RouteMap({ days, selectedDay, onSelectDay }) {
             Focus Day
           </button>
         </div>
-      </div>
-
+      }
+    >
       <div className="relative w-full h-[290px] sm:h-[330px] bg-[#f4efe6] overflow-hidden">
         <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} className="w-full h-full block" preserveAspectRatio="xMidYMid meet">
           {/* Subtle graticule */}
@@ -202,6 +207,6 @@ export default function RouteMap({ days, selectedDay, onSelectDay }) {
           </span>
         </div>
       </div>
-    </div>
+    </Collapsible>
   );
 }

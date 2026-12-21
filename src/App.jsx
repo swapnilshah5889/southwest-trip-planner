@@ -251,9 +251,18 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#faf7f2] text-slate-900">
-      <HeaderBar meta={tripData.meta} budget={budget} onOpenJson={() => setShowJsonModal(true)} />
+      <HeaderBar
+        meta={tripData.meta}
+        budget={budget}
+        onOpenJson={() => setShowJsonModal(true)}
+        days={tripData.days}
+        selectedDay={selectedDay}
+        onSelectDay={setSelectedDay}
+        weatherByDay={effectiveWeatherByDay}
+      />
 
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 py-5 space-y-5">
+      <main className="max-w-7xl mx-auto px-3 sm:px-6 py-4 md:py-5 space-y-4 md:space-y-5">
+        <div className="hidden md:block">
         <DaySelector
           days={tripData.days}
           activities={tripData.activities}
@@ -263,6 +272,7 @@ export default function App() {
           weatherByDay={effectiveWeatherByDay}
           onSelectDay={setSelectedDay}
         />
+        </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
           <div className="lg:col-span-8 space-y-5">
@@ -288,7 +298,7 @@ export default function App() {
             />
             <DayEvents events={tripData.events || []} dayObj={currentDay} allDays={tripData.days} />
           </div>
-          <div className="lg:col-span-4">
+          <div className="hidden md:block lg:col-span-4">
             <BudgetSidebar
               budget={budget}
               settings={settings}
