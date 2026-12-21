@@ -97,7 +97,10 @@ export default function BudgetSidebar({ budget, settings, onUpdateSettings, onCo
         <div className="space-y-1">
           <div className="flex justify-between text-xs font-semibold">
             <span className="text-slate-700">Hotels ({budget.paidHotelNights} paid nights)</span>
-            <span className="text-slate-900">{formatMoney(settings.lodgingRate)}/nt · <strong>{formatMoney(budget.lodgingTotal)}</strong></span>
+            <span className="text-slate-900">
+              {budget.bookedNights > 0 ? `${formatMoney(budget.bookedLodging, 2)} booked + ` : ''}
+              {formatMoney(settings.lodgingRate)}/nt{budget.bookedNights > 0 ? ` × ${budget.unbookedNights}` : ''} · <strong>{formatMoney(budget.lodgingTotal, 2)}</strong>
+            </span>
           </div>
           <input
             type="range"
@@ -110,6 +113,7 @@ export default function BudgetSidebar({ budget, settings, onUpdateSettings, onCo
           />
           <div className="text-[11px] text-emerald-700 font-medium">
             5 nights in Phoenix at friend's place ($0)
+            {budget.bookedNights > 0 && ` · slider applies to the ${budget.unbookedNights} unbooked night${budget.unbookedNights === 1 ? '' : 's'}`}
           </div>
         </div>
 

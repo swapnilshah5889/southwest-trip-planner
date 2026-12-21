@@ -30,7 +30,12 @@ export function computeTripBudget(days, activities, settings) {
   const paidHotelNights = days.filter((d) => d.lodgingType === 'hotel').length;
   const totalMiles = days.reduce((sum, d) => sum + (Number(d.driveMiles) || 0), 0);
 
-  const lodgingTotal = settings.lodgingRate * paidHotelNights;
+  // Nights with a booked price (day.hotel.bookedCost) use that exact amount; the rest use the slider rate.
+  const hotelDays = days.filter((d) => d.lodgingType === 'hotel');
+  const bookedNights = hotelDays.filter((d) => d.hotel && d.hotel.bookedCost != null);
+  const bookedLodging = bookedNights.reduce((sum, d) => sum + Number(d.hotel.bookedCost), 0);
+  const unbookedNights = hotelDays.length - bookedNights.length;
+  const lodgingTotal = bookedLodging + settings.lodgingRate * unbookedNights;
   const foodTotal = settings.foodRate * days.length;
   const fuelTotal = (totalMiles / Math.max(1, settings.mpg)) * settings.gasPrice;
   const miscTotal = settings.miscCost;
@@ -41,6 +46,9 @@ export function computeTripBudget(days, activities, settings) {
   return {
     activeCount: activeActs.length,
     paidHotelNights,
+    bookedNights: bookedNights.length,
+    bookedLodging,
+    unbookedNights,
     totalMiles,
     activitiesCost,
     passCost,

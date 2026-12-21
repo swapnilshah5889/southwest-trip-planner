@@ -21,11 +21,11 @@
       "shortDate": "Dec 24",
       "title": "Dallas → Santa Fe, NM",
       "origin": "Valley Ranch, Irving, TX",
-      "destination": "Santa Fe Plaza, Santa Fe, NM",
+      "destination": "Homewood Suites by Hilton Santa Fe-North, 10 Buffalo Thunder Trail, Santa Fe, NM 87506",
       "defaultDeparture": "07:00",
       "driveMiles": 627,
       "driveHours": 9.75,
-      "overnight": "Santa Fe, NM",
+      "overnight": "Santa Fe, NM (Homewood Suites North)",
       "lodgingType": "hotel",
       "direction": "outbound",
       "coords": [
@@ -38,24 +38,38 @@
       ],
       "holidayBadge": "Christmas Eve · Farolito Walk",
       "routeCorridor": "US-287 N → I-40 W → US-285 N",
-      "summary": "Depart Irving early morning, break up the drive at Cadillac Ranch and Santa Rosa, and arrive in Santa Fe for the Christmas Eve Canyon Road Farolito Walk.",
+      "summary": "Depart Irving early morning, break up the drive at Cadillac Ranch and Santa Rosa, and reach Santa Fe for the Christmas Eve Canyon Road Farolito Walk. Park downtown for the walk first, then drive ~25 min north to your Homewood Suites at Buffalo Thunder (the hotel is ~17 mi north of the Plaza).",
       "dateISO": "2026-12-24",
       "originCoords": [
         32.9312,
         -96.9531
       ],
       "destCoords": [
-        35.687,
-        -105.9378
+        35.8845,
+        -106.056
       ],
-      "maxWrapMin": 1320
+      "maxWrapMin": 1320,
+      "hotel": {
+        "name": "Homewood Suites by Hilton Santa Fe-North",
+        "address": "10 Buffalo Thunder Trail, Santa Fe, NM 87506",
+        "mapsQuery": "Homewood Suites by Hilton Santa Fe-North, 10 Buffalo Thunder Trail, Santa Fe, NM 87506",
+        "coords": [
+          35.8845,
+          -106.056
+        ],
+        "checkInDate": "2026-12-24",
+        "checkOutDate": "2026-12-25",
+        "checkOutTime": "12:00 PM",
+        "checkOutNote": "Late checkout until 12:00 PM on Dec 25",
+        "bookedCost": 259.52
+      }
     },
     {
       "day": 2,
       "dateLabel": "Fri, Dec 25",
       "shortDate": "Dec 25",
       "title": "Santa Fe → Phoenix, AZ",
-      "origin": "Santa Fe Plaza, Santa Fe, NM",
+      "origin": "Homewood Suites by Hilton Santa Fe-North, 10 Buffalo Thunder Trail, Santa Fe, NM 87506",
       "destination": "Phoenix, AZ",
       "defaultDeparture": "08:30",
       "driveMiles": 546,
@@ -69,17 +83,31 @@
       ],
       "holidayBadge": "Christmas Day · Arrive Phoenix",
       "routeCorridor": "I-25 S → I-40 W → AZ-89A / I-17 S",
-      "summary": "Scenic Christmas Day drive through Old Town Albuquerque and Flagstaff's Oak Creek Vista before arriving at your friend's place in Phoenix.",
+      "summary": "Check out of the Homewood Suites by 12:00 PM (late checkout), then a scenic Christmas Day drive through Old Town Albuquerque and Flagstaff's Oak Creek Vista before arriving at your friend's place in Phoenix. The earlier you leave, the more of the daylight stops you keep.",
       "dateISO": "2026-12-25",
       "originCoords": [
-        35.687,
-        -105.9378
+        35.8845,
+        -106.056
       ],
       "destCoords": [
         33.4484,
         -112.074
       ],
-      "maxWrapMin": 1290
+      "maxWrapMin": 1290,
+      "hotel": {
+        "name": "Homewood Suites by Hilton Santa Fe-North",
+        "address": "10 Buffalo Thunder Trail, Santa Fe, NM 87506",
+        "mapsQuery": "Homewood Suites by Hilton Santa Fe-North, 10 Buffalo Thunder Trail, Santa Fe, NM 87506",
+        "coords": [
+          35.8845,
+          -106.056
+        ],
+        "checkInDate": "2026-12-24",
+        "checkOutDate": "2026-12-25",
+        "checkOutTime": "12:00 PM",
+        "checkOutNote": "Late checkout until 12:00 PM on Dec 25",
+        "bookedCost": 259.52
+      }
     },
     {
       "day": 3,
