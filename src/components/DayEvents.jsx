@@ -17,7 +17,7 @@ const STATUS = {
 };
 
 // Trip days that are in Arizona (flexible days). NM / TX days are locked to specific dates.
-const AZ_DAYS = [2, 3, 4, 5, 6];
+const AZ_DAYS = [2, 3, 4, 5, 6, 7];
 
 function openOnDate(ev, dateISO) {
   return dateISO >= ev.start && dateISO <= ev.end && !(ev.exclude || []).includes(dateISO);

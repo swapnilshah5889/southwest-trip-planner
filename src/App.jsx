@@ -229,9 +229,9 @@ export default function App() {
       .map((a) => `- Day ${a.day}: ${a.name} (${formatMoney(getActivityCost(a, settings.passType), 2)})`)
       .join('\n');
     const summary = [
-      `${tripData.meta.title} (Dec 24 – Jan 1)`,
+      `${tripData.meta.title} (${tripData.meta.dateRangeLabel || "Dec 24 – Jan 2"})`,
       `Total Trip: ${formatMoney(budget.grandTotal, 2)} | Per Share (÷3): ${formatMoney(budget.perShare, 2)}`,
-      `Hotels (${budget.paidHotelNights} paid nights${budget.bookedNights ? `, ${budget.bookedNights} booked at ${formatMoney(budget.bookedLodging, 2)}` : ''} + 5 free in Phoenix): ${formatMoney(budget.lodgingTotal, 2)}`,
+      `Hotels (${budget.paidHotelNights} paid nights${budget.bookedNights ? `, ${budget.bookedNights} booked at ${formatMoney(budget.bookedLodging, 2)}` : ''} + ${tripData.meta.freePhoenixNights} free in Phoenix): ${formatMoney(budget.lodgingTotal, 2)}`,
       `Food: ${formatMoney(budget.foodTotal)} | Fuel: ${formatMoney(budget.fuelTotal)} | Activities + Pass: ${formatMoney(budget.activitiesCost + budget.passCost, 2)}`,
       '',
       'Selected Stops:',

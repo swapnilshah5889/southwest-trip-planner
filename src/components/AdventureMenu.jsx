@@ -21,6 +21,7 @@ const FILTERS = [
   { id: 'hike', label: '🥾 Hikes' },
   { id: 'cave', label: '🦇 Caves' },
   { id: 'soak', label: '♨️ Hot springs' },
+  { id: 'range', label: '🎯 Shooting ranges' },
 ];
 
 function fmtDrive(mins) {
@@ -114,6 +115,18 @@ export default function AdventureMenu({ adventures = [], kinds = {}, dayObj, day
             raft at Horseshoe Bend (December running unconfirmed).
           </span>
         </div>
+
+        {filter === 'range' && (
+          <div className="flex gap-2 rounded-xl bg-amber-50 border border-amber-200 px-3 py-2 text-[11px] text-amber-950 leading-snug">
+            <Info className="w-3.5 h-3.5 shrink-0 mt-0.5 text-amber-700" />
+            <span>
+              <strong>Before you plan on a range:</strong> these are outdoor, public or day-visitor ranges found in online listings,
+              and many prices and holiday hours are unconfirmed — call ahead. Most outdoor public ranges don&apos;t rent guns, so you
+              would bring your own (firearm, ammo and transport rules differ by state) and valid photo ID. Age minimums vary. Santa Fe
+              has no confirmed public range; Albuquerque is the nearest, but it is closed Dec 25 and Jan 1. Not legal advice.
+            </span>
+          </div>
+        )}
 
         <div className="flex flex-wrap gap-1.5">
           {FILTERS.map((f) => (

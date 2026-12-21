@@ -178,7 +178,7 @@ export default function DayRoutePlanner({
       description: form.note.trim() || 'Custom planned stop along your Southwest road trip.',
       highlights: ['Custom stop', loc],
       bestTime: 'Flexible timing.',
-      photoKey: dayObj.day <= 2 ? 'santafe' : dayObj.day === 4 ? 'sedona' : dayObj.day <= 6 ? 'phoenix' : dayObj.day === 7 ? 'whitesands' : 'carlsbad',
+      photoKey: dayObj.day <= 2 ? 'santafe' : dayObj.day === 4 ? 'sedona' : dayObj.day <= 7 ? 'phoenix' : dayObj.day === 8 ? 'whitesands' : 'carlsbad',
       youtubeId: '',
       instagramTag: form.name.toLowerCase().replace(/[^a-z0-9]/g, ''),
       instagramReels: [],

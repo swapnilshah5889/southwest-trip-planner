@@ -2,9 +2,9 @@
   "meta": {
     "title": "Dallas ↔ Phoenix Southwest Loop",
     "startDate": "2026-12-24",
-    "endDate": "2027-01-01",
-    "totalDays": 9,
-    "freePhoenixNights": 5,
+    "endDate": "2027-01-02",
+    "totalDays": 10,
+    "freePhoenixNights": 6,
     "defaultSettings": {
       "passType": "us",
       "lodgingRate": 160,
@@ -12,7 +12,8 @@
       "mpg": 26,
       "gasPrice": 3.35,
       "miscCost": 60
-    }
+    },
+    "dateRangeLabel": "Dec 24 – Jan 2"
   },
   "days": [
     {
@@ -251,6 +252,37 @@
       "day": 7,
       "dateLabel": "Wed, Dec 30",
       "shortDate": "Dec 30",
+      "title": "Phoenix Flex Day · Adventure or Rest",
+      "origin": "Phoenix, AZ",
+      "destination": "Phoenix, AZ",
+      "defaultDeparture": "09:30",
+      "driveMiles": 0,
+      "driveHours": 0,
+      "overnight": "Phoenix, AZ (Friend's Place)",
+      "lodgingType": "friend",
+      "direction": "base",
+      "coords": [
+        33.4484,
+        -112.074
+      ],
+      "holidayBadge": "Flex Day",
+      "routeCorridor": "Local Phoenix",
+      "summary": "An open day at your friend's place before the drive east. Pick from the Adventure & Sports menu (balloon, skydive, kayak, horseback, ATV) or the Arizona festivals and events, or rest and pack — nothing here is locked in. Tomorrow is the ~7-hour drive to Alamogordo.",
+      "dateISO": "2026-12-30",
+      "originCoords": [
+        33.4484,
+        -112.074
+      ],
+      "destCoords": [
+        33.4484,
+        -112.074
+      ],
+      "maxWrapMin": 1260
+    },
+    {
+      "day": 8,
+      "dateLabel": "Thu, Dec 31",
+      "shortDate": "Dec 31",
       "title": "Phoenix → Tucson → White Sands, NM",
       "origin": "Phoenix, AZ",
       "destination": "Alamogordo, NM",
@@ -264,10 +296,10 @@
         32.78,
         -106.17
       ],
-      "holidayBadge": "Sunset Dune Sledding",
+      "holidayBadge": "New Year's Eve · Dune Sledding",
       "routeCorridor": "I-10 E → US-70 E",
-      "summary": "Drive east on the Southern Route via Saguaro National Park West and Mesilla Plaza, arriving at White Sands for sunset dune sledding.",
-      "dateISO": "2026-12-30",
+      "summary": "Drive east on the Southern Route via Saguaro National Park West and Mesilla Plaza, arriving at White Sands for sunset dune sledding. Spend New Year's Eve in Las Cruces or Alamogordo — the Las Cruces Chile Drop is the big midnight event nearby.",
+      "dateISO": "2026-12-31",
       "originCoords": [
         33.4484,
         -112.074
@@ -279,9 +311,9 @@
       "maxWrapMin": 1260
     },
     {
-      "day": 8,
-      "dateLabel": "Thu, Dec 31",
-      "shortDate": "Dec 31",
+      "day": 9,
+      "dateLabel": "Fri, Jan 1",
+      "shortDate": "Jan 1",
       "title": "White Sands → Carlsbad, NM",
       "origin": "Alamogordo, NM",
       "destination": "Carlsbad, NM",
@@ -295,10 +327,10 @@
         32.1754,
         -104.444
       ],
-      "holidayBadge": "New Year's Eve",
+      "holidayBadge": "New Year's Day",
       "routeCorridor": "US-82 E → US-62/180 W",
       "summary": "Explore Carlsbad Caverns' 56°F Big Room (timed entry required) and catch El Capitan views at Guadalupe Mountains National Park.",
-      "dateISO": "2026-12-31",
+      "dateISO": "2027-01-01",
       "originCoords": [
         32.8995,
         -105.9603
@@ -310,9 +342,9 @@
       "maxWrapMin": 1260
     },
     {
-      "day": 9,
-      "dateLabel": "Fri, Jan 1",
-      "shortDate": "Jan 1",
+      "day": 10,
+      "dateLabel": "Sat, Jan 2",
+      "shortDate": "Jan 2",
       "title": "Carlsbad, NM → Dallas, TX",
       "origin": "Carlsbad, NM",
       "destination": "Valley Ranch, Irving, TX",
@@ -326,10 +358,10 @@
         32.7938,
         -96.7659
       ],
-      "holidayBadge": "New Year's Day Return",
+      "holidayBadge": "Saturday Return",
       "routeCorridor": "US-180 E → TX-176 E → I-20 E",
-      "summary": "Straightforward New Year's Day return across West Texas, arriving back in Irving/Dallas by evening.",
-      "dateISO": "2027-01-01",
+      "summary": "Straightforward Saturday return across West Texas, arriving back in Irving/Dallas by evening.",
+      "dateISO": "2027-01-02",
       "originCoords": [
         32.4207,
         -104.2288
@@ -1637,7 +1669,7 @@
     },
     {
       "id": "d7-saguaro",
-      "day": 7,
+      "day": 8,
       "order": 1,
       "timeSlot": "Morning",
       "durationHours": 1.5,
@@ -1687,7 +1719,7 @@
     },
     {
       "id": "d7-mesilla",
-      "day": 7,
+      "day": 8,
       "order": 2,
       "timeSlot": "Afternoon",
       "durationHours": 1,
@@ -1737,7 +1769,7 @@
     },
     {
       "id": "d7-whitesands",
-      "day": 7,
+      "day": 8,
       "order": 3,
       "timeSlot": "Evening",
       "durationHours": 2,
@@ -1789,7 +1821,7 @@
     },
     {
       "id": "d7-desertmuseum",
-      "day": 7,
+      "day": 8,
       "order": 4,
       "timeSlot": "Morning",
       "durationHours": 2.0,
@@ -1840,7 +1872,7 @@
     },
     {
       "id": "d7-pimaair",
-      "day": 7,
+      "day": 8,
       "order": 5,
       "timeSlot": "Morning",
       "durationHours": 2.0,
@@ -1891,7 +1923,7 @@
     },
     {
       "id": "d7-titanmissile",
-      "day": 7,
+      "day": 8,
       "order": 6,
       "timeSlot": "Morning",
       "durationHours": 1.5,
@@ -1906,7 +1938,7 @@
       "coveredByATB": false,
       "active": false,
       "priceNote": "$19.50 adult / $12.50 youth (guided silo tour)",
-      "note": "Normally closed Tue–Wed (including Wed Dec 30—check holiday-week special openings before detouring, or swap Tucson to Thu/Mon). Descend 35 ft into the only preserved Cold War Titan II nuclear missile silo.",
+      "note": "Normally closed Tue–Wed, but Thu Dec 31 is a regular open day — confirm holiday-week hours before detouring. Descend 35 ft into the only preserved Cold War Titan II nuclear missile silo.",
       "photoKey": "phoenix",
       "description": "The last remaining intact Titan II ICBM launch complex in the United States. Descend 35 feet underground into the blast-hardened launch control center and gaze across at a real 103-foot Titan II missile in its silo.",
       "highlights": [
@@ -1945,7 +1977,7 @@
     },
     {
       "id": "d7-wsmr",
-      "day": 7,
+      "day": 8,
       "order": 7,
       "timeSlot": "Afternoon",
       "durationHours": 1.25,
@@ -1996,7 +2028,7 @@
     },
     {
       "id": "d8-carlsbad",
-      "day": 8,
+      "day": 9,
       "order": 1,
       "timeSlot": "Morning",
       "durationHours": 2.5,
@@ -2019,7 +2051,7 @@
         "Elevator or Natural Entrance",
         "Constant 56°F year-round"
       ],
-      "bestTime": "Book $1/person timed entry on Recreation.gov weeks ahead for Dec 31!",
+      "bestTime": "Book $1/person timed entry on Recreation.gov weeks ahead for Jan 1!",
       "youtubeId": "qU9ljdAh-gQ",
       "youtubeStart": 0,
       "youtubeTitle": "Carlsbad Caverns National Park: Big Room & Natural Entrance",
@@ -2050,7 +2082,7 @@
     },
     {
       "id": "d8-guadalupe",
-      "day": 8,
+      "day": 9,
       "order": 2,
       "timeSlot": "Afternoon",
       "durationHours": 1.5,
@@ -2118,7 +2150,7 @@
       "coveredByATB": false,
       "active": false,
       "priceNote": "$8 adult / $6 youth 4–12 ($11/$7 w/ 4K Planetarium)",
-      "note": "Right in Alamogordo before driving to Carlsbad Caverns! Open Thu Dec 31 (10 AM–5 PM; closed Tue & Jan 1). Features a real Moon rock, Sonic Wind rocket sled, and 4K dome planetarium.",
+      "note": "Right in Alamogordo. Open Thu Dec 31 (10 AM–5 PM) but closed Jan 1, so it only fits on the White Sands day, and only if you skip Tucson/Mesilla stops to arrive before 5 PM. Features a real Moon rock, Sonic Wind rocket sled, and 4K dome planetarium.",
       "photoKey": "whitesands",
       "description": "Perched on the foothills overlooking the Tularosa Basin, this five-story gold-glass museum celebrates New Mexico's spaceflight heritage with real rockets, a Lunar sample, astronaut Ham's memorial, and a 4K dome theater.",
       "highlights": [
@@ -2126,7 +2158,7 @@
         "4K Dome Planetarium shows",
         "Overlooks White Sands basin"
       ],
-      "bestTime": "Right at 10:00 AM opening on Dec 31 before heading east to Carlsbad Caverns.",
+      "bestTime": "Right at 10:00 AM opening or by 3:30 PM on Dec 31 (closed Jan 1).",
       "youtubeId": "8XhIGl3QAxY",
       "youtubeStart": 0,
       "youtubeTitle": "New Mexico Museum of Space History 2026 | Alamogordo NM",
@@ -2158,7 +2190,7 @@
     },
     {
       "id": "d9-return",
-      "day": 9,
+      "day": 10,
       "order": 1,
       "timeSlot": "Morning",
       "durationHours": 0.5,
@@ -2173,9 +2205,9 @@
       "coveredByATB": false,
       "active": true,
       "priceNote": "Free highway leg",
-      "note": "Depart by 9 AM to arrive home comfortably before evening on Jan 1.",
+      "note": "Depart by 9 AM to arrive home comfortably before evening on Sat Jan 2.",
       "photoKey": "westtexas",
-      "description": "An easy, wide-open New Year's Day drive east across the Permian Basin and West Texas plains back to Valley Ranch / Irving. Stop in Midland or Abilene for coffee and lunch to arrive home before dark.",
+      "description": "An easy, wide-open Saturday drive east across the Permian Basin and West Texas plains back to Valley Ranch / Irving. Stop in Midland or Abilene for coffee and lunch to arrive home before dark.",
       "highlights": [
         "456 mi · ~7 hr 15 min",
         "Smooth I-20 eastbound",
@@ -3699,7 +3731,7 @@
     },
     {
       "id": "d7-sabino",
-      "day": 7,
+      "day": 8,
       "order": 8,
       "timeSlot": "Morning",
       "durationHours": 2,
@@ -3750,7 +3782,7 @@
     },
     {
       "id": "d7-sanxavier",
-      "day": 7,
+      "day": 8,
       "order": 9,
       "timeSlot": "Morning",
       "durationHours": 1,
@@ -3800,7 +3832,7 @@
     },
     {
       "id": "d7-lcmuseum",
-      "day": 7,
+      "day": 8,
       "order": 10,
       "timeSlot": "Afternoon",
       "durationHours": 1.25,
@@ -3851,7 +3883,7 @@
     },
     {
       "id": "d8-oliverlee",
-      "day": 8,
+      "day": 9,
       "order": 4,
       "timeSlot": "Morning",
       "durationHours": 1.5,
@@ -3903,7 +3935,7 @@
     },
     {
       "id": "d8-toytrain",
-      "day": 8,
+      "day": 9,
       "order": 5,
       "timeSlot": "Morning",
       "durationHours": 1,
@@ -3916,7 +3948,7 @@
       "coveredByATB": false,
       "active": false,
       "priceNote": "≈ $8 museum + ride combo (older price) — confirm",
-      "note": "Hours are limited and not confirmed for Dec 31; check ahead. A narrow-gauge mini-train circles Alameda Park.",
+      "note": "Hours are limited and not confirmed for Jan 1; check ahead. A narrow-gauge mini-train circles Alameda Park.",
       "photoKey": "carlsbad",
       "description": "A restored 1898 depot full of toy trains and railroad memorabilia, with a miniature train ride through Alameda Park.",
       "highlights": [
@@ -3953,7 +3985,7 @@
     },
     {
       "id": "d8-livingdesert",
-      "day": 8,
+      "day": 9,
       "order": 6,
       "timeSlot": "Afternoon",
       "durationHours": 2,
@@ -3966,7 +3998,7 @@
       "coveredByATB": false,
       "active": false,
       "priceNote": "≈ $5 adult / $3 youth — confirm",
-      "note": "Native Chihuahuan Desert animals including Mexican wolves and black bears, plus a cactus garden. Mostly outdoor; dress warm. Hours not confirmed for Dec 31.",
+      "note": "Native Chihuahuan Desert animals including Mexican wolves and black bears, plus a cactus garden. Mostly outdoor; dress warm. Hours not confirmed for Jan 1.",
       "photoKey": "carlsbad",
       "description": "A state park zoo and garden showcasing Chihuahuan Desert wildlife and plants on a 1.3-mile loop with views over Carlsbad.",
       "highlights": [
@@ -4004,7 +4036,7 @@
     },
     {
       "id": "d8-pecos",
-      "day": 8,
+      "day": 9,
       "order": 7,
       "timeSlot": "Evening",
       "durationHours": 1.5,
@@ -4017,13 +4049,13 @@
       "coveredByATB": false,
       "active": false,
       "priceNote": "≈ $20 per person — not confirmed; boats sell out, book early",
-      "note": "A ~45-minute boat ride past lit homes and docks along the Pecos River, usually leaving at 6 PM. The 2026 season end date isn't confirmed (some sources say Dec 30, others Dec 31) — verify before counting on New Year's Eve.",
+      "note": "A ~45-minute boat ride past lit homes and docks along the Pecos River, usually leaving at 6 PM. Sources say the 2026 season ends Dec 30 or 31, so it has probably finished by your Jan 1 arrival — only worth planning if you confirm it is still running.",
       "photoKey": "carlsbad",
       "description": "A New Mexico holiday tradition: glide down the Pecos in a covered boat as homes and yards along the riverbank glow with lights and displays.",
       "highlights": [
         "Holiday lights from the water",
         "Family tradition",
-        "New Year's Eve option"
+        "Likely ended by Jan 1"
       ],
       "bestTime": "Evening.",
       "youtubeId": "",
@@ -4055,7 +4087,7 @@
     },
     {
       "id": "d9-odessameteor",
-      "day": 9,
+      "day": 10,
       "order": 2,
       "timeSlot": "Afternoon",
       "durationHours": 0.75,
@@ -4068,7 +4100,7 @@
       "coveredByATB": false,
       "active": false,
       "priceNote": "Free (donations welcome)",
-      "note": "A short walking trail into a 550-ft-wide impact crater, about 10 miles west of Odessa. The small museum is open Tue–Sat 10–5, so it may be closed on New Year's Day; the crater trail is outdoors.",
+      "note": "A short walking trail into a 550-ft-wide impact crater, about 10 miles west of Odessa. The small museum is open Tue–Sat 10–5, and you pass on Saturday, so it should be open; the crater trail is outdoors.",
       "photoKey": "westtexas",
       "description": "The second-largest meteorite crater in the US, formed about 63,000 years ago. A short trail loops through the crater floor.",
       "highlights": [
@@ -4105,7 +4137,7 @@
     },
     {
       "id": "d9-petroleum",
-      "day": 9,
+      "day": 10,
       "order": 3,
       "timeSlot": "Afternoon",
       "durationHours": 1.5,
@@ -4118,7 +4150,7 @@
       "coveredByATB": false,
       "active": false,
       "priceNote": "$12 adult / $8 youth (12–17) · 5 & under free",
-      "note": "Mon–Sat 10–5, Sun 2–5. Likely closed on New Year's Day — confirm before planning a stop. Sits right on I-20.",
+      "note": "Mon–Sat 10–5, Sun 2–5. Open Saturday Jan 2 — confirm hours. Sits right on I-20.",
       "photoKey": "westtexas",
       "description": "A giant museum of oil-patch history with the world's largest collection of antique oil rigs, a walk-through oil-boom town, and a kids' exploration area.",
       "highlights": [
@@ -4142,9 +4174,7 @@
       "bestEnd": 900,
       "hoursLabel": "Mon–Sat 10 AM–5 PM, Sun 2–5 PM",
       "bestWindowLabel": "11:00 AM–3:00 PM",
-      "closedDates": [
-        "2027-01-01"
-      ],
+      "closedDates": [],
       "weatherProfile": "indoor",
       "tags": [
         "kids",
@@ -4158,7 +4188,7 @@
     },
     {
       "id": "d9-bigspring",
-      "day": 9,
+      "day": 10,
       "order": 4,
       "timeSlot": "Afternoon",
       "durationHours": 1,
@@ -4309,7 +4339,7 @@
     },
     {
       "id": "sc7-gatespass",
-      "day": 7,
+      "day": 8,
       "name": "Gates Pass",
       "road": "Gates Pass Rd",
       "from": "Speedway Blvd, Tucson",
@@ -4323,7 +4353,7 @@
     },
     {
       "id": "sc7-texascanyon",
-      "day": 7,
+      "day": 8,
       "name": "Texas Canyon Boulder Fields",
       "road": "I-10 E",
       "from": "Benson, AZ",
@@ -4337,7 +4367,7 @@
     },
     {
       "id": "sc7-sanaugustin",
-      "day": 7,
+      "day": 8,
       "name": "San Augustin Pass & Organ Mountains",
       "road": "US-70 E",
       "from": "Las Cruces, NM",
@@ -4351,7 +4381,7 @@
     },
     {
       "id": "sc8-cloudcroft",
-      "day": 8,
+      "day": 9,
       "name": "Sacramento Mountains Climb to Cloudcroft",
       "road": "US-82 E",
       "from": "Alamogordo, NM",
@@ -4365,7 +4395,7 @@
     },
     {
       "id": "sc8-elcapitan",
-      "day": 8,
+      "day": 9,
       "name": "El Capitan Approach",
       "road": "US-62/180 W",
       "from": "Whites City, NM",
@@ -4498,33 +4528,17 @@
       "id": "ev-carlsbadpecos",
       "region": "nm",
       "days": [
-        8
+        9
       ],
-      "name": "Christmas on the Pecos",
+      "name": "Christmas on the Pecos (likely over by Jan 1)",
       "city": "Carlsbad, NM",
-      "kind": "lights",
+      "kind": "notice",
       "when": "Nov 28 – Dec 30/31 · boats ~6 PM (closed Dec 24 & 25)",
       "cost": "≈ $20 per person (unconfirmed)",
       "status": "verify",
-      "desc": "A ~45-minute covered-boat ride past lit homes and docks along the Pecos River, plus a small Pecos Express train. Sources disagree on the 2026 end date (Dec 30 vs Dec 31) — confirm before relying on New Year's Eve. Boats sell out on weekends. Departs Pecos River Village, 711 Muscatel Ave.",
+      "desc": "This Carlsbad boat-ride lights show is listed to end Dec 30 or 31, so it will probably be finished when you arrive on Jan 1. Check the Pecos River Village schedule if you want to try.",
       "url": "https://www.newmexico.org/events/winter-events/christmas-on-the-pecos",
       "urlLabel": "NM Tourism"
-    },
-    {
-      "id": "ev-nyecarlsbad",
-      "region": "nm",
-      "days": [
-        8
-      ],
-      "name": "Carlsbad New Year's Eve Fireworks",
-      "city": "Carlsbad, NM",
-      "kind": "festival",
-      "when": "Thu Dec 31 · around midnight",
-      "cost": "Free",
-      "status": "verify",
-      "desc": "An older New Mexico tourism listing mentions fireworks over Carlsbad on New Year's Eve; no 2026 schedule found. Ask your hotel or check the Visit Carlsbad events page.",
-      "url": "https://visitcarlsbad.com/blog/welcome-the-new-year-in-carlsbad-2025",
-      "urlLabel": "Visit Carlsbad (2025 guide)"
     },
     {
       "id": "ev-chiledrop",
@@ -4538,41 +4552,9 @@
       "when": "Thu Dec 31 · evening to ~12:30 AM (start time unconfirmed)",
       "cost": "Free",
       "status": "tradition",
-      "desc": "A giant glowing chile pepper is lowered at midnight in downtown Las Cruces, with food, music and vendors. It's ~65 miles back west of Alamogordo, so only works if you spend New Year's Eve in Las Cruces instead of Carlsbad.",
+      "desc": "A giant glowing chile pepper is lowered at midnight in downtown Las Cruces, with food, music and vendors. Las Cruces is ~65 miles west of Alamogordo, so book your Dec 31 hotel in Las Cruces to make it.",
       "url": "https://www.visitlascruces.com/events/annual-events-festivals/las-cruces-chile-drop/",
       "urlLabel": "Visit Las Cruces"
-    },
-    {
-      "id": "ev-nonm",
-      "region": "nm",
-      "days": [
-        7
-      ],
-      "name": "Tucson / Las Cruces / Alamogordo: No Dec 30 Festival Found",
-      "city": "Dec 30 route",
-      "kind": "notice",
-      "when": "Wed Dec 30",
-      "cost": "",
-      "status": "confirmed",
-      "desc": "No confirmed festival or cultural event turned up for Dec 30 on this leg. Tucson's Winterhaven Festival of Lights ended Dec 26. Mesilla's luminarias are a Christmas Eve tradition (already past). Stick with the stops, or check Mesilla Plaza and White Sands for ranger programs.",
-      "url": "",
-      "urlLabel": ""
-    },
-    {
-      "id": "ev-cottonbowl",
-      "region": "nm",
-      "days": [
-        9
-      ],
-      "name": "Goodyear Cotton Bowl Classic",
-      "city": "Arlington, TX (DFW)",
-      "kind": "sports",
-      "when": "Fri Jan 1, 2027 · 11:00 AM, AT&T Stadium",
-      "cost": "Ticketed",
-      "status": "confirmed",
-      "desc": "A College Football Playoff 'New Year's Six' game at AT&T Stadium. Teams not confirmed. Expect heavy traffic on I-20/I-30 around Arlington mid-morning and mid-afternoon on your drive home.",
-      "url": "https://www.visitdallas.com/events/goodyear-cotton-bowl-classic-2",
-      "urlLabel": "Visit Dallas"
     },
     {
       "id": "ev-firstday",
@@ -4586,7 +4568,7 @@
       "when": "Fri Jan 1, 2027",
       "cost": "Typically free with park entry",
       "status": "verify",
-      "desc": "State parks nationwide host guided 'First Day Hikes' on Jan 1. Not confirmed for a specific West Texas park — check Texas Parks & Wildlife before relying on it.",
+      "desc": "State parks nationwide host guided 'First Day Hikes' on Jan 1. Not confirmed for any park near Carlsbad (for example Brantley Lake State Park) — check New Mexico State Parks before relying on it.",
       "url": "",
       "urlLabel": ""
     },
@@ -5507,7 +5489,7 @@
         -104.4437
       ],
       "cost": "Covered by the America the Beautiful pass",
-      "desc": "Walk the Big Room and Natural Entrance trail underground. Timed-entry reservations are common; check the NPS site for Dec 31 hours.",
+      "desc": "Walk the Big Room and Natural Entrance trail underground. Timed-entry reservations are common; check the NPS site for Jan 1 hours.",
       "status": "verify",
       "adultPrice": 0,
       "youthPrice": 0,
@@ -5519,7 +5501,7 @@
       "alsoStop": "d8-carlsbad",
       "timeSlot": "Morning",
       "weatherProfile": "indoor",
-      "alsoDay": 8,
+      "alsoDay": 9,
       "mapsQuery": "Carlsbad Caverns National Park, NM",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carlsbad%20Caverns%20National%20Park%2C%20NM",
       "photo": "d8-carlsbad.jpg",
@@ -5548,7 +5530,7 @@
       "alsoStop": "d7-whitesands",
       "timeSlot": "Morning",
       "weatherProfile": "outdoor_scenic",
-      "alsoDay": 7,
+      "alsoDay": 8,
       "mapsQuery": "White Sands National Park, NM",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=White%20Sands%20National%20Park%2C%20NM",
       "photo": "d7-whitesands.jpg",
@@ -5612,6 +5594,378 @@
       "photo": "adv-ojo.jpg",
       "photoCredit": "Tworiverflyfisher · CC BY-SA 3.0 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:Evening_at_Ojo_Caliente_Mineral_Springs_1.JPG"
+    },
+    {
+      "id": "adv-rng-benavery",
+      "name": "Ben Avery Shooting Facility (rifle & pistol)",
+      "kind": "range",
+      "place": "North Phoenix, AZ",
+      "coords": [
+        33.83,
+        -112.15
+      ],
+      "cost": "≈ $7 per adult for 1.5 hrs (older listing; $7–12 on another page)",
+      "desc": "Arizona Game & Fish's big public outdoor facility with rifle and pistol bays. Reservations are recommended (623-582-8313). Hours listed: Monday closed, closes at 1 PM on Dec 24 and 3 PM on Dec 31, and closed Dec 25 and Jan 1. Outdoor public ranges rarely rent guns — a rental fee line exists but its prices weren't confirmed.",
+      "status": "winter",
+      "adultPrice": 7,
+      "youthPrice": null,
+      "durationHours": 2,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "Closed Mon, Dec 25 & Jan 1 (per an undated hours page).",
+      "url": "https://www.azgfd.com/?p=1882",
+      "urlLabel": "AZ Game & Fish fees",
+      "alsoStop": null,
+      "timeSlot": "Morning",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "Ben Avery Shooting Facility (rifle & pistol), North Phoenix, AZ",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ben%20Avery%20Shooting%20Facility%20%28rifle%20%26%20pistol%29%2C%20North%20Phoenix%2C%20AZ",
+      "photo": "adv-rng-benavery.jpg",
+      "photoCredit": "Visitor7 · CC BY-SA 3.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Ben_Avery_Shooting_Facility-4.jpg"
+    },
+    {
+      "id": "adv-rng-blm-phx",
+      "name": "BLM Phoenix-Area Recreational Shooting Sites",
+      "kind": "range",
+      "place": "North & west of Phoenix, AZ",
+      "coords": [
+        33.75,
+        -112.2
+      ],
+      "cost": "Fee not confirmed — bring your own gun, targets and a cleanup bag",
+      "desc": "Undeveloped public-land shooting areas with no staff or rentals. The BLM page lists each site's location and rules. Cleanup rules, fire restrictions and closures apply; State Trust land is never open to target shooting.",
+      "status": "verify",
+      "adultPrice": null,
+      "youthPrice": null,
+      "durationHours": 2,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "Year-round; check fire/closure notices.",
+      "url": "https://www.blm.gov/programs/recreation/recreation-activities/arizona/recreational-shooting/phoenix-sites",
+      "urlLabel": "BLM Phoenix sites",
+      "alsoStop": null,
+      "timeSlot": "Morning",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "BLM Phoenix-Area Recreational Shooting Sites, North & west of Phoenix, AZ",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=BLM%20Phoenix-Area%20Recreational%20Shooting%20Sites%2C%20North%20%26%20west%20of%20Phoenix%2C%20AZ"
+    },
+    {
+      "id": "adv-rng-redmountain",
+      "name": "Red Mountain Trap & Skeet",
+      "kind": "range",
+      "place": "Scottsdale / Mesa, AZ",
+      "coords": [
+        33.5,
+        -111.83
+      ],
+      "cost": "Price not confirmed",
+      "desc": "Public outdoor trap and skeet. A directory lists it without rental details — call first for hours and shell/gun rules.",
+      "status": "verify",
+      "adultPrice": null,
+      "youthPrice": null,
+      "durationHours": 1.5,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "",
+      "url": "https://www.google.com/search?q=Red%20Mountain%20Trap%20%26%20Skeet%20Arizona%20official%20site",
+      "urlLabel": "Search for official site",
+      "alsoStop": null,
+      "timeSlot": "Morning",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "Red Mountain Trap & Skeet, Scottsdale / Mesa, AZ",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Red%20Mountain%20Trap%20%26%20Skeet%2C%20Scottsdale%20/%20Mesa%2C%20AZ",
+      "urlIsSearch": true
+    },
+    {
+      "id": "adv-rng-naz",
+      "name": "Northern Arizona Shooting Range (Winona exit, I-40)",
+      "kind": "range",
+      "place": "~20 mi east of Flagstaff, AZ",
+      "coords": [
+        35.19,
+        -111.45
+      ],
+      "cost": "Day-use fee + waiver (amount not found)",
+      "desc": "Game & Fish–owned, club-run rifle/pistol range. Third-party listings say public days are typically Fri–Sat in winter with seasonal hours that don't fully agree — confirm before driving out. It's the only designated range I found near Sedona/Flagstaff; Coconino National Forest also allows dispersed target shooting with strict rules and year-round fire restrictions around Flagstaff and Sedona.",
+      "status": "winter",
+      "adultPrice": null,
+      "youthPrice": null,
+      "durationHours": 2,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "Public days limited in winter.",
+      "url": "https://www.google.com/search?q=Northern%20Arizona%20Shooting%20Range%20Flagstaff%20AZ%20official%20site",
+      "urlLabel": "Search for official site",
+      "alsoStop": null,
+      "timeSlot": "Morning",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "Northern Arizona Shooting Range (Winona exit, I-40), ~20 mi east of Flagstaff, AZ",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Northern%20Arizona%20Shooting%20Range%20%28Winona%20exit%2C%20I-40%29%2C%20~20%20mi%20east%20of%20Flagstaff%2C%20AZ",
+      "urlIsSearch": true
+    },
+    {
+      "id": "adv-rng-tmp",
+      "name": "Tucson Mountain Park Rifle & Pistol Range",
+      "kind": "range",
+      "place": "Tucson, AZ",
+      "coords": [
+        32.22,
+        -111.11
+      ],
+      "cost": "≈ $8 day pass (dated reviewer figure)",
+      "desc": "Pima County's range west of Tucson. A listing says it closed for repairs after monsoon storm damage, so confirm it has reopened. It's near your Dec 31 drive east.",
+      "status": "winter",
+      "adultPrice": 8,
+      "youthPrice": null,
+      "durationHours": 2,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "Possibly closed for storm repairs.",
+      "url": "https://www.visitarizona.com/directory/pima-county-shooting-sports",
+      "urlLabel": "Pima County shooting sports",
+      "alsoStop": null,
+      "timeSlot": "Morning",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "Tucson Mountain Park Rifle & Pistol Range, Tucson, AZ",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tucson%20Mountain%20Park%20Rifle%20%26%20Pistol%20Range%2C%20Tucson%2C%20AZ"
+    },
+    {
+      "id": "adv-rng-pima-se",
+      "name": "Southeast Regional Park Shooting Range (Pima County)",
+      "kind": "range",
+      "place": "Tucson, AZ",
+      "coords": [
+        32.03,
+        -110.7
+      ],
+      "cost": "Fees not found",
+      "desc": "County range with short- and long-range lanes. Ask Pima County Parks for current fees, hours and holiday closures.",
+      "status": "verify",
+      "adultPrice": null,
+      "youthPrice": null,
+      "durationHours": 2,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "",
+      "url": "https://www.visitarizona.com/directory/pima-county-shooting-sports",
+      "urlLabel": "Pima County shooting sports",
+      "alsoStop": null,
+      "timeSlot": "Morning",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "Southeast Regional Park Shooting Range (Pima County), Tucson, AZ",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Southeast%20Regional%20Park%20Shooting%20Range%20%28Pima%20County%29%2C%20Tucson%2C%20AZ"
+    },
+    {
+      "id": "adv-rng-abq",
+      "name": "Albuquerque Shooting Range Park",
+      "kind": "range",
+      "place": "Albuquerque, NM",
+      "coords": [
+        35.2,
+        -106.77
+      ],
+      "cost": "$8 adult · $7 junior (15 & under) / senior 62+; skeet $5.50 per round",
+      "desc": "City-run outdoor target range open Wed–Sun, gate at 9 AM, last relay at 4:30 PM, first come first served. Closed Dec 25 and Jan 1, so it doesn't fit your Dec 25 drive through town. Cards only. Sig Sauer P320 pistols are currently barred. Santa Fe has no confirmed public range, so this is the nearest confirmed one (~1 hr).",
+      "status": "winter",
+      "adultPrice": 8,
+      "youthPrice": 7,
+      "durationHours": 2,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "Wed–Sun only; closed Dec 25 & Jan 1.",
+      "url": "https://www.cabq.gov/parksandrecreation/open-space/facilities/shooting-range-park/shooting-range-park-fees",
+      "urlLabel": "Albuquerque city range fees",
+      "alsoStop": null,
+      "timeSlot": "Morning",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "Albuquerque Shooting Range Park, Albuquerque, NM",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Albuquerque%20Shooting%20Range%20Park%2C%20Albuquerque%2C%20NM"
+    },
+    {
+      "id": "adv-rng-amarillo-city",
+      "name": "Amarillo Shooting Complex (city range)",
+      "kind": "range",
+      "place": "Amarillo, TX",
+      "coords": [
+        35.22,
+        -101.83
+      ],
+      "cost": "Day fee not found; all shooters must pass a free safety test first",
+      "desc": "City-run outdoor range at 16700 Bezner Road. It sits on your Dec 24 route, but Christmas Eve hours weren't confirmed — call before detouring.",
+      "status": "verify",
+      "adultPrice": null,
+      "youthPrice": null,
+      "durationHours": 2,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "Christmas Eve hours unconfirmed.",
+      "url": "https://www.amarillopolice.org/amarillo-shooting-range",
+      "urlLabel": "Amarillo range page",
+      "alsoStop": null,
+      "timeSlot": "Morning",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "Amarillo Shooting Complex, 16700 Bezner Rd, Amarillo, TX",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amarillo%20Shooting%20Complex%2C%2016700%20Bezner%20Rd%2C%20Amarillo%2C%20TX"
+    },
+    {
+      "id": "adv-rng-amarillo-gc",
+      "name": "Amarillo Gun Club (shotgun sports)",
+      "kind": "range",
+      "place": "4521 S Osage St, Amarillo, TX",
+      "coords": [
+        35.17,
+        -101.88
+      ],
+      "cost": "Non-member day rates apply (amount not found)",
+      "desc": "A private club that welcomes non-member day visitors for shotgun sports after a waiver. Phone 806-679-2326; Tuesday listed 9 AM–7 PM, other days not found.",
+      "status": "verify",
+      "adultPrice": null,
+      "youthPrice": null,
+      "durationHours": 1.5,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "",
+      "url": "https://www.google.com/search?q=Amarillo%20Gun%20Club%20Texas%20official%20site",
+      "urlLabel": "Search for official site",
+      "alsoStop": null,
+      "timeSlot": "Morning",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "Amarillo Gun Club, 4521 S Osage St, Amarillo, TX",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amarillo%20Gun%20Club%2C%204521%20S%20Osage%20St%2C%20Amarillo%2C%20TX",
+      "urlIsSearch": true
+    },
+    {
+      "id": "adv-rng-butterfield",
+      "name": "Butterfield Trail Shooting Range",
+      "kind": "range",
+      "place": "Las Cruces, NM (I-10 exit 127)",
+      "coords": [
+        32.33,
+        -106.95
+      ],
+      "cost": "Fees not found (city range)",
+      "desc": "City-run public range west of Las Cruces, open daily sunrise to sunset — except Thursdays, when it's closed until 3 PM for maintenance. Dec 31 is a Thursday, so only the late afternoon works on the day you pass through.",
+      "status": "winter",
+      "adultPrice": null,
+      "youthPrice": null,
+      "durationHours": 2,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "Thursdays closed until 3 PM.",
+      "url": "https://www.meetlascruces.com/Butterfield-Shooting-Range.html",
+      "urlLabel": "Meet Las Cruces",
+      "alsoStop": null,
+      "timeSlot": "Afternoon",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "Butterfield Trail Shooting Range, Las Cruces, NM (I-10 exit 127)",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Butterfield%20Trail%20Shooting%20Range%2C%20Las%20Cruces%2C%20NM%20%28I-10%20exit%20127%29"
+    },
+    {
+      "id": "adv-rng-alamogordo",
+      "name": "Sydney Paul Gordon Range (Otero County)",
+      "kind": "range",
+      "place": "Alamogordo, NM",
+      "coords": [
+        32.9,
+        -105.96
+      ],
+      "cost": "Fees not found",
+      "desc": "Reported (forum source, unverified) to have 200- and 300-yard rifle lanes, a 50-yard pistol range and an archery range at 19 Rockcliff Rd. Confirm with Otero County before going.",
+      "status": "verify",
+      "adultPrice": null,
+      "youthPrice": null,
+      "durationHours": 2,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "",
+      "url": "https://www.google.com/search?q=Sydney%20Paul%20Gordon%20shooting%20range%20Alamogordo%20NM%20official%20site",
+      "urlLabel": "Search for official site",
+      "alsoStop": null,
+      "timeSlot": "Morning",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "19 Rockcliff Rd, Alamogordo, NM",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=19%20Rockcliff%20Rd%2C%20Alamogordo%2C%20NM",
+      "urlIsSearch": true
+    },
+    {
+      "id": "adv-rng-carlsbad",
+      "name": "City of Carlsbad Shooting Range",
+      "kind": "range",
+      "place": "314 N Happy Valley Rd, Carlsbad, NM",
+      "coords": [
+        32.43,
+        -104.28
+      ],
+      "cost": "Free per an older local news item",
+      "desc": "City-managed public range with rifle, handgun, trap/skeet and silhouette areas, reported open seven days a week. Jan 1 hours weren't confirmed — call 575-887-1191 (city listing) first.",
+      "status": "verify",
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "durationHours": 2,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "Jan 1 hours unconfirmed.",
+      "url": "https://cityofcarlsbadnm.com/shooting-range-committee",
+      "urlLabel": "City of Carlsbad",
+      "alsoStop": null,
+      "timeSlot": "Morning",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "Carlsbad Shooting Range, 314 N Happy Valley Rd, Carlsbad, NM",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carlsbad%20Shooting%20Range%2C%20314%20N%20Happy%20Valley%20Rd%2C%20Carlsbad%2C%20NM"
+    },
+    {
+      "id": "adv-rng-midland",
+      "name": "Midland Shooters Association (rifle & pistol / shotgun)",
+      "kind": "range",
+      "place": "Midland, TX",
+      "coords": [
+        32.0,
+        -102.08
+      ],
+      "cost": "Public/day access and fees not confirmed",
+      "desc": "Two outdoor sites: a rifle & pistol range ~5 mi south of I-20 and a shotgun range between Midland and Odessa (clubhouse Wed–Sun). It may be membership-only — ask before the Saturday drive home.",
+      "status": "verify",
+      "adultPrice": null,
+      "youthPrice": null,
+      "durationHours": 2,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "Check public-access rules.",
+      "url": "https://msa10.wildapricot.org/page-1850533",
+      "urlLabel": "Midland Shooters Association",
+      "alsoStop": null,
+      "timeSlot": "Afternoon",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "Midland Shooters Association (rifle & pistol / shotgun), Midland, TX",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Midland%20Shooters%20Association%20%28rifle%20%26%20pistol%20/%20shotgun%29%2C%20Midland%2C%20TX"
+    },
+    {
+      "id": "adv-rng-odessa",
+      "name": "Odessa Area Outdoor Gun Range",
+      "kind": "range",
+      "place": "~13 mi west of Odessa, TX",
+      "coords": [
+        31.87,
+        -102.55
+      ],
+      "cost": "≈ $15–$20 day pass (low-quality source — verify)",
+      "desc": "Listed open 7 AM–9 PM daily and right along your I-20 return. Phone (432) 352-3496 per the listing.",
+      "status": "verify",
+      "adultPrice": null,
+      "youthPrice": null,
+      "durationHours": 1.5,
+      "kids": "Adults and older teens — check each range's age and supervision rules; bring valid photo ID.",
+      "season": "Hours/prices from a directory.",
+      "url": "https://www.google.com/search?q=Odessa%20Area%20Outdoor%20Gun%20Range%20Texas%20official%20site",
+      "urlLabel": "Search for official site",
+      "alsoStop": null,
+      "timeSlot": "Afternoon",
+      "weatherProfile": "outdoor_scenic",
+      "alsoDay": null,
+      "mapsQuery": "Odessa Area Outdoor Gun Range, ~13 mi west of Odessa, TX",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Odessa%20Area%20Outdoor%20Gun%20Range%2C%20~13%20mi%20west%20of%20Odessa%2C%20TX",
+      "urlIsSearch": true
     }
   ],
   "adventureKinds": {
@@ -5646,6 +6000,10 @@
     "soak": {
       "icon": "♨️",
       "label": "Hot springs"
+    },
+    "range": {
+      "icon": "🎯",
+      "label": "Shooting ranges"
     }
   }
 }

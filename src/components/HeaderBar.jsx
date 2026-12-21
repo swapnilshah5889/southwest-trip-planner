@@ -27,7 +27,7 @@ export default function HeaderBar({ meta, budget, onOpenJson, days = [], selecte
               {meta.title}
             </h1>
             <p className="text-xs text-slate-500 font-medium">
-              Dec 24 – Jan 1 · {meta.totalDays} Days
+              {meta.dateRangeLabel || 'Dec 24 – Jan 2'} · {meta.totalDays} Days
               <span className="hidden md:inline">
                 {' '}· {budget.paidHotelNights} Hotel Nights + {meta.freePhoenixNights} Free Nights in Phoenix
               </span>
