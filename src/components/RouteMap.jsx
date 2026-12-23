@@ -6,7 +6,7 @@ import { Map as MapIcon } from 'lucide-react';
 const MIN_LON = -113.4;
 const MAX_LON = -95.8;
 const MIN_LAT = 31.0;
-const MAX_LAT = 36.6;
+const MAX_LAT = 37.2;
 const WIDTH = 760;
 const HEIGHT = 320;
 const PAD_X = 44;
@@ -33,15 +33,17 @@ const STATE_BORDERS = [
 ];
 
 const MAP_NODES = [
-  { id: 'dallas', label: 'Dallas/Irving', days: [1, 9], dir: 'outbound', coords: [32.7938, -96.7659], dy: -13 },
+  { id: 'dallas', label: 'Dallas/Irving', days: [1, 10], dir: 'outbound', coords: [32.7938, -96.7659], dy: -13 },
   { id: 'amarillo', label: 'Amarillo', days: [1], dir: 'outbound', coords: [35.2220, -101.8313], dy: -12 },
   { id: 'santafe', label: 'Santa Fe', days: [1], dir: 'outbound', coords: [35.6667, -105.9667], dy: -12 },
   { id: 'abq', label: 'Albuquerque', days: [2], dir: 'outbound', coords: [35.1167, -106.6167], dy: 17 },
-  { id: 'sedona', label: 'Sedona', days: [4], dir: 'base', coords: [34.8697, -111.7610], dy: -12 },
-  { id: 'phoenix', label: 'Phoenix (Base)', days: [2, 3, 5, 6], dir: 'base', coords: [33.4484, -112.0740], dy: 17 },
-  { id: 'tucson', label: 'Saguaro NP', days: [7], dir: 'return', coords: [32.1558, -110.8777], dy: 17 },
-  { id: 'whitesands', label: 'White Sands', days: [7], dir: 'return', coords: [32.7800, -106.1700], dy: 17 },
-  { id: 'carlsbad', label: 'Carlsbad', days: [8], dir: 'return', coords: [32.1754, -104.4440], dy: 17 },
+  { id: 'grandcanyon', label: 'Grand Canyon', days: [4], dir: 'base', coords: [36.0544, -112.1401], dy: -12 },
+  { id: 'page', label: 'Page (Antelope)', days: [5], dir: 'base', coords: [36.9147, -111.4558], dy: -12 },
+  { id: 'sedona', label: 'Sedona', days: [4], dir: 'base', coords: [34.8697, -111.7610], dy: 17 },
+  { id: 'phoenix', label: 'Phoenix (Base)', days: [2, 3, 6, 7], dir: 'base', coords: [33.4484, -112.0740], dy: 17 },
+  { id: 'tucson', label: 'Saguaro NP', days: [8], dir: 'return', coords: [32.1558, -110.8777], dy: 17 },
+  { id: 'whitesands', label: 'White Sands', days: [8], dir: 'return', coords: [32.7800, -106.1700], dy: 17 },
+  { id: 'carlsbad', label: 'Carlsbad', days: [9], dir: 'return', coords: [32.1754, -104.4440], dy: 17 },
 ];
 
 export default function RouteMap({ days, selectedDay, onSelectDay }) {
