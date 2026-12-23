@@ -1,4 +1,4 @@
-import React, { useId, useState } from 'react';
+import React, { useEffect, useId, useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 
 const isMobileViewport = () =>
@@ -12,6 +12,7 @@ const isMobileViewport = () =>
  * The body stays mounted (just hidden) so child state, like a selected hour, survives.
  */
 export default function Collapsible({
+  id,
   title,
   icon = null,
   summary = null,
@@ -30,8 +31,16 @@ export default function Collapsible({
   );
   const bodyId = useId();
 
+  // Lets the jump bar open a collapsed section before scrolling to it.
+  useEffect(() => {
+    if (!id) return undefined;
+    const onOpen = (e) => { if (e.detail === id) setOpen(true); };
+    window.addEventListener('trip:open-section', onOpen);
+    return () => window.removeEventListener('trip:open-section', onOpen);
+  }, [id]);
+
   return (
-    <div className={className}>
+    <div id={id} className={`${className} ${id ? 'scroll-mt-44' : ''}`}>
       <div className={`flex items-center justify-between gap-2 ${headerClassName}`}>
         <button
           type="button"

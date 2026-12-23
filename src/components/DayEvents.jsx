@@ -99,6 +99,8 @@ export default function DayEvents({ events = [], dayObj, allDays = [] }) {
   return (
     <section className="bg-white rounded-2xl border border-stone-200 shadow-xs p-4 sm:p-5">
       <Collapsible
+        id="sec-events"
+        defaultOpen={false}
         title={`Festivals & Culture · Day ${dayObj.day} (${dayObj.shortDate})`}
         titleClassName="text-base font-extrabold text-slate-900"
         icon={<CalendarHeart className="w-4 h-4 text-[#c85a32] shrink-0" />}

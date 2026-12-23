@@ -55,6 +55,7 @@ export default function BudgetSidebar({ budget, settings, onUpdateSettings, onCo
 
       <Collapsible
         title="Pass & cost settings"
+        defaultOpen={false}
         summary={settings.passType === 'none' ? 'No pass' : 'Pass on'}
         bodyClassName="space-y-4 mt-2"
       >
@@ -190,7 +191,7 @@ export default function BudgetSidebar({ budget, settings, onUpdateSettings, onCo
       </Collapsible>
 
       {/* Recharts Cost Breakdown */}
-      <Collapsible className="pt-2 border-t border-stone-100" title="Cost Breakdown" bodyClassName="mt-1">
+      <Collapsible className="pt-2 border-t border-stone-100" title="Cost Breakdown" defaultOpen={false} bodyClassName="mt-1">
         <div className="h-44 w-full">
           <ResponsiveContainer width="100%" height="100%">
             <PieChart>

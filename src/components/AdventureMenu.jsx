@@ -21,6 +21,7 @@ const FILTERS = [
   { id: 'hike', label: '🥾 Hikes' },
   { id: 'cave', label: '🦇 Caves' },
   { id: 'soak', label: '♨️ Hot springs' },
+  { id: 'stars', label: '🌌 Stargazing' },
   { id: 'range', label: '🎯 Shooting ranges' },
 ];
 
@@ -31,8 +32,12 @@ function fmtDrive(mins) {
   return m ? `${h}h ${m}m` : `${h}h`;
 }
 
-export default function AdventureMenu({ adventures = [], kinds = {}, dayObj, dayActivities = [], onAddActivity, onSelectDay }) {
+const PAGE = 6;
+
+export default function AdventureMenu({ adventures = [], kinds = {}, moon = [], dayObj, dayActivities = [], onAddActivity, onSelectDay }) {
   const [filter, setFilter] = useState('all');
+  const [limit, setLimit] = useState(PAGE);
+  const [open, setOpen] = useState({});
 
   const rows = useMemo(() => {
     const base = dayObj.coords || dayObj.destCoords;
@@ -49,6 +54,9 @@ export default function AdventureMenu({ adventures = [], kinds = {}, dayObj, day
   });
 
   if (adventures.length === 0) return null;
+
+  const shown = visible.slice(0, limit);
+  const remaining = visible.length - shown.length;
 
   const alreadyAdded = (a) => dayActivities.some((x) => x.custom && x.name === a.name);
 
@@ -95,6 +103,8 @@ export default function AdventureMenu({ adventures = [], kinds = {}, dayObj, day
   return (
     <section className="bg-white rounded-2xl border border-stone-200 shadow-xs p-4 sm:p-5">
       <Collapsible
+        id="sec-adv"
+        defaultOpen={false}
         title="Adventure & Sports Menu · pick any day"
         titleClassName="text-base font-extrabold text-slate-900"
         icon={<Mountain className="w-4 h-4 text-[#c85a32] shrink-0" />}
@@ -116,6 +126,30 @@ export default function AdventureMenu({ adventures = [], kinds = {}, dayObj, day
           </span>
         </div>
 
+        {filter === 'stars' && moon.length > 0 && (
+          <div className="rounded-xl border border-indigo-200 bg-indigo-50/60 p-3 space-y-2">
+            <div className="text-[11px] font-extrabold uppercase text-indigo-900">Moon planner · darkest evenings are Dec 30 – Jan 2</div>
+            <div className="grid grid-cols-5 sm:grid-cols-10 gap-1.5">
+              {moon.map((m) => {
+                const q = { poor: 'bg-rose-100 text-rose-900 border-rose-200', fair: 'bg-amber-100 text-amber-900 border-amber-200', good: 'bg-lime-100 text-lime-900 border-lime-200', best: 'bg-emerald-200 text-emerald-950 border-emerald-300' }[m.quality];
+                const isToday = m.day === dayObj.day;
+                return (
+                  <div key={m.date} className={`rounded-lg border px-1.5 py-1 text-center leading-tight ${q} ${isToday ? 'ring-2 ring-indigo-600' : ''}`}>
+                    <div className="text-[9px] font-bold">Day {m.day}</div>
+                    <div className="text-sm font-extrabold">{m.illum}%</div>
+                    <div className="text-[9px]">up ≈{m.moonrise}</div>
+                  </div>
+                );
+              })}
+            </div>
+            <p className="text-[11px] text-indigo-950 leading-snug">
+              Moon brightness at about 7 PM, and the approximate moonrise (±30 min, my estimate — confirm on timeanddate.com).
+              Before moonrise it&apos;s dark from about 6:50 PM. Dec 27 (Sedona night) is the weakest night; Dec 30 (Phoenix), Dec 31 (Alamogordo) and
+              Jan 1 (Carlsbad) are much darker. Dress for freezing nights and use a red-light flashlight.
+            </p>
+          </div>
+        )}
+
         {filter === 'range' && (
           <div className="flex gap-2 rounded-xl bg-amber-50 border border-amber-200 px-3 py-2 text-[11px] text-amber-950 leading-snug">
             <Info className="w-3.5 h-3.5 shrink-0 mt-0.5 text-amber-700" />
@@ -133,7 +167,7 @@ export default function AdventureMenu({ adventures = [], kinds = {}, dayObj, day
             <button
               key={f.id}
               type="button"
-              onClick={() => setFilter(f.id)}
+              onClick={() => { setFilter(f.id); setLimit(PAGE); }}
               className={`px-2.5 py-1 rounded-full text-[11px] font-bold border transition ${
                 filter === f.id ? 'bg-[#c85a32] text-white border-[#c85a32]' : 'bg-stone-50 text-slate-700 border-stone-200 hover:bg-stone-100'
               }`}
@@ -146,14 +180,14 @@ export default function AdventureMenu({ adventures = [], kinds = {}, dayObj, day
         {visible.length === 0 && <p className="text-xs text-slate-500">Nothing matches this filter near today&apos;s base.</p>}
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-          {visible.map(({ a, leg }) => {
+          {shown.map(({ a, leg }) => {
             const kind = kinds[a.kind] || { icon: '⭐', label: 'Adventure' };
             const st = STATUS[a.status];
             const canAdd = !a.alsoStop && a.adultPrice != null && onAddActivity;
             return (
               <div key={a.id} className="rounded-xl border border-stone-200 bg-white flex flex-col overflow-hidden">
                 {a.photo && (
-                  <div className="relative h-36 bg-stone-200">
+                  <div className="relative h-28 bg-stone-200">
                     <img src={`/media/stops/${a.photo}`} alt={a.name} loading="lazy" className="w-full h-full object-cover" />
                     {a.photoCredit && (
                       <a
@@ -183,7 +217,16 @@ export default function AdventureMenu({ adventures = [], kinds = {}, dayObj, day
                 <h4 className="text-sm font-bold text-slate-900 leading-snug">{a.name}</h4>
                 <p className="text-[11px] font-semibold text-[#9a3412]">{a.place}</p>
                 <p className="text-[11px] font-semibold text-slate-600">💵 {a.cost}</p>
-                <p className="text-xs text-slate-600 leading-relaxed">{a.desc}</p>
+                <p className={`text-xs text-slate-600 leading-relaxed ${open[a.id] ? '' : 'line-clamp-3'}`}>{a.desc}</p>
+                {a.desc && a.desc.length > 150 && (
+                  <button
+                    type="button"
+                    onClick={() => setOpen((o) => ({ ...o, [a.id]: !o[a.id] }))}
+                    className="self-start text-[11px] font-bold text-[#9a3412] hover:underline"
+                  >
+                    {open[a.id] ? 'Show less' : 'Read more'}
+                  </button>
+                )}
                 <div className="text-[11px] text-slate-500 space-y-0.5">
                   {a.kids && <div>👨‍👩‍👧 {a.kids}</div>}
                   {a.season && <div>🗓 {a.season}</div>}
@@ -224,6 +267,15 @@ export default function AdventureMenu({ adventures = [], kinds = {}, dayObj, day
             );
           })}
         </div>
+        {remaining > 0 && (
+          <button
+            type="button"
+            onClick={() => setLimit((n) => n + PAGE)}
+            className="w-full py-2 rounded-xl border border-dashed border-stone-300 text-xs font-bold text-slate-700 hover:bg-stone-50 transition"
+          >
+            Show {Math.min(PAGE, remaining)} more · {remaining} left
+          </button>
+        )}
       </Collapsible>
     </section>
   );

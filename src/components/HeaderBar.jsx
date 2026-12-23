@@ -2,6 +2,19 @@ import React, { useEffect, useRef } from 'react';
 import { Compass, Code2 } from 'lucide-react';
 import { formatMoney } from '../utils/budget';
 
+const JUMPS = [
+  ['sec-map', 'Map'],
+  ['sec-plan', 'Today'],
+  ['sec-stops', 'Stops'],
+  ['sec-events', 'Events'],
+  ['sec-adv', 'Things to do'],
+];
+
+function jumpTo(id) {
+  window.dispatchEvent(new CustomEvent('trip:open-section', { detail: id }));
+  setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+}
+
 const DOT = { outbound: 'bg-[#c85a32]', base: 'bg-amber-500', return: 'bg-[#0f766e]' };
 
 export default function HeaderBar({ meta, budget, onOpenJson, days = [], selectedDay, onSelectDay, weatherByDay = {} }) {
@@ -95,6 +108,23 @@ export default function HeaderBar({ meta, budget, onOpenJson, days = [], selecte
           })}
         </nav>
       </div>
+
+      {/* Jump bar: one tap to any section, opening it if it is collapsed */}
+      <nav aria-label="Jump to section" className="border-t border-stone-100">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-1.5 flex items-center gap-1.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          <span className="hidden sm:inline text-[10px] font-bold uppercase tracking-wider text-slate-400 mr-1">Jump to</span>
+          {JUMPS.map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => jumpTo(id)}
+              className="shrink-0 px-3 py-1 rounded-full text-[11px] font-bold border border-stone-200 bg-stone-50 text-slate-700 hover:bg-[#fff5f0] hover:border-[#f5c7b4] hover:text-[#9a3412] transition"
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      </nav>
     </header>
   );
 }

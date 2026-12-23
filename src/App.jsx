@@ -301,6 +301,7 @@ export default function App() {
             <AdventureMenu
               adventures={tripData.adventures || []}
               kinds={tripData.adventureKinds || {}}
+              moon={tripData.moon || []}
               dayObj={currentDay}
               dayActivities={currentDayActivities}
               onAddActivity={handleAddActivity}

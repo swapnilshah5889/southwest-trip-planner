@@ -65,6 +65,7 @@ export default function DayRoutePlanner({
   onOpenMedia,
 }) {
   const [filter, setFilter] = useState('all');
+  const [showAllStops, setShowAllStops] = useState(false);
   const [showAddForm, setShowAddForm] = useState(false);
   const [form, setForm] = useState({
     name: '',
@@ -124,6 +125,12 @@ export default function DayRoutePlanner({
     if (filter === 'adventure') return (a.tags || []).some((t) => t === 'adventure' || t === 'water' || t === 'snow');
     return true;
   });
+
+  // Keep the picker short: selected stops always show, plus the first few optional ones.
+  const STOP_CAP = 6;
+  const capped = filter === 'all' && !showAllStops && filteredActivities.length > STOP_CAP;
+  const shownActivities = capped ? filteredActivities.filter((a, i) => a.active || i < STOP_CAP) : filteredActivities;
+  const hiddenStops = filteredActivities.length - shownActivities.length;
 
   const checksSummary =
     sim.hardConflicts.length > 0
@@ -203,7 +210,7 @@ export default function DayRoutePlanner({
   return (
     <div className="space-y-5">
       {/* Day Route & Guardrails Card */}
-      <div className="bg-white rounded-2xl border border-stone-200 shadow-sm p-4 sm:p-5 space-y-4">
+      <div id="sec-plan" className="scroll-mt-44 bg-white rounded-2xl border border-stone-200 shadow-sm p-4 sm:p-5 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
           <div>
             <div className="flex flex-wrap items-center gap-2">
@@ -244,7 +251,7 @@ export default function DayRoutePlanner({
         <Collapsible
           title="Timing checks, alerts & day stats"
           summary={checksSummary}
-          defaultOpenMobile={false}
+          defaultOpen={false}
           bodyClassName="mt-2 space-y-4"
         >
         {/* Guardrail Alert Banner */}
@@ -358,6 +365,7 @@ export default function DayRoutePlanner({
         {/* Daily + Hourly Weather Forecast Strip */}
         <Collapsible
           title="Weather forecast"
+          defaultOpen={false}
           summary={dayWeather ? `${dayWeather.icon} ${dayWeather.high}°/${dayWeather.low}°F · ${dayWeather.label}` : 'Loading…'}
           defaultOpenMobile={false}
           bodyClassName="mt-2"
@@ -531,6 +539,7 @@ export default function DayRoutePlanner({
 
       {/* Activity Picker */}
       <Collapsible
+        id="sec-stops"
         className="bg-white rounded-2xl border border-stone-200 shadow-sm p-4 sm:p-5"
         title={`Select Activities for Day ${dayObj.day} (${dayObj.shortDate})`}
         titleClassName="text-sm sm:text-base font-extrabold text-slate-900"
@@ -631,7 +640,7 @@ export default function DayRoutePlanner({
         )}
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-          {filteredActivities.map((act) => {
+          {shownActivities.map((act) => {
             const cost = getActivityCost(act, passType);
             const noPass = getActivityCost(act, 'none');
             const passApplied = passType !== 'none' && act.coveredByATB && cost < noPass;
@@ -776,6 +785,15 @@ export default function DayRoutePlanner({
             );
           })}
         </div>
+        {filter === 'all' && filteredActivities.length > STOP_CAP && (
+          <button
+            type="button"
+            onClick={() => setShowAllStops((v) => !v)}
+            className="w-full py-2 rounded-xl border border-dashed border-stone-300 text-xs font-bold text-slate-700 hover:bg-stone-50 transition"
+          >
+            {showAllStops ? 'Show fewer stops' : `Show ${hiddenStops} more optional stop${hiddenStops === 1 ? '' : 's'}`}
+          </button>
+        )}
       </Collapsible>
     </div>
   );

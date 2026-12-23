@@ -74,6 +74,7 @@ export default function RouteMap({ days, selectedDay, onSelectDay }) {
 
   return (
     <Collapsible
+      id="sec-map"
       className="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden"
       headerClassName="px-4 py-2 bg-stone-50/60"
       title="Southwest Route Map"
