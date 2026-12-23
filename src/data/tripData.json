@@ -174,7 +174,7 @@
       ],
       "holidayBadge": "Grand Canyon Sunset",
       "routeCorridor": "I-17 N → US-180 / AZ-64 → Grand Canyon South Rim → US-180 S → I-17 S → AZ-179",
-      "summary": "Leave Phoenix by 7:30 AM for the Grand Canyon South Rim (~3.75 hrs; arrive about 11:20), walk Mather Point, take Desert View Drive, then be at Hopi Point by about 4 PM for the ~5:20 PM sunset. Drive to Sedona after dark (~2.5 hrs, arriving about 8 PM) and overnight there. Winter night driving: from Flagstaff, I-17 south to AZ-179 is easier than the winding Oak Creek Canyon road (US-89A) if it's icy. The hotel in Sedona isn't booked yet. Note: the planner's wrap-up time for this day (about 6 PM) only counts straight-line-style drive estimates; plan on roughly 8 PM in Sedona.",
+      "summary": "Leave Phoenix by 7:30 AM for the Grand Canyon South Rim (~3.75 hrs; arrive about 11:20), walk Mather Point, take Desert View Drive, then be at Hopi Point by about 4 PM for the ~5:20 PM sunset. Drive to Sedona after dark (~2.5 hrs, arriving about 8 PM) and overnight there. Winter night driving: from Flagstaff, I-17 south to AZ-179 is easier than the winding Oak Creek Canyon road (US-89A) if it's icy. The hotel in Sedona isn't booked yet. Note: the planner's wrap-up time for this day (about 6 PM) only counts straight-line-style drive estimates; plan on roughly 8 PM in Sedona. For Sedona after dark, the Day 4 stop list has optional evening picks: Uptown's holiday lights, Tlaquepaque, a telescope or Jeep stargazing tour, and a ghost tour.",
       "dateISO": "2026-12-27",
       "originCoords": [
         33.4484,
@@ -1358,8 +1358,8 @@
     },
     {
       "id": "d4-stargazing",
-      "day": 5,
-      "order": 12,
+      "day": 4,
+      "order": 4,
       "timeSlot": "Evening",
       "durationHours": 1.5,
       "name": "Sedona Guided Dark-Sky Stargazing Tour",
@@ -1372,8 +1372,8 @@
       "extraFee": 0,
       "coveredByATB": false,
       "active": false,
-      "priceNote": "$125/person (guided telescopes + 4K video astronomy)",
-      "note": "Certified International Dark Sky Community! Dec 27 sits just past Full Moon (moonrise later in evening), giving a clear early-evening window for Jupiter, Orion Nebula & constellations.",
+      "priceNote": "≈ $85–$150/person (listings; verify) — price shown is a mid estimate",
+      "note": "Sedona is a certified International Dark Sky Community. Telescope tours are listed at roughly $85–$150 per adult; one listing starts at 7:30 PM, which you'll likely miss after the Grand Canyon, so ask for a later start. In winter some operators run private tours only. Dec 27 is a few days past the Dec 24 full moon, so moonrise comes later in the evening.",
       "photoKey": "sedona",
       "description": "Join a local astronomer under Sedona's protected dark skies with laser-guided constellation storytelling, high-powered research telescopes, and live 4K deep-sky imaging of nebulae and galaxies.",
       "highlights": [
@@ -1381,7 +1381,7 @@
         "Astronomer-led telescopes",
         "Live 4K nebula imaging"
       ],
-      "bestTime": "Early evening session (7:30 PM–9:00 PM) before moonrise; dress in winter layers.",
+      "bestTime": "Request the latest slot (8:30–9:30 PM); dress in winter layers.",
       "youtubeId": "VmGCYeJO_pc",
       "youtubeStart": 0,
       "youtubeTitle": "Arizona Dark-Sky Stargazing Experience",
@@ -4539,6 +4539,199 @@
       "photo": "adv-colorado-raft.jpg",
       "photoCredit": "Luca Galuzzi (Lucag) · CC BY-SA 2.5 · Wikimedia Commons",
       "photoPage": "https://commons.wikimedia.org/wiki/File:USA_10187_Horseshoe_Bend_Luca_Galuzzi_2007.jpg"
+    },
+    {
+      "id": "d4-uptownwalk",
+      "day": 4,
+      "order": 5,
+      "timeSlot": "Evening",
+      "durationHours": 1.0,
+      "name": "Uptown Sedona Holiday Lights Night Stroll",
+      "location": "Uptown Sedona, AZ",
+      "mapsQuery": "Uptown Sedona, Sedona, AZ",
+      "category": "free",
+      "pricingType": "free",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "",
+      "note": "Uptown is listed as lit up from late November through December. Shops mostly close early but restaurants stay open into the evening; hours on a Sunday weren't confirmed. It will be cold — about 31°F overnight is forecast.",
+      "photoKey": "sedona",
+      "description": "A relaxed walk along State Route 89A's strip with holiday lights, red-rock silhouettes and a place to grab a late dinner after the drive from the Grand Canyon.",
+      "highlights": [
+        "Holiday lights",
+        "Easy walk",
+        "Dinner nearby"
+      ],
+      "bestTime": "Right after you check in, 8:30–10:00 PM.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "uptownsedona",
+      "instagramReels": [],
+      "coords": [
+        34.8697,
+        -111.761
+      ],
+      "openMin": 1020,
+      "closeMin": 1380,
+      "bestStart": 1200,
+      "bestEnd": 1320,
+      "hoursLabel": "Streets open; restaurants vary (confirm Sunday hours)",
+      "bestWindowLabel": "8:00–10:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids"
+      ],
+      "adultPrice": 0,
+      "youthPrice": 0
+    },
+    {
+      "id": "d4-tlaq",
+      "day": 4,
+      "order": 6,
+      "timeSlot": "Evening",
+      "durationHours": 1.0,
+      "name": "Tlaquepaque Arts & Shopping Village (Festival of Lights)",
+      "location": "Sedona, AZ",
+      "mapsQuery": "Tlaquepaque Arts & Shopping Village, Sedona, AZ",
+      "category": "free",
+      "pricingType": "free",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "",
+      "note": "This Spanish-colonial style village hosts a Festival of Lights with luminarias (historically around 6,000), but the 2026 date and evening hours weren't confirmed — the tree lighting was Dec 4 and the Sweet Stroll was Dec 19. Shops likely close before you arrive, so treat it as a look-around, not a shopping stop.",
+      "photoKey": "sedona",
+      "description": "Stone courtyards, a bell tower and sycamores beside Oak Creek. Pretty after dark if the lights are still up; otherwise come back Monday morning before Bell Rock.",
+      "highlights": [
+        "Luminarias (verify)",
+        "Courtyards",
+        "Creekside"
+      ],
+      "bestTime": "After 8 PM only if the lights are on; otherwise Monday morning.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "tlaquepaque",
+      "instagramReels": [],
+      "coords": [
+        34.8576,
+        -111.7679
+      ],
+      "openMin": 600,
+      "closeMin": 1260,
+      "bestStart": 1020,
+      "bestEnd": 1260,
+      "hoursLabel": "Shops ≈ 10 AM–6 PM; lights hours unconfirmed",
+      "bestWindowLabel": "6:00–9:00 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids"
+      ],
+      "adultPrice": 0,
+      "youthPrice": 0,
+      "photo": "d4-tlaq.jpg",
+      "photoCredit": "Seasider53 · CC BY 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Patio_de_las_Campa%C3%B1as,_Tlaquepaque,_Sedona.jpg"
+    },
+    {
+      "id": "d4-nightjeep",
+      "day": 4,
+      "order": 7,
+      "timeSlot": "Evening",
+      "durationHours": 2.0,
+      "name": "Sedona Night Jeep Stargazing Tour",
+      "location": "Sedona, AZ",
+      "mapsQuery": "Night jeep stargazing tour, Sedona, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "≈ $75/person and up (private tours ≈ $160–$200) — verify with the operator",
+      "note": "Private night jeep tours are listed from about $75 per person up to roughly $160–$200 for a private vehicle, usually starting around 8 PM. In winter some operators run private tours only, so ask for the latest start time and book ahead. Prices are from third-party listings.",
+      "photoKey": "sedona",
+      "description": "A guide drives you to a dark pull-off on a Jeep for naked-eye constellations and stories — a lower-key alternative to the telescope tour.",
+      "highlights": [
+        "Dark pull-off",
+        "Starts ~8 PM",
+        "Book ahead"
+      ],
+      "bestTime": "As late as the operator allows, ideally after 8:30 PM.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "sedonanightjeep",
+      "instagramReels": [],
+      "coords": [
+        34.8697,
+        -111.761
+      ],
+      "openMin": 1140,
+      "closeMin": 1380,
+      "bestStart": 1200,
+      "bestEnd": 1320,
+      "hoursLabel": "Starts ≈ 8 PM by reservation",
+      "bestWindowLabel": "8:00–10:00 PM",
+      "closedDates": [],
+      "weatherProfile": "stargazing",
+      "tags": [
+        "adventure"
+      ],
+      "adultPrice": 75,
+      "youthPrice": 75,
+      "photo": "d4-nightjeep.jpg",
+      "photoCredit": "Hino555 · CC BY-SA 4.0 · Wikimedia Commons",
+      "photoPage": "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Holy_Cross_under_the_starry_sky.jpg"
+    },
+    {
+      "id": "d4-ghosttour",
+      "day": 4,
+      "order": 8,
+      "timeSlot": "Evening",
+      "durationHours": 1.5,
+      "name": "Sedona Evening Ghost Tour",
+      "location": "Uptown Sedona, AZ",
+      "mapsQuery": "Sedona ghost tour, Sedona, AZ",
+      "category": "paid",
+      "pricingType": "per_person",
+      "extraFee": 0,
+      "coveredByATB": false,
+      "active": false,
+      "priceNote": "Price not confirmed — check the operator",
+      "note": "Ghost tours are a standard Sedona night activity, but I couldn't confirm an operator's schedule or price for Dec 27. Check the operator before relying on it.",
+      "photoKey": "sedona",
+      "description": "A guided walking tour of Uptown's history and legends after dark.",
+      "highlights": [
+        "Walking tour",
+        "History & legends"
+      ],
+      "bestTime": "Whatever departure is closest to 8:30 PM.",
+      "youtubeId": "",
+      "youtubeStart": 0,
+      "youtubeTitle": "",
+      "instagramTag": "sedonaghosttour",
+      "instagramReels": [],
+      "coords": [
+        34.8697,
+        -111.761
+      ],
+      "openMin": 1080,
+      "closeMin": 1320,
+      "bestStart": 1140,
+      "bestEnd": 1260,
+      "hoursLabel": "Evening departures (confirm)",
+      "bestWindowLabel": "7:30–9:30 PM",
+      "closedDates": [],
+      "weatherProfile": "outdoor_scenic",
+      "tags": [
+        "kids"
+      ],
+      "adultPrice": 0,
+      "youthPrice": 0
     }
   ],
   "scenicDrives": [
@@ -5091,6 +5284,22 @@
       "desc": "A holiday-lights promotion in historic downtown Flagstaff, listed through Dec 31. A good excuse for the Monday dinner stop. Exact nightly hours weren't confirmed.",
       "url": "https://www.flagstaffarizona.org/events/winter-events/christmas-winter-holidays",
       "urlLabel": "Discover Flagstaff"
+    },
+    {
+      "id": "ev-tlaq-lights",
+      "region": "nm",
+      "days": [
+        4
+      ],
+      "name": "Tlaquepaque Festival of Lights (luminarias)",
+      "city": "Sedona, AZ",
+      "kind": "lights",
+      "when": "Late Dec · date and evening hours not confirmed for 2026",
+      "cost": "Free",
+      "status": "verify",
+      "desc": "Tlaquepaque's Festival of Lights has historically lit about 6,000 luminarias through the village. The 2026 date wasn't found — the tree lighting was Dec 4 and the Sweet Stroll Dec 19. Check Visit Sedona or tlaq.com before you count on it for Sunday night.",
+      "url": "https://visitsedona.com/events-calendar/festival-of-lights",
+      "urlLabel": "Visit Sedona calendar"
     }
   ],
   "adventures": [
